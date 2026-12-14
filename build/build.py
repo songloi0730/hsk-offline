@@ -805,7 +805,9 @@ def main():
     assert len(radicals) == 214, len(radicals)
 
     # ---- Đề chính thức (PDF của CTI, nằm sẵn trong dist/de-thi-chinh-thuc; chỉ trích đáp án)
-    official = load_official(DIST / "de-thi-chinh-thuc")
+    # --release: bản phát hành GitHub – không kèm đề chính thức (PDF có bản quyền, đáp án đề scan giữ riêng)
+    release = "--release" in sys.argv
+    official = [] if release else load_official(DIST / "de-thi-chinh-thuc")
     print(f"Đề chính thức: {len(official)} đề –", ", ".join(f"{o['id']}({sum(len(p['q']) for s in o['s'] for p in s['p'])})"
                                                             for o in official))
 
@@ -847,7 +849,7 @@ def main():
     ver = "v1.0." + datetime.date.today().strftime("%y%m%d")
     src_exams = DIST / "de-thi-chinh-thuc"
 
-    def write(out, no_speech):
+    def write(out, no_speech, clean=True):
         data = payload
         if no_speech:  # bản không loa: không tham chiếu file âm thanh
             data = {**payload, "official": [{**o, "mp3": ""} for o in official]}
@@ -855,11 +857,19 @@ def main():
         html = (tpl.replace("@@DATA@@", data_json).replace("@@VERSION@@", ver)
                 .replace("/*@@NO_SPEECH@@*/false", "true" if no_speech else "false"))
         out.parent.mkdir(parents=True, exist_ok=True)
-        for old in out.parent.glob("HocHSK-*.html"):
+        for old in out.parent.glob("HocHSK-*.html") if clean else []:
             old.unlink()
         out.write_text(html, encoding="utf-8")
         print(f"Đã ghi {out} ({out.stat().st_size / 1e6:.2f} MB)")
 
+    if release:  # cả 2 bản chung một thư mục dist/phat-hanh, không đụng dist/ đang dùng
+        rel = DIST / "phat-hanh"
+        rel.mkdir(parents=True, exist_ok=True)
+        for old in rel.glob("HocHSK-*.html"):
+            old.unlink()
+        write(rel / f"HocHSK-{ver}.html", False, clean=False)
+        write(rel / f"HocHSK-KhongLoa-{ver}.html", True, clean=False)
+        return
     write(DIST / f"HocHSK-{ver}.html", False)
     # Bản không loa: thư mục riêng, chỉ chép PDF (bỏ ~128 MB mp3)
     kl = DIST / "KhongLoa"

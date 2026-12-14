@@ -578,7 +578,7 @@ VIEWS.home = () => {
       <li><b>Tiếng Trung xưởng</b>: ${D.factory.phrases.length} mẫu câu theo tình huống (giao ca, báo lỗi máy, an toàn, chất lượng…) + ${D.factory.terms.length} thuật ngữ máy/xưởng.</li>
       <li><b>Bài đọc</b>: ${D.readings.length} bài HSK1–6 (${D.readings.filter(r => r.q && r.q.length).length} bài có câu hỏi đọc hiểu), trong đó ${D.readings.filter(r => r.k === "dai").length} bài dài HSK5 và ${D.readings.filter(r => r.k === "kd").length} bài văn kinh điển; bấm vào từ bất kỳ để xem nghĩa; bật/tắt pinyin và bản dịch; bấm giờ đọc.</li>
       <li><b>Viết HSK</b>: hướng dẫn phần Viết từng cấp HSK1–6 (dạng đề 3.0 và 2.0); xem thứ tự nét ${D.strokes ? Object.keys(D.strokes).length : 0} chữ ${NET_R} (bấm chữ bất kỳ → ✍ Thứ tự nét); luyện tự sinh: bộ thủ của chữ, điền chữ theo pinyin (${D.wfill.length} câu), sắp xếp câu (${D.worder.length} câu), đặt câu với từ; ${D.writing.length} đề viết đoạn/bài HSK4–6 có bài mẫu, ô viết đếm chữ, bấm giờ, tự soát lỗi.</li>
-      <li><b>Đề chính thức</b>: ${D.official.length} đề PDF (CTI/Hanban), làm trên phiếu trả lời, tự chấm; mục "Cấu trúc đề & mẹo làm bài" cho từng cấp HSK1–6 (bản 3.0).${NO_SPEECH ? " Phần nghe: đọc lời thoại in cuối PDF thay cho nghe (đề nào có)." : ""}</li>
+      <li><b>Đề chính thức</b>: ${D.official.length ? `${D.official.length} đề PDF (CTI/Hanban), làm trên phiếu trả lời, tự chấm; ` : ""}mục "Cấu trúc đề & mẹo làm bài" cho từng cấp HSK1–6 (bản 3.0).${D.official.length ? "" : " Bản này không kèm đề PDF chính thức (có bản quyền) – đề mẫu tải miễn phí ở chinesetest.cn."}${NO_SPEECH ? " Phần nghe: đọc lời thoại in cuối PDF thay cho nghe (đề nào có)." : ""}</li>
       <li><b>Đề luyện đọc</b>: 60 đề ngắn tự soạn HSK3–5 + ${D.exams.filter(e => e.src === "mz").length} đề HSK4 (Đọc + Viết) của Mandarin Zone, có đáp án + giải thích.</li>
       <li class="tts-only">Nút 🔊 dùng giọng tiếng Trung có sẵn của Windows (không cần mạng).</li></ul>
       <p class="small muted" id="ttsNote"></p></div>
@@ -592,7 +592,7 @@ VIEWS.home = () => {
       <li>Âm Hán Việt: <i>hanviet-pinyin-wordlist</i>; bộ thủ & số nét: Unicode Unihan.</li>
       <li>Câu ví dụ: <i>Tatoeba</i> (tatoeba.org, CC BY 2.0 FR) – câu do người dùng đóng góp, dịch chủ yếu sang tiếng Anh; chọn tự động nên thỉnh thoảng có câu chưa tự nhiên. Pinyin ghép tự động. Câu Tatoeba có bản dịch tiếng Việt cũng là một nguồn (tắt sẵn) của phần Dịch câu.</li>
       <li>Lượng từ: cột CL của CC-CEDICT. Biến điệu 一/不: theo pinyin của đại cương; hai thanh 3: theo CC-CEDICT.</li>
-      <li>Bài đọc, cấu trúc câu, đề luyện, mẫu câu xưởng: tự soạn cho tài liệu này (không chép đề thi thật). Đề thi chính thức: file PDF mẫu của CTI để trong thư mục <code>de-thi-chinh-thuc</code>.</li>
+      <li>Bài đọc, cấu trúc câu, đề luyện, mẫu câu xưởng: tự soạn cho tài liệu này (không chép đề thi thật). ${D.official.length ? "Đề thi chính thức: file PDF mẫu của CTI để trong thư mục <code>de-thi-chinh-thuc</code>." : "Bảng cấu trúc đề trong tab Đề chính thức lấy từ đề mẫu HSK 3.0 của CTI; bản này không kèm file đề."}</li>
       <li>Pinyin trong bài đọc được ghép tự động – chữ đa âm đôi khi có thể sai.</li></ul>
     <span class="muted">Dữ liệu tạo ngày ${D.built}.</span><span class="au"> Tác giả: songloi0730 và AI.</span></div>`;
   $("#ttsNote").textContent = NO_SPEECH ? "Bản không loa: đã tắt toàn bộ phát âm và âm thanh." : zhVoice ? "Đã tìm thấy giọng đọc: " + zhVoice.name : "Máy này chưa có giọng đọc tiếng Trung – nút 🔊 sẽ ẩn. (Windows: Cài đặt → Thời gian & ngôn ngữ → Giọng nói → thêm giọng Chinese (Simplified)).";
@@ -1786,12 +1786,13 @@ VIEWS.official = () => {
         <b>${lvTag(o.l)} ${esc(o.n)}</b>
         <div class="small muted">${o.info.map(([n, q, m]) => `${({ 听力: "Nghe", 阅读: "Đọc", 书写: "Viết", 写作: "Viết" })[n] || n} ${q} câu · ${m}′`).join(" · ")}</div>
         <div class="small">${o.mp3 ? "🎧 có file nghe · " : o.tr ? "📄 có lời thoại phần nghe · " : ""}${s ? `Lần gần nhất <b>${s.last}</b>/${s.total} · Cao nhất <b>${s.best}</b>` : '<span class="muted">Chưa làm</span>'}</div></div>`; }).join("")}</div>`; };
-    el.innerHTML = `<div class="card"><div class="row">${[1, 2, 3, 4, 5, 6].map(l => `<button class="chip ${l === olv ? "on" : ""}" data-ol="${l}">HSK${l} (${O.filter(o => o.l === l).length})</button>`).join("")}</div>
-      <p class="small" style="margin:8px 0 6px">Đề gốc (PDF) mở ngay trong trang; bạn trả lời trên <b>phiếu trả lời</b> bên cạnh (bấm chữ cái / gõ đáp án), nộp bài để chấm theo đáp án in trong đề. Câu viết câu tự do không chấm tự động – xem đáp án tham khảo để tự so.</p>
+    el.innerHTML = `<div class="card"><div class="row">${[1, 2, 3, 4, 5, 6].map(l => `<button class="chip ${l === olv ? "on" : ""}" data-ol="${l}">HSK${l}${O.length ? ` (${O.filter(o => o.l === l).length})` : ""}</button>`).join("")}</div>
+      ${O.length ? `<p class="small" style="margin:8px 0 6px">Đề gốc (PDF) mở ngay trong trang; bạn trả lời trên <b>phiếu trả lời</b> bên cạnh (bấm chữ cái / gõ đáp án), nộp bài để chấm theo đáp án in trong đề. Câu viết câu tự do không chấm tự động – xem đáp án tham khảo để tự so.</p>
       <p class="small muted" style="margin:0">${NO_SPEECH
         ? "Bản không loa: phần nghe mặc định được bỏ qua. Đề có ghi \"📄 có lời thoại\" thì có thể bật phần nghe và đọc lời thoại in ở cuối PDF (听力材料) để trả lời."
         : "Đề HSK 3.0 có file nghe. Đề khác không có âm thanh – đề có \"📄 lời thoại\" thì đọc lời thoại ở cuối PDF thay cho nghe."}
-        File nằm trong thư mục <code>de-thi-chinh-thuc</code> cạnh file HTML – khi chép sang máy khác nhớ chép cả thư mục.</p></div>
+        File nằm trong thư mục <code>de-thi-chinh-thuc</code> cạnh file HTML – khi chép sang máy khác nhớ chép cả thư mục.</p>`
+        : `<p class="small" style="margin:8px 0 0">Bản này không kèm đề PDF chính thức (thuộc bản quyền CTI/Hanban). Đề mẫu HSK 3.0 và 2.0 tải miễn phí ở trang chinesetest.cn, mở bằng trình duyệt để làm và chấm theo đáp án in trong đề. Bên dưới là cấu trúc đề và mẹo làm bài từng cấp.</p>`}</div>
       ${tips()}
       ${groups.map(grp).join("")}`;
     el.querySelectorAll("[data-ol]").forEach(b => b.onclick = () => { olv = +b.dataset.ol; store.set("officialLv", olv); list(); });

@@ -2,7 +2,9 @@
 
 Một file HTML duy nhất để học tiếng Trung khi **không có internet** (xưởng, máy tính công ty). Mở bằng Chrome/Edge là dùng được.
 
-**Hai bản trong `dist/`:**
+**Tải về:** mục [Releases](https://github.com/songloi0730/hsk-offline/releases) có sẵn 2 file HTML (bản có loa và bản không loa, ~10 MB mỗi file). Bản phát hành **không kèm đề PDF chính thức** (có bản quyền): tab Đề chính thức chỉ có cấu trúc đề và mẹo làm bài; đề mẫu tải miễn phí ở chinesetest.cn.
+
+**Hai bản trong `dist/`** (khi tự build, có kèm đề):
 
 | Bản | Chép thư mục | Dung lượng | Dùng khi |
 |---|---|---|---|
@@ -42,6 +44,7 @@ python -I build/build_strokes.py <thư mục package hanzi-writer-data> 5 # lọ
 python -I build/build_examples.py # chọn câu ví dụ cho từng từ từ _src/tatoeba (CC BY 2.0 FR) + xuất cặp câu Trung–Việt cho Dịch câu
 python -I build/build.py --check # kiểm tra cú pháp/đáp án đề luyện
 python -I build/build.py         # ghi dist/ (bản có loa) và dist/KhongLoa/ (bản không loa, chỉ chép PDF)
+python -I build/build.py --release # bản phát hành GitHub: 2 file trong dist/phat-hanh/, không kèm đề chính thức
 python -I build/check_level.py data/bai-doc/hsk4.txt 4   # dò từ vượt mức trong bài đọc
 ```
 
