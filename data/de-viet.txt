@@ -1,0 +1,408 @@
+# Đề luyện viết HSK5 + bài mẫu TỰ SOẠN (không lấy từ đề thật).
+# @@ dạng | đề tiếng Trung | tiêu đề tiếng Việt      dạng: tranh (≥100 chữ) / chude (≥200) / tu (dạng 2.0, ≥80)
+# - tranh / yêu cầu (tiếng Việt)   + gợi ý từ   > đoạn bài mẫu   = đoạn dịch   ! ghi chú cách làm
+
+@@ tranh | 请根据下面四张图，写一篇不少于100字的作文，写出发生在李明身上的故事。 | Đi làm muộn vì giúp bà cụ
+- Tranh 1: Buổi sáng, Lý Minh vội vã chạy ra khỏi nhà, đồng hồ chỉ 7:40.
+- Tranh 2: Ở ngã tư, túi của một bà cụ bị rách, táo lăn khắp mặt đường, xe cộ đông.
+- Tranh 3: Lý Minh ngồi xuống nhặt táo giúp, rồi dìu bà cụ qua đường.
+- Tranh 4: Lý Minh đến công ty muộn, giải thích với quản lý; quản lý mỉm cười giơ ngón tay cái.
++ 起床晚了、急急忙忙、十字路口、袋子破了、捡、扶、过马路、迟到、说明原因、竖起大拇指
+> 星期一早上，李明起床晚了。他一看表，已经七点四十了，于是急急忙忙地跑出了家门。
+> 走到十字路口的时候，他看见一位老奶奶的袋子破了，苹果滚得满地都是。路上的车很多，老奶奶急得不知道怎么办才好。
+> 李明想都没想，马上蹲下来帮她捡苹果，又找来一个新袋子把苹果装好，然后扶着老奶奶慢慢地过了马路。老奶奶一直说：“谢谢你，小伙子！”
+> 等李明赶到公司，已经迟到了五分钟。他不好意思地向经理说明了原因。没想到，经理听了以后笑着对他竖起了大拇指。李明心里暖暖的，觉得今天迟到也很值得。
+= Sáng thứ Hai, Lý Minh dậy muộn. Anh nhìn đồng hồ, đã bảy giờ bốn mươi, thế là vội vội vàng vàng chạy ra khỏi nhà.
+= Đi đến ngã tư, anh thấy túi của một bà cụ bị rách, táo lăn đầy đất. Xe trên đường rất đông, bà cụ cuống đến mức không biết làm thế nào.
+= Lý Minh chẳng nghĩ ngợi gì, lập tức ngồi xuống nhặt táo giúp bà, lại tìm một cái túi mới đựng táo cho gọn, rồi dìu bà cụ chầm chậm qua đường. Bà cụ cứ nói mãi: “Cảm ơn cháu nhé, chàng trai!”
+= Đến khi Lý Minh tới công ty thì đã muộn năm phút. Anh ngại ngùng giải thích lý do với quản lý. Không ngờ quản lý nghe xong mỉm cười giơ ngón tay cái với anh. Lý Minh thấy ấm lòng, cảm thấy hôm nay đi muộn cũng thật đáng.
+! Câu mở có đủ thời gian – nhân vật – tình huống (起床晚了), mỗi tranh một đoạn.
+! Từ nối giữa các tranh: 于是, ……的时候, 然后, 等……, 没想到.
+! Cảm xúc làm bài sống động: 急得不知道怎么办才好, 不好意思地, 心里暖暖的.
+
+@@ tranh | 请根据下面四张图，写一篇不少于100字的作文，写出发生在王芳身上的故事。 | Lần đầu nấu cơm mừng sinh nhật mẹ
+- Tranh 1: Vương Phương nhìn tờ lịch: hôm nay là sinh nhật mẹ. Cô quyết định tự nấu một bữa.
+- Tranh 2: Trong bếp khói đen mù mịt, con cá trong chảo cháy đen, cô ôm đầu.
+- Tranh 3: Cô mở điện thoại xem video hướng dẫn nấu ăn, nấu lại cẩn thận.
+- Tranh 4: Mẹ đi làm về, cả nhà ngồi quanh mâm cơm, mẹ cười rất vui.
++ 生日、亲手、惊喜、从来没、冒黑烟、烧黑了、冷静、视频、一边……一边……、感动
+> 今天是妈妈的生日，王芳决定亲手给妈妈做一顿饭，给她一个惊喜。
+> 可是她从来没做过饭。鱼刚放进锅里，厨房里就冒起了黑烟，等她反应过来，鱼已经烧黑了。王芳看着锅，急得都快哭了。
+> 她让自己冷静下来，打开手机找了一个做菜的视频，一边看一边学。这一次她特别小心，火也调小了。一个小时以后，几个菜终于做好了。
+> 晚上妈妈下班回到家，看见满桌子的菜，又惊讶又感动。一家人围坐在一起，妈妈笑着说：“这是我吃过最好吃的一顿饭！”
+= Hôm nay là sinh nhật mẹ, Vương Phương quyết định tự tay nấu cho mẹ một bữa cơm để tạo bất ngờ.
+= Nhưng cô chưa từng nấu ăn bao giờ. Cá vừa cho vào chảo, trong bếp đã bốc khói đen, đến khi cô kịp phản ứng thì cá đã cháy đen. Vương Phương nhìn cái chảo, cuống đến mức sắp khóc.
+= Cô bắt mình bình tĩnh lại, mở điện thoại tìm một video dạy nấu ăn, vừa xem vừa học. Lần này cô đặc biệt cẩn thận, lửa cũng vặn nhỏ lại. Một tiếng sau, mấy món ăn cuối cùng cũng xong.
+= Tối mẹ đi làm về, thấy cả bàn đầy thức ăn, vừa ngạc nhiên vừa cảm động. Cả nhà ngồi quây quần, mẹ cười nói: “Đây là bữa cơm ngon nhất mẹ từng ăn!”
+! Cấu trúc 刚……就…… (vừa… đã…) tả hai việc xảy ra liền nhau – rất hợp tranh 2.
+! 又……又…… tả hai cảm xúc cùng lúc: 又惊讶又感动.
+! Kết bằng một câu nói trực tiếp ngắn thay cho câu kết luận khô khan.
+
+@@ tranh | 请根据下面四张图，写一篇不少于100字的作文，写出发生在小张身上的故事。 | Chiếc ví bị đánh rơi
+- Tranh 1: Tiểu Trương ngồi tàu điện ngầm ngủ gật, chiếc ví rơi từ túi quần xuống ghế.
+- Tranh 2: Về đến cửa nhà, anh lục túi tìm chìa khóa thì phát hiện mất ví, mặt rất lo lắng.
+- Tranh 3: Điện thoại reo, một người lạ nói nhặt được ví, tìm thấy số điện thoại trên danh thiếp trong ví.
+- Tranh 4: Hai người gặp ở ga, Tiểu Trương muốn đưa tiền cảm ơn, người kia xua tay từ chối.
++ 地铁、睡着了、掉、发现、身份证、着急、陌生人、捡到、名片、感激、摆摆手
+> 周五下班后，小张坐地铁回家。因为太累了，他一上车就睡着了，连钱包从口袋里掉到座位上都不知道。
+> 回到家，他准备拿钥匙开门，才发现钱包不见了。里面有身份证、银行卡，还有刚发的工资，小张着急得在门口把口袋翻了好几遍。
+> 正当他不知道怎么办的时候，手机响了。一个陌生人说，他在地铁上捡到了一个钱包，在里面的名片上找到了小张的电话。
+> 两个人约好在地铁站见面。拿回钱包后，小张非常感激，想拿出一些钱表示感谢，可是那个人笑着摆摆手，说：“这是应该做的。”说完就走了。小张心想，以后自己也要做这样的人。
+= Thứ Sáu tan làm, Tiểu Trương đi tàu điện ngầm về nhà. Vì quá mệt, anh vừa lên tàu đã ngủ thiếp đi, đến cả việc chiếc ví rơi từ túi xuống ghế cũng không biết.
+= Về đến nhà, anh định lấy chìa khóa mở cửa thì mới phát hiện ví không thấy đâu. Trong đó có chứng minh thư, thẻ ngân hàng, còn có tiền lương vừa nhận, Tiểu Trương cuống quýt lục túi trước cửa mấy lượt.
+= Đúng lúc anh không biết làm sao thì điện thoại reo. Một người lạ nói anh ta nhặt được một chiếc ví trên tàu điện ngầm, tìm thấy số điện thoại của Tiểu Trương trên tấm danh thiếp bên trong.
+= Hai người hẹn gặp nhau ở ga tàu. Nhận lại ví, Tiểu Trương vô cùng biết ơn, muốn lấy ít tiền để cảm ơn, nhưng người kia cười xua tay: “Đây là việc nên làm mà.” Nói xong liền đi. Tiểu Trương nghĩ, sau này mình cũng phải làm một người như vậy.
+! 连……都…… (đến cả… cũng…) nhấn mạnh mức độ: 连钱包掉了都不知道.
+! 正当……的时候 mở tranh 3 – chuyển ý bất ngờ rất tự nhiên.
+! Câu kết nêu suy nghĩ của nhân vật (心想……) là cách kết bài học nhẹ nhàng.
+
+@@ tranh | 请根据下面四张图，写一篇不少于100字的作文，写出发生在李明和伙伴们身上的故事。 | Quả bóng làm vỡ kính
+- Tranh 1: Tan học, Lý Minh và các bạn đá bóng trên bãi đất trống cạnh khu nhà.
+- Tranh 2: Lý Minh sút mạnh, quả bóng bay vào cửa sổ một nhà, kính vỡ tan.
+- Tranh 3: Mấy bạn định bỏ chạy, Lý Minh giữ lại; cả nhóm đến gõ cửa xin lỗi.
+- Tranh 4: Chủ nhà là một ông cụ, không giận; các bạn góp tiền thay kính, ông cụ chỉ cho chỗ sân bóng an toàn hơn.
++ 放学、伙伴、空地、用力一踢、打碎、吓了一跳、道歉、敲门、诚实、零花钱、球场
+> 放学以后，李明和几个伙伴在小区旁边的空地上踢足球，大家玩得非常开心。
+> 突然，李明用力一踢，球飞了出去，“啪”的一声，打碎了一户人家的窗户玻璃。大家都吓了一跳。
+> 有人小声说：“快跑吧！”李明却拉住了大家：“是我们做错了事，应该去道歉。”于是，他们一起去敲了那户人家的门。
+> 开门的是一位老爷爷。听完孩子们的道歉，老爷爷不但没有生气，还夸他们诚实。孩子们用自己的零花钱帮老爷爷换了新玻璃，老爷爷也告诉他们附近有一个更安全的球场。从那以后，大家都去那里踢球了。
+= Tan học, Lý Minh và mấy người bạn đá bóng trên bãi đất trống cạnh khu nhà, ai cũng chơi rất vui.
+= Bỗng nhiên Lý Minh sút mạnh một cú, quả bóng bay vọt đi, “choang” một tiếng, làm vỡ kính cửa sổ của một nhà. Cả nhóm đều giật mình.
+= Có người nói nhỏ: “Chạy mau!” Lý Minh lại giữ mọi người lại: “Chúng mình làm sai thì phải đi xin lỗi.” Thế là cả nhóm cùng đến gõ cửa nhà ấy.
+= Người ra mở cửa là một ông cụ. Nghe các cậu bé xin lỗi xong, ông cụ không những không giận mà còn khen các cậu thật thà. Các cậu dùng tiền tiêu vặt của mình thay kính mới cho ông, ông cụ cũng chỉ cho các cậu một sân bóng an toàn hơn gần đó. Từ đó trở đi, cả nhóm đều ra đấy đá bóng.
+! Đề thật có nhân vật dạng "李明和伙伴们" – nhớ kể cả nhóm, không chỉ một người.
+! Từ tượng thanh “啪”的一声 và 吓了一跳 giúp tranh 2 sinh động mà rất dễ viết.
+! 不但没有……，还…… – cấu trúc HSK5 đẹp cho đoạn kết.
+
+@@ tranh | 请根据下面四张图，写一篇不少于100字的作文，写出发生在小林身上的故事。 | Ca đêm gặp sự cố máy
+- Tranh 1: Ca đêm, Tiểu Lâm một mình trực trong xưởng, các máy đang chạy bình thường.
+- Tranh 2: Khoảng 2 giờ sáng, đèn đỏ trên một máy nhấp nháy, máy dừng; Tiểu Lâm luống cuống.
+- Tranh 3: Cô hít sâu, bấm nút dừng khẩn cấp, mở sổ ghi chép bảo trì kiểm tra, đồng thời gọi điện cho trưởng ca.
+- Tranh 4: Sáng hôm sau trong buổi họp, trưởng ca khen Tiểu Lâm trước cả tổ.
++ 值夜班、车间、凌晨、红灯、闪、紧张、深吸一口气、急停按钮、维修记录、班长、表扬、自豪
+> 那天晚上，小林第一次一个人在车间值夜班，几台机器都在正常地运行。
+> 凌晨两点左右，一台设备上的红灯突然开始闪，机器也停了下来。小林一下子紧张起来，不知道该先做什么。
+> 她深吸了一口气，让自己冷静下来。她先按下了急停按钮，然后打开维修记录本，按照上面的步骤检查，同时给班长打了电话，把情况说清楚。
+> 第二天早上开会的时候，班长在大家面前表扬了小林，说她遇到问题没有慌乱，处理得又安全又正确。小林听了，心里既高兴又自豪。
+= Tối hôm ấy, Tiểu Lâm lần đầu một mình trực ca đêm trong xưởng, mấy chiếc máy đều chạy bình thường.
+= Khoảng hai giờ sáng, đèn đỏ trên một thiết bị bỗng nhấp nháy, máy cũng dừng lại. Tiểu Lâm lập tức căng thẳng, không biết nên làm gì trước.
+= Cô hít một hơi thật sâu, bắt mình bình tĩnh lại. Cô bấm nút dừng khẩn cấp trước, rồi mở sổ ghi chép bảo trì, kiểm tra theo các bước trong đó, đồng thời gọi điện cho trưởng ca, trình bày rõ tình hình.
+= Sáng hôm sau trong buổi họp, trưởng ca khen Tiểu Lâm trước mọi người, nói cô gặp sự cố mà không hoảng, xử lý vừa an toàn vừa đúng. Tiểu Lâm nghe xong, trong lòng vừa vui vừa tự hào.
+! Tranh 3 nhiều hành động → dùng 先……，然后……，同时…… để kể theo thứ tự.
+! 一下子紧张起来: 起来 sau tính từ = bắt đầu rơi vào trạng thái đó.
+! 既……又…… và 又……又…… đều dùng được để nói hai tính chất/cảm xúc.
+
+@@ tranh | 请根据下面四张图，写一篇不少于100字的作文，写出发生在小东身上的故事。 | Học đi xe đạp
+- Tranh 1: Tiểu Đông nhìn các bạn trong khu nhà đạp xe, rất thèm, nhờ bố dạy.
+- Tranh 2: Bố giữ yên sau, Tiểu Đông đạp loạng choạng; bố vừa buông tay, cậu ngã cả người lẫn xe.
+- Tranh 3: Đầu gối trầy xước, Tiểu Đông khóc đòi bỏ; bố lau nước mắt, động viên.
+- Tranh 4: Vài ngày sau Tiểu Đông tự đạp vững, bố đứng xa vỗ tay.
++ 羡慕、扶着、歪歪扭扭、松手、摔倒、膝盖、鼓励、坚持、稳稳的、鼓掌、放弃
+> 小东看见小区里的孩子们都会骑自行车，心里非常羡慕，就请爸爸教他。
+> 第一天，爸爸在后面扶着车，小东骑得歪歪扭扭的。爸爸刚一松手，他就连人带车摔倒在地上。
+> 小东的膝盖摔破了，他哭着说：“我不学了！”爸爸帮他擦了擦眼泪，鼓励他说：“每个人学骑车都会摔跤，坚持下去就能学会。”
+> 几天以后，小东已经能一个人骑得稳稳的了。他骑了一圈又一圈，爸爸站在远处，高兴地为他鼓掌。小东明白了：只要不放弃，困难总能克服。
+= Tiểu Đông thấy bọn trẻ trong khu nhà đều biết đi xe đạp, trong lòng rất thèm, bèn nhờ bố dạy.
+= Ngày đầu tiên, bố giữ xe ở phía sau, Tiểu Đông đạp xiêu xiêu vẹo vẹo. Bố vừa buông tay, cậu đã ngã cả người lẫn xe xuống đất.
+= Đầu gối Tiểu Đông bị trầy, cậu khóc nói: “Con không học nữa!” Bố lau nước mắt cho cậu, động viên: “Ai học đi xe cũng ngã cả, cố gắng tiếp là sẽ biết đi.”
+= Vài ngày sau, Tiểu Đông đã tự đạp được thật vững. Cậu đạp hết vòng này đến vòng khác, bố đứng ở đằng xa vui vẻ vỗ tay cho cậu. Tiểu Đông hiểu ra: chỉ cần không bỏ cuộc, khó khăn nào rồi cũng vượt qua được.
+! Từ láy tả trạng thái: 歪歪扭扭 (loạng choạng), 稳稳的 (vững vàng) – dễ nhớ, ăn điểm.
+! 一圈又一圈 (hết vòng này đến vòng khác) – mẫu "一 + lượng từ + 又 + 一 + lượng từ".
+! Câu kết 只要……就/总…… nêu bài học gọn trong một câu.
+
+@@ chude | 有人说，成功的秘诀就是坚持。请写一篇不少于200字的作文，谈谈你坚持做一件事的经历和感受。 | Kiên trì làm một việc
+- Kể một việc bạn đã kiên trì làm (học, tập thể dục, tiết kiệm…), lúc khó khăn ra sao và cảm nhận của bạn.
+> 很多人都说，成功的秘诀就是坚持。以前我对这句话没什么感觉，直到去年开始学习汉语，我才真正明白了它的意思。
+> 刚开始学的时候，我每天下班后学一个小时，觉得很有意思。可是两个月以后，工作越来越忙，生词也越来越难，我常常记住了后面的就忘了前面的。有好几次，我都想放弃。后来，我给自己定了一个小规定：不管多累，每天至少学二十分钟。我还把生词写在小卡片上，坐车、排队的时候就拿出来看一看。
+> 就这样，我坚持了一年。现在，我不但能看懂简单的文章，还能用汉语和中国同事聊天了。这次经历让我明白，坚持并不是每天都要做很多，而是每天都不停下来。
+> 总之，只要方向正确，再小的努力，坚持下去也会带来很大的变化。
+= Nhiều người nói bí quyết thành công chính là kiên trì. Trước đây tôi chẳng cảm nhận gì về câu này, mãi đến năm ngoái bắt đầu học tiếng Trung, tôi mới thật sự hiểu ý nghĩa của nó.
+= Lúc mới học, mỗi ngày tan làm tôi học một tiếng, thấy rất thú vị. Nhưng hai tháng sau, công việc ngày càng bận, từ mới cũng ngày càng khó, tôi thường nhớ được cái sau thì quên cái trước. Đã mấy lần tôi muốn bỏ cuộc. Sau đó, tôi tự đặt cho mình một quy định nhỏ: dù mệt đến đâu, mỗi ngày học ít nhất hai mươi phút. Tôi còn viết từ mới lên thẻ nhỏ, lúc đi xe, lúc xếp hàng lại lấy ra xem.
+= Cứ như vậy, tôi kiên trì được một năm. Bây giờ tôi không những đọc hiểu được những bài viết đơn giản mà còn trò chuyện được với đồng nghiệp Trung Quốc bằng tiếng Trung. Trải nghiệm này giúp tôi hiểu rằng kiên trì không phải là ngày nào cũng làm thật nhiều, mà là ngày nào cũng không dừng lại.
+= Tóm lại, chỉ cần đúng hướng, nỗ lực dù nhỏ đến đâu, kiên trì mãi cũng sẽ mang lại thay đổi lớn.
+! Bố cục 4 đoạn: mở (dẫn câu đề bằng lời mình) – trải nghiệm có khó khăn cụ thể – kết quả + điều hiểu ra – kết.
+! Chi tiết cụ thể (二十分钟, 小卡片, 坐车、排队) làm bài thật và dễ đủ chữ.
+! Mẫu câu đáng học: 直到……才……；不管多……，都……；不是……，而是……；再……也…….
+
+@@ chude | 帮助别人的同时，自己也会有收获。请写一篇不少于200字的作文，分享一次你帮助别人或者得到别人帮助的经历。 | Giúp người và được giúp
+- Kể một lần bạn giúp người khác hoặc được người khác giúp, và điều bạn nhận được từ đó.
+> 有人说，帮助别人的同时，自己也会有收获。对这句话，我深有体会。
+> 记得我刚到工厂工作的时候，什么都不懂，连设备的名字都记不住。有一次，我操作机器时出了错，一批产品全都不合格。我又着急又害怕，觉得自己肯定要被批评了。这时，一位老同事走过来，不但没有责怪我，还耐心地教我怎么检查参数，怎么避免同样的错误。那天下班后，他又留下来陪我练习了一个多小时。
+> 后来，我慢慢地熟悉了工作，也成了别人眼中的“老员工”。每当看到新同事手忙脚乱的样子，我就会想起当年的自己，主动去帮助他们。我发现，在帮助别人的过程中，我自己对设备也更加了解了。
+> 所以，帮助是可以传递的。今天别人帮了你，明天你就可以去帮助别人。
+= Có người nói, khi giúp người khác thì bản thân cũng có thu hoạch. Với câu này, tôi rất thấm thía.
+= Nhớ hồi mới vào làm ở nhà máy, tôi cái gì cũng không biết, đến tên thiết bị cũng không nhớ nổi. Có lần tôi vận hành máy bị sai, cả một lô sản phẩm đều không đạt. Tôi vừa cuống vừa sợ, nghĩ chắc chắn sẽ bị phê bình. Lúc ấy một đồng nghiệp lâu năm đi tới, không những không trách tôi mà còn kiên nhẫn chỉ tôi cách kiểm tra thông số, cách tránh lặp lại lỗi đó. Hôm ấy tan ca, anh còn ở lại tập cùng tôi hơn một tiếng.
+= Về sau, tôi dần quen việc, cũng thành “nhân viên lâu năm” trong mắt người khác. Mỗi khi thấy đồng nghiệp mới luống cuống tay chân, tôi lại nhớ đến mình năm ấy và chủ động giúp họ. Tôi phát hiện, trong quá trình giúp người khác, chính tôi cũng hiểu thiết bị hơn.
+= Vì vậy, sự giúp đỡ có thể truyền đi. Hôm nay người khác giúp bạn, ngày mai bạn có thể đi giúp người khác.
+! Đề cho chọn "giúp người" HOẶC "được giúp" – bài mẫu kể cả hai chiều, nối bằng 后来.
+! 每当……就…… (mỗi khi… lại…) – mẫu câu HSK5 rất hay dùng.
+! Đoạn kết ngắn nhưng quay lại đúng chủ đề "帮助……收获".
+
+@@ chude | 生活中的一些小改变，有时会带来很大的不同。请写一篇不少于200字的作文，谈谈你的一个改变以及它带给你的影响。 | Một thay đổi nhỏ
+- Kể một thay đổi (thói quen, cách nghĩ, công việc…) của bạn và ảnh hưởng của nó.
+> 生活中的一些小改变，有时会带来很大的不同。对我来说，这个改变就是早起。
+> 以前，我是一个典型的“夜猫子”，晚上玩手机玩到一两点，早上总是到最后一分钟才起床，饭也来不及吃，就匆匆忙忙去上班。一整天都没有精神，工作效率也很低。去年春天，我下决心改变自己：每天晚上十一点前睡觉，早上六点起床。
+> 刚开始的一个星期非常难受，闹钟响了好几遍我都不想起来。但是慢慢地，我习惯了。现在，我早上有时间跑步、吃早饭，还能学半个小时汉语。上班的时候，我精力充沛，心情也好了很多。
+> 这个小小的改变让我明白，生活的质量常常不取决于大事，而取决于每天的小习惯。只要愿意迈出第一步，每个人都能让自己的生活变得更好。
+= Một vài thay đổi nhỏ trong cuộc sống đôi khi mang lại khác biệt rất lớn. Với tôi, thay đổi đó là dậy sớm.
+= Trước đây tôi là một “cú đêm” điển hình, tối chơi điện thoại đến một hai giờ, sáng lúc nào cũng đến phút cuối mới dậy, cơm cũng không kịp ăn, vội vội vàng vàng đi làm. Cả ngày không có tinh thần, hiệu suất làm việc cũng rất thấp. Mùa xuân năm ngoái, tôi quyết tâm thay đổi bản thân: mỗi tối ngủ trước mười một giờ, sáng sáu giờ dậy.
+= Tuần đầu tiên vô cùng khó chịu, chuông báo thức reo mấy lần tôi vẫn không muốn dậy. Nhưng dần dần tôi quen. Bây giờ buổi sáng tôi có thời gian chạy bộ, ăn sáng, còn học được nửa tiếng tiếng Trung. Lúc đi làm tôi tràn đầy năng lượng, tâm trạng cũng tốt hơn nhiều.
+= Thay đổi nho nhỏ này giúp tôi hiểu rằng chất lượng cuộc sống thường không quyết định bởi việc lớn, mà bởi những thói quen nhỏ mỗi ngày. Chỉ cần sẵn lòng bước bước đầu tiên, ai cũng có thể làm cuộc sống của mình tốt đẹp hơn.
+! So sánh TRƯỚC – SAU là cách dễ nhất để viết đề "thay đổi": 以前…… / 现在…….
+! 不取决于……，而取决于…… – cấu trúc đối lập, dùng cho câu chốt.
+! Từ ngữ hình ảnh: 夜猫子 (cú đêm), 精力充沛 (tràn đầy năng lượng).
+
+@@ chude | 每个人都会犯错误，重要的是从错误中学到什么。请写一篇不少于200字的作文，写一次你犯错的经历和你从中得到的教训。 | Một lần mắc lỗi
+- Kể một lỗi bạn từng mắc, hậu quả, cách bạn xử lý và bài học rút ra.
+> 每个人都会犯错误，重要的是从错误中学到什么。我至今还记得自己在工作中犯过的一个错误。
+> 那时我刚当上小组长，觉得自己经验已经很丰富了。有一次换生产型号，我为了节省时间，没有按照检查表一项一项地确认，就让机器开始生产。结果半个小时以后，质检部门发现产品尺寸不对，这一批产品全部要重新加工，整个小组加班到深夜。
+> 第二天，我主动向经理承认了错误，也向组员们道了歉。从那以后，不管多忙，我都会认真地按照检查表做完每一步，还把这个经历讲给新来的同事听。
+> 这次教训让我懂得，为了“省时间”而走捷径，往往会浪费更多的时间。犯错并不可怕，可怕的是不愿意面对它。只有认真反思，错误才能变成进步的机会。
+= Ai cũng có lúc mắc lỗi, điều quan trọng là học được gì từ lỗi đó. Đến giờ tôi vẫn nhớ một lỗi mình từng mắc trong công việc.
+= Hồi đó tôi vừa lên tổ trưởng, nghĩ mình đã nhiều kinh nghiệm lắm rồi. Có lần đổi mã sản phẩm, để tiết kiệm thời gian, tôi không xác nhận từng mục theo bảng kiểm tra mà đã cho máy chạy sản xuất. Kết quả nửa tiếng sau, bộ phận kiểm tra chất lượng phát hiện kích thước sản phẩm sai, cả lô này phải gia công lại, cả tổ tăng ca đến khuya.
+= Hôm sau, tôi chủ động nhận lỗi với quản lý, cũng xin lỗi các tổ viên. Từ đó trở đi, dù bận thế nào tôi cũng làm hết từng bước theo bảng kiểm tra, còn kể lại chuyện này cho đồng nghiệp mới nghe.
+= Bài học này giúp tôi hiểu, vì “tiết kiệm thời gian” mà đi đường tắt thì thường lại tốn nhiều thời gian hơn. Mắc lỗi không đáng sợ, đáng sợ là không muốn đối mặt với nó. Chỉ có nghiêm túc nhìn lại, lỗi mới trở thành cơ hội tiến bộ.
+! Kể lỗi theo trình tự: nguyên nhân (为了节省时间) → hậu quả (结果……) → cách xử lý (主动承认) → thay đổi (从那以后).
+! 只有……才…… (chỉ có… mới…) khác 只要……就…… (chỉ cần… là…) – điều kiện bắt buộc vs điều kiện đủ.
+
+@@ chude | 学习一门外语，不仅是学习一种语言，也是认识一种文化。请写一篇不少于200字的作文，谈谈你学习外语的经历和体会。 | Học ngoại ngữ và văn hóa
+- Kể trải nghiệm học ngoại ngữ của bạn (ví dụ tiếng Trung), có ví dụ về khác biệt văn hóa.
+> 学习一门外语，不仅是学习一种语言，也是认识一种文化。在学习汉语的过程中，我对这句话有了很深的体会。
+> 刚开始，我以为学汉语就是背生词、记语法。可是第一次和中国朋友吃饭时，我就闹了笑话。朋友给我夹菜，我连忙说“不要，不要”，结果大家都愣住了。后来朋友告诉我，在中国，给客人夹菜是表示热情，这时可以说“谢谢，我自己来”。从那以后，我开始注意语言背后的习惯和文化。
+> 慢慢地，我发现很多说法都和文化有关。比如有些中国人见面时会问“吃了吗”，并不是真的想请你吃饭，而是打招呼的一种方式。了解了这些，我和中国同事的交流也变得更加自然了。
+> 总之，学外语打开的不只是一扇语言的门，更是一扇了解世界的窗户。
+= Học một ngoại ngữ không chỉ là học một ngôn ngữ, mà còn là làm quen với một nền văn hóa. Trong quá trình học tiếng Trung, tôi rất thấm thía câu này.
+= Lúc đầu, tôi tưởng học tiếng Trung chỉ là học thuộc từ mới, nhớ ngữ pháp. Nhưng lần đầu đi ăn cùng bạn Trung Quốc, tôi đã gây chuyện cười. Bạn gắp thức ăn cho tôi, tôi vội nói “Không cần, không cần”, kết quả mọi người đều sững lại. Sau này bạn bảo tôi, ở Trung Quốc gắp thức ăn cho khách là thể hiện sự nhiệt tình, lúc ấy có thể nói “Cảm ơn, để tôi tự gắp”. Từ đó, tôi bắt đầu chú ý đến thói quen và văn hóa đằng sau ngôn ngữ.
+= Dần dần, tôi phát hiện nhiều cách nói đều liên quan đến văn hóa. Ví dụ có người Trung Quốc gặp nhau hay hỏi “Ăn cơm chưa”, không phải thật sự muốn mời bạn ăn, mà là một cách chào hỏi. Hiểu được những điều này, tôi giao tiếp với đồng nghiệp Trung Quốc cũng tự nhiên hơn.
+= Tóm lại, học ngoại ngữ mở ra không chỉ một cánh cửa ngôn ngữ, mà còn là một ô cửa sổ để hiểu thế giới.
+! Một câu chuyện "闹笑话" (gây chuyện cười) cụ thể làm bài chủ đề văn hóa có sức sống.
+! 并不是……，而是…… – phủ định cách hiểu sai rồi nêu cách hiểu đúng.
+! Câu kết dùng hình ảnh 门 – 窗户, dựa vào chính câu đề nhưng không chép lại.
+
+@@ chude | 在我们的成长过程中，总有一些人给我们留下深刻的印象。请写一篇不少于200字的作文，介绍一位对你影响很大的人。 | Người ảnh hưởng lớn đến tôi
+- Giới thiệu một người (người thân, thầy cô, đồng nghiệp…): người đó thế nào, có chuyện gì, ảnh hưởng gì đến bạn.
+> 在我的成长过程中，对我影响最大的人是我的外婆。
+> 外婆没有上过几年学，但她是我见过最勤劳、最乐观的人。小时候，父母在外地工作，我一直跟着外婆生活。她每天天不亮就起床，喂鸡、做饭、下地干活，我从来没听她抱怨过一句。有一年家里的庄稼被大雨冲坏了，大人们都很发愁，外婆却说：“地还在，人还在，明年再种就是了。”
+> 外婆常常对我说：“做人要踏实，答应别人的事一定要做到。”这句话我一直记在心里。上学时，我遇到困难想放弃，就会想起外婆在田里弯着腰干活的样子。
+> 现在外婆已经八十多岁了，我也工作了。虽然不能常回家看她，但她教给我的勤劳和乐观，会一直陪伴着我。
+= Trong quá trình trưởng thành của tôi, người ảnh hưởng đến tôi nhiều nhất là bà ngoại.
+= Bà ngoại chẳng đi học được mấy năm, nhưng bà là người chăm chỉ và lạc quan nhất mà tôi từng gặp. Hồi nhỏ, bố mẹ làm việc ở xa, tôi luôn sống cùng bà. Ngày nào bà cũng dậy từ lúc trời chưa sáng, cho gà ăn, nấu cơm, ra đồng làm việc, tôi chưa bao giờ nghe bà than phiền một câu. Có một năm mùa màng nhà tôi bị mưa lớn làm hỏng, người lớn đều rầu rĩ, bà lại nói: “Đất vẫn còn, người vẫn còn, sang năm trồng lại là được.”
+= Bà thường nói với tôi: “Làm người phải chân chất, đã hứa với ai thì nhất định phải làm được.” Câu này tôi luôn ghi nhớ. Đi học gặp khó khăn muốn bỏ cuộc, tôi lại nhớ đến dáng bà cúi lưng làm việc ngoài đồng.
+= Bây giờ bà đã ngoài tám mươi, tôi cũng đã đi làm. Tuy không thể thường xuyên về thăm bà, nhưng sự chăm chỉ và lạc quan bà dạy tôi sẽ luôn đi cùng tôi.
+! Tả người: nêu 1–2 phẩm chất (勤劳、乐观) rồi chứng minh bằng chuyện cụ thể và câu nói của người đó.
+! Lời nói trực tiếp của nhân vật giúp bài có chiều sâu mà không cần từ khó.
+
+@@ chude | 手机给我们的生活带来了很多方便，也带来了一些问题。请写一篇不少于200字的作文，结合你的经历，谈谈你的看法。 | Điện thoại và cuộc sống
+- Nêu quan điểm của bạn về điện thoại, có kể trải nghiệm của chính bạn.
+> 手机给我们的生活带来了很多方便，也带来了一些问题。在我看来，关键在于怎么使用它。
+> 手机的好处是很明显的。我在外地工作，每天晚上都能和家人视频聊天；买东西、坐车、交水电费，打开手机几分钟就能完成；遇到不认识的汉字，用手机一查就知道了。
+> 但是，手机也让我浪费了不少时间。以前，我一有空就刷短视频，常常不知不觉就看到了半夜，第二天上班没有精神。后来我意识到了这个问题，给自己定了规矩：睡前一个小时不看手机，吃饭的时候把手机放在一边。刚开始很不习惯，一个月以后，我的睡眠变好了，和家人聊天的时间也多了。
+> 总之，手机本身没有好坏，就看我们是让它为我们服务，还是被它控制。只要合理使用，它就能让生活变得更美好。
+= Điện thoại mang lại nhiều tiện lợi cho cuộc sống của chúng ta, cũng mang lại một số vấn đề. Theo tôi, mấu chốt nằm ở cách sử dụng.
+= Lợi ích của điện thoại rất rõ ràng. Tôi làm việc xa nhà, tối nào cũng gọi video với gia đình được; mua đồ, đi xe, đóng tiền điện nước, mở điện thoại vài phút là xong; gặp chữ Hán không biết, tra điện thoại là biết ngay.
+= Nhưng điện thoại cũng làm tôi lãng phí không ít thời gian. Trước kia, hễ rảnh là tôi lướt video ngắn, thường bất giác xem đến nửa đêm, hôm sau đi làm không có tinh thần. Sau đó tôi nhận ra vấn đề này, tự đặt quy tắc: một tiếng trước khi ngủ không xem điện thoại, lúc ăn cơm để điện thoại sang một bên. Lúc đầu rất không quen, một tháng sau, giấc ngủ của tôi tốt lên, thời gian trò chuyện với gia đình cũng nhiều hơn.
+= Tóm lại, bản thân điện thoại không tốt cũng không xấu, chỉ là ta để nó phục vụ ta hay để nó điều khiển ta. Chỉ cần dùng hợp lý, nó sẽ khiến cuộc sống tốt đẹp hơn.
+! Đề "hai mặt": đoạn 2 nói mặt tốt, đoạn 3 nói mặt xấu + trải nghiệm, đoạn 4 kết luận – rất dễ đủ 200 chữ.
+! 一……就…… (hễ… là…), 不知不觉 (bất giác), 是……还是…… dùng tự nhiên trong bài.
+
+@@ chude | 很多事情的“第一次”都让人难忘。请写一篇不少于200字的作文，写一写你难忘的一个“第一次”。 | Một “lần đầu tiên” khó quên
+- Kể một "lần đầu" của bạn (đi làm, đi xa, đứng máy, phát biểu…), cảm xúc trước – trong – sau.
+> 很多事情的“第一次”都让人难忘，而我最难忘的，是第一次一个人出国工作。
+> 那年我二十三岁，公司派我去中国的工厂学习三个月。出发前，我既兴奋又紧张：兴奋的是终于有机会看看外面的世界，紧张的是我的汉语还说得很不好。到了那里的第一天，我连怎么坐公交车都不知道，在车站站了半个多小时，最后还是一位热心的阿姨把我送上了车。
+> 在工厂里，同事们说话很快，我常常听不懂，只好一边用手机翻译，一边用手比画。为了跟上大家，我每天晚上都把白天听到的新词记下来，第二天再拿去用。三个月后，我已经能和同事们开玩笑了。
+> 这个“第一次”让我变得更加独立，也让我明白：很多事情看起来很难，可是只要勇敢地迈出第一步，就会发现自己比想象中更强大。
+= Nhiều việc “lần đầu tiên” đều khó quên, còn điều tôi khó quên nhất là lần đầu một mình ra nước ngoài làm việc.
+= Năm ấy tôi hai mươi ba tuổi, công ty cử tôi sang nhà máy ở Trung Quốc học ba tháng. Trước khi đi, tôi vừa háo hức vừa căng thẳng: háo hức vì cuối cùng cũng có cơ hội nhìn thế giới bên ngoài, căng thẳng vì tiếng Trung của tôi còn nói rất kém. Ngày đầu đến nơi, tôi đến cách đi xe buýt cũng không biết, đứng ở bến hơn nửa tiếng, cuối cùng vẫn là một cô nhiệt tình đưa tôi lên xe.
+= Trong nhà máy, đồng nghiệp nói rất nhanh, tôi thường nghe không hiểu, đành vừa dùng điện thoại dịch vừa ra hiệu bằng tay. Để theo kịp mọi người, tối nào tôi cũng ghi lại những từ mới nghe được ban ngày, hôm sau đem ra dùng. Ba tháng sau, tôi đã có thể đùa vui với đồng nghiệp.
+= “Lần đầu tiên” này giúp tôi tự lập hơn, cũng giúp tôi hiểu: nhiều việc trông thì khó, nhưng chỉ cần dũng cảm bước bước đầu tiên, sẽ thấy mình mạnh mẽ hơn mình tưởng.
+! 既……又……：……的是……，……的是…… – giải thích hai cảm xúc, rất "điểm cao" mà dễ dùng.
+! Kể theo thời gian trước – trong – sau, mỗi giai đoạn một đoạn.
+
+@@ tu | 请结合下列词语（要全部使用，顺序不分先后），写一篇80字左右的短文：毕业、紧张、简历、终于、珍惜 | 5 từ: tốt nghiệp – xin việc
+- Dạng câu 99 đề HSK 2.0: dùng đủ 5 từ, khoảng 80 chữ.
+> 毕业以后，我开始找工作。我在网上投了很多份简历，可是一直没有消息，心里非常紧张。后来，我认真修改了简历，又请老师帮我练习面试。一个月以后，我终于收到了一家公司的通知。这份工作来得很不容易，所以我非常珍惜，每天都努力地学习新东西，希望能早点儿成为一名优秀的员工。
+= Tốt nghiệp xong, tôi bắt đầu tìm việc. Tôi gửi rất nhiều hồ sơ trên mạng nhưng mãi không có tin, trong lòng rất lo lắng. Sau đó, tôi sửa lại hồ sơ cẩn thận, còn nhờ thầy giúp tôi tập phỏng vấn. Một tháng sau, cuối cùng tôi cũng nhận được thông báo của một công ty. Công việc này đến không dễ dàng nên tôi rất trân trọng, ngày nào cũng chăm chỉ học điều mới, mong sớm trở thành một nhân viên xuất sắc.
+! Xếp 5 từ thành một mạch chuyện: 毕业 → 简历 → 紧张 → 终于 → 珍惜. Viết xong đếm lại đủ 5 từ.
+
+@@ tu | 请结合下列词语（要全部使用，顺序不分先后），写一篇80字左右的短文：周末、打扫、整齐、心情、轻松 | 5 từ: dọn phòng cuối tuần
+- Dạng câu 99 đề HSK 2.0: dùng đủ 5 từ, khoảng 80 chữ.
+> 这个周末天气很好，我决定把房间好好打扫一下。我先把桌子上的书和文件放回书架，又把衣服洗干净、叠整齐，最后把地板拖了一遍。虽然忙了一上午，有点儿累，但是看着干干净净的房间，我的心情特别好。我发现，打扫房间不只是让家里变干净，也能让人觉得轻松，好像把一周的烦恼也一起扫走了。
+= Cuối tuần này trời đẹp, tôi quyết định dọn dẹp phòng thật kỹ. Tôi cất sách và giấy tờ trên bàn về giá sách trước, rồi giặt sạch quần áo, gấp gọn gàng, cuối cùng lau sàn một lượt. Tuy bận cả buổi sáng, hơi mệt, nhưng nhìn căn phòng sạch sẽ, tâm trạng tôi đặc biệt tốt. Tôi phát hiện dọn phòng không chỉ làm nhà sạch mà còn khiến người ta thấy nhẹ nhõm, như thể quét sạch cả những phiền muộn của một tuần.
+! Câu chữ 把 (把房间打扫一下, 把衣服叠整齐) là ngữ pháp HSK4–5 nên dùng vài lần trong bài.
+
+@@ tu | 请结合下列词语（要全部使用，顺序不分先后），写一篇80字左右的短文：健康、坚持、锻炼、效果、身体 | 5 từ: tập thể dục
+- Dạng câu 99 đề HSK 2.0: dùng đủ 5 từ, khoảng 80 chữ.
+> 以前我的身体不太好，常常感冒，工作的时候也没有精神。医生告诉我，要想健康，最好的办法就是锻炼。于是，我开始每天下班后跑步半个小时。刚开始的时候我跑不了多远，可是我一直坚持着。三个月以后，效果非常明显：我很少感冒了，睡眠也比以前好多了。我觉得，锻炼不在于一次做多少，而在于每天坚持。
+= Trước đây sức khỏe tôi không tốt lắm, hay bị cảm, lúc làm việc cũng không có tinh thần. Bác sĩ bảo tôi muốn khỏe thì cách tốt nhất là tập thể dục. Thế là tôi bắt đầu mỗi ngày tan làm chạy bộ nửa tiếng. Lúc đầu tôi chạy không được bao xa, nhưng tôi luôn kiên trì. Ba tháng sau hiệu quả rất rõ: tôi ít khi bị cảm, giấc ngủ cũng tốt hơn trước nhiều. Tôi thấy tập luyện không ở chỗ một lần làm bao nhiêu, mà ở chỗ ngày nào cũng kiên trì.
+! 不在于……，而在于…… – câu chốt gọn, dùng được cho rất nhiều đề.
+
+@@ tu | 请结合下列词语（要全部使用，顺序不分先后），写一篇80字左右的短文：机器、故障、检查、及时、避免 | 5 từ: kiểm tra máy
+- Dạng câu 99 đề HSK 2.0: dùng đủ 5 từ, khoảng 80 chữ.
+> 在工厂里，机器出了故障会影响整条生产线。所以，我们每天上班前都要对设备进行检查，看看有没有声音不正常、温度太高或者漏油的地方。一旦发现问题，就要及时报告，及时处理。有一次，我发现一台机器的皮带有点儿松，马上告诉了维修师傅。师傅说，幸好发现得早，避免了一次大的故障。从那以后，我做检查更认真了。
+= Trong nhà máy, máy hỏng sẽ ảnh hưởng cả dây chuyền. Vì vậy mỗi ngày trước giờ làm chúng tôi đều phải kiểm tra thiết bị, xem có chỗ nào tiếng kêu bất thường, nhiệt độ quá cao hay rò dầu không. Một khi phát hiện vấn đề thì phải báo cáo kịp thời, xử lý kịp thời. Có lần tôi phát hiện dây đai của một máy hơi chùng, liền báo ngay cho thợ bảo trì. Bác thợ nói may mà phát hiện sớm, tránh được một sự cố lớn. Từ đó, tôi kiểm tra càng cẩn thận hơn.
+! 对……进行检查 là cách nói trang trọng hay gặp trong văn bản kỹ thuật; 一旦……就…… = một khi… thì….
+
+# ===== HSK4 câu 70 (bản 3.0): đoạn văn ≥80 chữ – đề và bài mẫu TỰ SOẠN =====
+@@ doan80 | 请写一篇短文，介绍一个对你影响很大的人，不少于80字。 | Một người ảnh hưởng lớn đến bạn
+- Kể về một người (thầy cô, người thân, bạn bè…): người đó thế nào, đã làm gì cho bạn, bạn thay đổi ra sao.
++ 影响、耐心、鼓励、从来不、放弃、感谢、像……一样
+> 对我影响最大的人是我的高中数学老师王老师。那时候我的数学成绩很差，每次考试都不及格，我都想放弃了。王老师没有批评我，而是每天下课以后耐心地给我讲题。他常常鼓励我说：“慢慢来，你一定可以的。”一年以后，我的数学成绩提高了很多。我非常感谢王老师，希望以后我也能像他一样帮助别人。
+= Người ảnh hưởng lớn nhất đến tôi là thầy Vương dạy toán hồi cấp ba. Khi đó điểm toán của tôi rất kém, lần thi nào cũng không đạt, tôi đã muốn bỏ cuộc. Thầy Vương không phê bình tôi mà ngày nào tan học cũng kiên nhẫn giảng bài cho tôi. Thầy thường động viên: “Cứ từ từ, em nhất định làm được.” Một năm sau, điểm toán của tôi tiến bộ rất nhiều. Tôi rất biết ơn thầy, mong sau này tôi cũng có thể giúp người khác như thầy.
+! Câu mở trả lời thẳng đề: 对我影响最大的人是……. Kết bằng cảm nghĩ + mong muốn (希望以后……).
+! 没有……，而是…… (không… mà là…) là cấu trúc HSK4 dễ dùng, làm câu văn có nhịp.
+
+@@ doan80 | 请写一篇短文，说说你的一个好习惯，不少于80字。 | Một thói quen tốt của bạn
+- Thói quen là gì, bắt đầu từ khi nào, vì sao, nó giúp gì cho bạn.
++ 习惯、坚持、记录、计划、效率、越来越
+> 我有一个好习惯，就是每天晚上睡觉以前写下第二天要做的事情。这个习惯是我刚开始工作的时候养成的。那时候工作很多，我常常忘记一些重要的事。后来我开始写计划，每做完一件事就画一个勾。这样做以后，我的工作效率越来越高，心情也轻松多了。我已经坚持了三年，以后还会一直坚持下去。
+= Tôi có một thói quen tốt là mỗi tối trước khi ngủ viết ra những việc cần làm ngày hôm sau. Thói quen này tôi hình thành khi mới bắt đầu đi làm. Khi đó công việc nhiều, tôi hay quên một số việc quan trọng. Sau này tôi bắt đầu viết kế hoạch, làm xong việc nào thì đánh một dấu tích. Từ khi làm vậy, hiệu suất công việc của tôi ngày càng cao, tâm trạng cũng nhẹ nhõm hơn nhiều. Tôi đã kiên trì ba năm, sau này vẫn sẽ tiếp tục.
+! Khung: thói quen là gì → bắt đầu từ khi nào, vì sao → làm thế nào → kết quả → sẽ tiếp tục.
+! 坚持下去 (tiếp tục kiên trì) – bổ ngữ xu hướng 下去 nghĩa "tiếp tục".
+
+@@ doan80 | 请写一篇短文，介绍一下你的家乡，不少于80字。 | Giới thiệu quê hương
+- Quê ở đâu, có gì đặc biệt (cảnh, món ăn, con người), bạn nhớ gì nhất.
++ 家乡、位于、风景、特色、热情、欢迎、值得
+> 我的家乡在越南北部的一个小城市，离河内大概两个小时的车程。我的家乡不大，但是风景很美，城市旁边有山也有河。这里最有特色的是米粉，又便宜又好吃，很多游客专门来吃。家乡的人都很热情，看到外地人总是愿意帮忙。虽然我现在在外地工作，但是我常常想念家乡。欢迎大家有机会去我的家乡看看。
+= Quê tôi ở một thành phố nhỏ miền Bắc Việt Nam, cách Hà Nội khoảng hai tiếng đi xe. Quê tôi không lớn nhưng phong cảnh rất đẹp, cạnh thành phố có núi có sông. Đặc sắc nhất ở đây là phở/bún gạo, vừa rẻ vừa ngon, nhiều khách du lịch đến chỉ để ăn. Người quê tôi rất nhiệt tình, thấy người nơi khác luôn sẵn lòng giúp đỡ. Tuy giờ tôi làm việc ở nơi khác nhưng tôi thường nhớ quê. Mời mọi người có dịp thì đến quê tôi xem thử.
+! Đi từ chung đến riêng: vị trí → cảnh → món ăn → con người → tình cảm của mình.
+! 又……又…… và 虽然……但是…… là hai cấu trúc chắc ăn nhất cho đoạn 80 chữ.
+
+@@ doan80 | 请写一篇短文，说说你周末一般怎么过，不少于80字。 | Cuối tuần của bạn
+- Kể một cuối tuần bình thường: sáng, chiều, tối làm gì; bạn thấy thế nào.
++ 一般、睡懒觉、打扫、逛、放松、充实
+> 我平时工作很忙，所以周末一般过得比较轻松。星期六早上我会睡个懒觉，起床以后先把房间打扫干净。下午我常常和朋友去逛街或者看电影，有时候也去咖啡馆看看书。星期天我会在家做几个菜，晚上给爸爸妈妈打个电话，聊聊这一周的生活。这样的周末虽然简单，但是让我觉得很放松，也很充实。
+= Ngày thường tôi làm việc rất bận nên cuối tuần thường trôi qua khá thoải mái. Sáng thứ Bảy tôi sẽ ngủ nướng một chút, dậy xong thì dọn phòng sạch sẽ trước. Buổi chiều tôi thường cùng bạn bè đi dạo phố hoặc xem phim, có lúc đến quán cà phê đọc sách. Chủ nhật tôi ở nhà nấu vài món, buổi tối gọi điện cho bố mẹ, kể chuyện cuộc sống trong tuần. Cuối tuần như vậy tuy đơn giản nhưng khiến tôi thấy rất thư giãn, cũng rất trọn vẹn.
+! Sắp theo thời gian (早上 → 下午 → 晚上) là cách dễ nhất để bài có trình tự.
+! Động từ lặp / 一下 làm câu tự nhiên: 看看书, 聊聊, 打个电话.
+
+@@ doan80 | 请写一篇短文，说说你学习汉语的方法，不少于80字。 | Cách bạn học tiếng Trung
+- Bạn học từ vựng, nghe, nói, viết thế nào; cách nào hiệu quả nhất; lời khuyên.
++ 方法、复习、提高、有用、比如、除了……以外
+> 我学习汉语已经一年多了，我觉得最有用的方法是每天坚持一点儿。我每天早上用二十分钟复习生词，晚上听一段中文对话。除了上课以外，我还经常和中国同事聊天，不懂的词就马上问。比如上个星期，我学会了“加班”和“请假”这两个词，第二天就用上了。我觉得学语言不能着急，只要每天都学，水平就一定会提高。
+= Tôi học tiếng Trung đã hơn một năm, tôi thấy cách hữu ích nhất là ngày nào cũng kiên trì một chút. Mỗi sáng tôi dành hai mươi phút ôn từ mới, buổi tối nghe một đoạn hội thoại tiếng Trung. Ngoài giờ học, tôi còn thường nói chuyện với đồng nghiệp người Trung Quốc, từ nào không hiểu thì hỏi ngay. Ví dụ tuần trước tôi học được hai từ “tăng ca” và “xin nghỉ phép”, hôm sau đã dùng được. Tôi thấy học ngoại ngữ không thể nóng vội, chỉ cần ngày nào cũng học thì trình độ nhất định sẽ tiến bộ.
+! Có ví dụ cụ thể (比如……) làm đoạn văn thuyết phục hơn hẳn câu chung chung.
+! 只要……就…… – câu kết dạng lời khuyên rất hợp đề "phương pháp".
+
+@@ doan80 | 请写一篇短文，介绍一次让你难忘的帮助，不少于80字。 | Một lần được giúp đỡ khó quên
+- Lúc nào bạn gặp khó khăn, ai đã giúp, giúp thế nào, bạn cảm thấy gì.
++ 难忘、迷路、着急、主动、热情、感动
+> 我第一次来中国的时候，有一件事让我很难忘。那天我一个人去火车站，可是在地铁站里迷路了。我的汉语不好，手机也没电了，心里特别着急。这时候，一个年轻的女孩主动走过来问我需要什么帮助。她不但给我指了路，还陪我走到了火车站。我想请她喝杯咖啡，她笑着说不用。到现在我还常常想起她，非常感动。
+= Lần đầu tôi đến Trung Quốc có một chuyện khiến tôi rất khó quên. Hôm đó tôi đi ga tàu một mình nhưng bị lạc trong ga tàu điện ngầm. Tiếng Trung của tôi không tốt, điện thoại lại hết pin, trong lòng rất sốt ruột. Lúc đó một cô gái trẻ chủ động đến hỏi tôi cần giúp gì. Cô ấy không những chỉ đường cho tôi mà còn đi cùng tôi đến tận ga tàu. Tôi muốn mời cô ấy cốc cà phê, cô ấy cười nói không cần. Đến giờ tôi vẫn thường nhớ đến cô ấy, rất cảm động.
+! Câu chuyện có "khó khăn → người giúp → kết quả → cảm xúc" là đủ một đoạn trọn vẹn.
+! 不但……还…… nhấn mạnh việc giúp vượt mong đợi.
+
+# ===== HSK6 câu 81 (bản 3.0): văn bản ứng dụng ≥150 chữ =====
+@@ ungdung | 你的钱包在公司餐厅丢了，请写一则寻物启事，不少于150字。 | Thông báo tìm đồ: mất ví ở nhà ăn
+- Thể thức 启事: tiêu đề – mô tả thời gian, địa điểm, đồ vật – cách liên hệ – lời cảm ơn – ký tên, ngày.
++ 寻物启事、不慎、遗失、内有、拾到、归还、不胜感激、联系方式
+> 寻物启事
+> 本人于12月5日（星期五）中午12点左右，在公司一楼员工餐厅用餐时，不慎将钱包遗失。钱包为黑色皮质，长约十五厘米，内有身份证、工作证、两张银行卡以及少量现金。其中身份证和工作证对我非常重要，丢失后给我的工作和生活带来了很大的不便。
+> 如有同事拾到，请与我联系，或直接交到一楼前台。现金可作为感谢，只希望证件能够归还。对您的帮助，我将不胜感激！
+> 联系人：生产部 阮明
+> 联系电话：138xxxxxxxx
+> 2026年12月6日
+= Thông báo tìm đồ
+= Khoảng 12 giờ trưa ngày 5/12 (thứ Sáu), khi ăn ở nhà ăn nhân viên tầng một của công ty, tôi sơ ý đánh rơi ví. Ví bằng da màu đen, dài khoảng mười lăm xăng-ti-mét, bên trong có chứng minh thư, thẻ nhân viên, hai thẻ ngân hàng và một ít tiền mặt. Trong đó chứng minh thư và thẻ nhân viên rất quan trọng với tôi, mất rồi gây rất nhiều bất tiện cho công việc và cuộc sống.
+= Nếu đồng nghiệp nào nhặt được, xin liên hệ với tôi, hoặc gửi trực tiếp ở quầy lễ tân tầng một. Tiền mặt xin coi như lời cảm ơn, chỉ mong giấy tờ được trả lại. Tôi vô cùng biết ơn sự giúp đỡ của anh chị!
+= Người liên hệ: Bộ phận sản xuất – Nguyễn Minh
+= Điện thoại: 138xxxxxxxx
+= Ngày 6 tháng 12 năm 2026
+! Đủ 4 thông tin bắt buộc: thời gian, địa điểm, đặc điểm đồ vật, cách liên hệ.
+! Văn trang trọng: 本人于……, 不慎将……遗失, 如有……请……, 不胜感激.
+
+@@ ungdung | 公司下周六要组织员工去郊外活动，请你以人事部的名义写一份通知，不少于150字。 | Thông báo: công ty tổ chức đi dã ngoại
+- Thể thức 通知: tiêu đề – nội dung (mục đích, thời gian, địa điểm, lịch trình, lưu ý, đăng ký) – đơn vị thông báo – ngày.
++ 通知、丰富、组织、集合、报名、注意事项、准时、特此通知
+> 通知
+> 各位同事：
+> 为了丰富大家的业余生活，增进同事之间的交流，公司决定于12月13日（星期六）组织全体员工去郊外的森林公园开展户外活动。
+> 当天早上8点在公司大门口集合，乘坐公司大巴前往，预计下午5点返回。活动内容包括爬山、烧烤和团队游戏，午饭由公司统一安排。
+> 注意事项：请大家穿运动鞋和方便活动的衣服，自带水杯，注意天气变化，带好外套。需要参加的同事请于12月10日前在部门负责人处报名。
+> 希望大家积极参加，准时集合。
+> 特此通知。
+> 人事部
+> 2026年12月6日
+= Thông báo
+= Các đồng nghiệp thân mến:
+= Để làm phong phú đời sống ngoài giờ làm và tăng giao lưu giữa đồng nghiệp, công ty quyết định ngày 13/12 (thứ Bảy) tổ chức cho toàn thể nhân viên đi hoạt động ngoài trời ở công viên rừng ngoại ô.
+= Sáng hôm đó 8 giờ tập trung ở cổng công ty, đi xe khách của công ty, dự kiến 5 giờ chiều về. Nội dung gồm leo núi, nướng BBQ và trò chơi tập thể; bữa trưa do công ty sắp xếp chung.
+= Lưu ý: mọi người đi giày thể thao, mặc quần áo dễ vận động, tự mang bình nước, chú ý thời tiết thay đổi, mang theo áo khoác. Ai tham gia xin đăng ký với phụ trách bộ phận trước ngày 10/12.
+= Mong mọi người tích cực tham gia, tập trung đúng giờ.
+= Trân trọng thông báo.
+= Phòng Nhân sự
+= Ngày 6 tháng 12 năm 2026
+! Thông báo dài 150 chữ chia theo mục: mục đích → thời gian/địa điểm → nội dung → lưu ý → đăng ký.
+! Kết thông báo bằng 特此通知。 và ký tên đơn vị + ngày ở dòng riêng.
+
+@@ ungdung | 你刚搬到新的城市，邻居在你生病时照顾了你，请给他写一封感谢信，不少于150字。 | Thư cảm ơn người hàng xóm
+- Thể thức thư: xưng hô – lời chào – nội dung (chuyện gì, người đó giúp thế nào, ý nghĩa) – lời chúc – ký tên – ngày.
++ 感谢信、尊敬的、照顾、及时、陌生、温暖、报答、此致敬礼
+> 尊敬的李阿姨：
+> 您好！
+> 我是住在您对门的小阮。上个月我刚搬到这个城市，人生地不熟。那天晚上我突然发高烧，一个人在家很害怕。是您听到我的声音后及时敲门，把我送到了医院，还陪我打针到半夜。后来几天，您每天都给我送来热粥和水果，让我很快就好了起来。
+> 在一个陌生的城市，您让我感受到了家的温暖。我一直想好好报答您，却不知道该怎么做，只能先写这封信，表达我最真诚的感谢。以后您有什么需要帮忙的地方，请一定告诉我。
+> 祝您身体健康，万事如意！
+> 此致
+> 敬礼！
+> 小阮
+> 2026年12月6日
+= Kính gửi cô Lý:
+= Cháu chào cô!
+= Cháu là Tiểu Nguyễn ở căn đối diện nhà cô. Tháng trước cháu mới chuyển đến thành phố này, người lạ đất lạ. Tối hôm đó cháu đột nhiên sốt cao, ở nhà một mình rất sợ. Chính cô nghe thấy tiếng cháu đã kịp thời gõ cửa, đưa cháu đến bệnh viện, còn ngồi cùng cháu truyền dịch đến nửa đêm. Mấy ngày sau đó, ngày nào cô cũng mang cháo nóng và hoa quả sang, giúp cháu nhanh chóng khỏe lại.
+= Ở một thành phố xa lạ, cô đã cho cháu cảm nhận được hơi ấm gia đình. Cháu luôn muốn báo đáp cô nhưng không biết nên làm thế nào, chỉ có thể viết lá thư này trước, bày tỏ lòng biết ơn chân thành nhất. Sau này cô có việc gì cần giúp, xin nhất định nói với cháu.
+= Chúc cô mạnh khỏe, vạn sự như ý!
+= Trân trọng
+= kính chào!
+= Tiểu Nguyễn
+= Ngày 6 tháng 12 năm 2026
+! Thư cảm ơn phải có việc cụ thể (sốt cao, đưa đi viện, mang cháo) – chỉ nói "cảm ơn cô đã giúp" là quá chung.
+! 此致 xuống dòng, 敬礼！ sát lề trái dòng sau – thể thức thư tiếng Trung.
+
+# ===== HSK6 câu 82 (bản 3.0): bài viết theo chủ đề ≥300 chữ =====
+@@ chude6 | 有人说“学习是一辈子的事”，你同意这个观点吗？请写一篇不少于300字的文章，谈谈你的看法。 | Học tập là việc cả đời
+- Nêu quan điểm, 2 luận điểm có ví dụ, đoạn nhượng bộ, kết bài.
++ 终身学习、随着、淘汰、以……为例、不可否认、由此可见、与时俱进
+> 随着科技的快速发展，社会对人的要求越来越高。有人说“学习是一辈子的事”，我非常同意这个观点。在我看来，学校教育只是学习的开始，而不是结束。
+> 首先，知识更新的速度越来越快，不学习就会被淘汰。以我所在的工厂为例，十年前大部分工作靠人工完成，现在很多岗位都用上了自动化设备。那些愿意学习新技术的工人成了技术骨干，而拒绝学习的人只能做最简单的工作，甚至失去了工作。
+> 其次，学习不仅是为了工作，也能让生活更丰富。我的一位邻居退休以后开始学画画、学用电脑，现在他每天都很充实，精神比以前还好。可见，学习能让人保持年轻的心态。
+> 不可否认，工作和家庭会占用大量时间，坚持学习并不容易。然而，学习不一定要花很多时间，每天读几页书、听一段课程，日积月累，收获也会非常大。
+> 由此可见，学习确实是一辈子的事。只有不断学习，才能与时俱进，让自己的人生更有价值。
+= Cùng với sự phát triển nhanh của khoa học công nghệ, xã hội đòi hỏi con người ngày càng cao. Có người nói “học tập là việc cả đời”, tôi rất đồng ý với quan điểm này. Theo tôi, giáo dục ở trường chỉ là khởi đầu của việc học chứ không phải kết thúc.
+= Thứ nhất, tốc độ đổi mới tri thức ngày càng nhanh, không học sẽ bị đào thải. Lấy nhà máy nơi tôi làm việc làm ví dụ, mười năm trước phần lớn công việc làm bằng tay, giờ nhiều vị trí đã dùng thiết bị tự động. Những công nhân chịu học công nghệ mới trở thành nòng cốt kỹ thuật, còn người từ chối học chỉ làm được việc đơn giản nhất, thậm chí mất việc.
+= Thứ hai, học tập không chỉ để làm việc mà còn làm cuộc sống phong phú hơn. Một người hàng xóm của tôi sau khi nghỉ hưu bắt đầu học vẽ, học dùng máy tính, giờ ngày nào ông cũng rất bận rộn vui vẻ, tinh thần còn tốt hơn trước. Có thể thấy học tập giúp con người giữ được tâm hồn trẻ trung.
+= Không thể phủ nhận công việc và gia đình chiếm rất nhiều thời gian, kiên trì học không hề dễ. Tuy nhiên, học không nhất thiết tốn nhiều thời gian; mỗi ngày đọc vài trang sách, nghe một đoạn bài giảng, tích tiểu thành đại, thu hoạch cũng sẽ rất lớn.
+= Từ đó có thể thấy học tập thật sự là việc cả đời. Chỉ có không ngừng học hỏi mới theo kịp thời đại, làm cuộc đời mình có giá trị hơn.
+! Đủ 5 phần: mở (nêu quan điểm) – luận điểm 1 có ví dụ – luận điểm 2 có ví dụ – nhượng bộ (不可否认…然而…) – kết (由此可见).
+! Ví dụ ngắn 2–3 câu, phần lớn bài là lý lẽ – khác bài kể chuyện HSK5.
+
+@@ chude6 | 越来越多的工作开始由机器和人工智能完成，有人担心人会因此失业。请写一篇不少于300字的文章，谈谈你的看法。 | Máy móc, AI và việc làm
+- Nêu quan điểm rõ (lo hay không lo), lý lẽ hai mặt, kết luận và lời khuyên.
++ 人工智能、取代、重复性、创造、适应、一方面……另一方面、关键在于
+> 近年来，人工智能发展得非常快，越来越多的工作开始由机器完成。不少人担心，总有一天人会被机器取代而失业。我认为，这种担心可以理解，但是没有必要过于紧张。
+> 一方面，机器确实会取代一部分工作。那些简单、重复性强的工作，比如在生产线上搬运零件、在仓库里清点货物，机器做得又快又准，而且不会累。从这个角度看，一些人的工作方式必然会发生改变。
+> 另一方面，新技术也会创造出很多新的工作。机器需要有人设计、安装、调试和维修，数据需要有人分析，人工智能也需要有人去训练和管理。以自动化工厂为例，虽然普通工人少了，但是工程师和技术员的需求却大大增加了。
+> 当然，并不是每个人都能轻松适应这样的变化。有些年纪大的工人学习新技术比较困难，社会和企业应当为他们提供培训的机会。
+> 总而言之，机器取代的是工作中的一部分，而不是人本身。关键在于我们是否愿意不断学习，让自己去做机器做不了的事情。
+= Mấy năm gần đây trí tuệ nhân tạo phát triển rất nhanh, ngày càng nhiều công việc do máy móc làm. Không ít người lo một ngày nào đó con người sẽ bị máy thay thế mà thất nghiệp. Tôi cho rằng nỗi lo này có thể hiểu được, nhưng không cần quá căng thẳng.
+= Một mặt, máy móc quả thật sẽ thay thế một phần công việc. Những việc đơn giản, lặp lại nhiều, như bê linh kiện trên dây chuyền, kiểm đếm hàng trong kho, máy làm vừa nhanh vừa chính xác, lại không biết mệt. Nhìn từ góc độ này, cách làm việc của một số người chắc chắn sẽ thay đổi.
+= Mặt khác, công nghệ mới cũng tạo ra nhiều công việc mới. Máy móc cần người thiết kế, lắp đặt, căn chỉnh và sửa chữa; dữ liệu cần người phân tích; trí tuệ nhân tạo cũng cần người huấn luyện và quản lý. Lấy nhà máy tự động làm ví dụ, tuy công nhân phổ thông ít đi nhưng nhu cầu kỹ sư và kỹ thuật viên lại tăng mạnh.
+= Đương nhiên không phải ai cũng dễ dàng thích nghi với thay đổi này. Một số công nhân lớn tuổi học công nghệ mới khá khó khăn, xã hội và doanh nghiệp nên tạo cơ hội đào tạo cho họ.
+= Tóm lại, máy móc thay thế một phần của công việc chứ không thay thế con người. Điều then chốt là chúng ta có sẵn lòng không ngừng học hỏi, để mình làm những việc máy không làm được hay không.
+! Đề "có người lo…" → nêu rõ đồng ý một phần hay không; 一方面……另一方面…… là khung hai mặt tiện nhất.
+! Câu kết dùng 关键在于…… gói lại quan điểm thành một ý rõ.
+
+@@ chude6 | “成功靠努力还是靠运气？”请写一篇不少于300字的文章，谈谈你的看法。 | Thành công nhờ nỗ lực hay may mắn
+- Bài so sánh hai yếu tố: nêu quan điểm, phân tích từng yếu tố, kết luận.
++ 运气、机会、努力、准备、偶然、必然、之所以……是因为
+> 成功到底靠努力还是靠运气？这个问题一直有很多争论。在我看来，运气有时候确实重要，但真正决定成功的，还是长期的努力。
+> 不可否认，运气在生活中起着一定的作用。同样能力的两个人，一个碰巧遇到了好机会，另一个没有，结果可能完全不同。所以我们不能简单地说，没有成功的人就是不够努力。
+> 然而，机会只留给有准备的人。我的一位同事之所以能被选去国外学习新设备，并不是因为他运气好，而是因为他平时一直在自学外语和专业知识。当机会出现的时候，只有他达到了要求。如果没有之前几年的积累，再好的机会也会白白错过。
+> 此外，运气是偶然的，努力却是可以控制的。我们没有办法决定自己会遇到什么样的机会，但是可以决定自己每天学什么、做什么。把注意力放在能控制的事情上，人才不会因为一时的不顺利而放弃。
+> 总之，运气可以让人走得快一点儿，努力才能让人走得远。与其等待好运，不如脚踏实地，做好自己能做的每一件事。
+= Thành công rốt cuộc nhờ nỗ lực hay nhờ may mắn? Câu hỏi này luôn gây nhiều tranh luận. Theo tôi, may mắn đôi khi quả thật quan trọng, nhưng điều thực sự quyết định thành công vẫn là nỗ lực lâu dài.
+= Không thể phủ nhận may mắn có vai trò nhất định trong cuộc sống. Hai người năng lực như nhau, một người tình cờ gặp cơ hội tốt, người kia thì không, kết quả có thể hoàn toàn khác. Vì vậy ta không thể nói đơn giản rằng người không thành công là do chưa đủ cố gắng.
+= Tuy nhiên, cơ hội chỉ dành cho người có chuẩn bị. Một đồng nghiệp của tôi sở dĩ được chọn ra nước ngoài học thiết bị mới không phải vì anh ấy may mắn, mà vì ngày thường anh luôn tự học ngoại ngữ và kiến thức chuyên môn. Khi cơ hội xuất hiện, chỉ có anh đạt yêu cầu. Nếu không có mấy năm tích lũy trước đó, cơ hội tốt đến mấy cũng sẽ vuột mất.
+= Ngoài ra, may mắn là ngẫu nhiên, còn nỗ lực thì kiểm soát được. Ta không quyết định được mình sẽ gặp cơ hội thế nào, nhưng quyết định được mỗi ngày học gì, làm gì. Đặt sự chú ý vào những việc kiểm soát được, con người mới không bỏ cuộc vì một lúc không thuận lợi.
+= Tóm lại, may mắn có thể giúp người ta đi nhanh hơn một chút, nỗ lực mới giúp người ta đi xa. Thay vì chờ vận may, chi bằng chân chạm đất, làm tốt từng việc mình làm được.
+! Đề hỏi "A hay B" → đừng trả lời 50/50 mơ hồ: thừa nhận B có vai trò, rồi chứng minh A quan trọng hơn.
+! Câu kết đối xứng (运气可以……，努力才能……) và 与其……不如…… để lại ấn tượng.

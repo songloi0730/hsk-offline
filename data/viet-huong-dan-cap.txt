@@ -1,0 +1,143 @@
+# Hướng dẫn phần Viết HSK1–4 và HSK6 (HSK5 ở viet-huong-dan.txt). Tiêu đề '## HSKn · …' – build tách cấp từ tiền tố.
+# Định dạng giống viet-huong-dan.txt: '| ' dòng bảng; '- ' gạch đầu dòng; còn lại là đoạn văn. **đậm**
+## HSK1 · HSK1 không có phần Viết – nên luyện gì
+Đề mẫu HSK1 bản 3.0 chỉ có **Nghe (20 câu) và Đọc (20 câu)**, không có câu viết. Nhưng thói quen viết nên có từ đầu, vì sang HSK2 đã phải viết chữ.
+- Mỗi ngày chép tay **5–10 chữ** của bài đang học, viết đúng thứ tự nét (tab Bộ thủ giúp nhận phần nghĩa của chữ).
+- Làm bài **Điền chữ theo pinyin** và **Sắp xếp câu** cấp HSK1 trong mục Luyện: quen trật tự câu 主语 + 时间/地点 + 动词 + 宾语 ngay từ đầu.
+- Tập gõ pinyin trên máy (bộ gõ tiếng Trung của Windows/điện thoại) – chọn đúng chữ trong danh sách chữ đồng âm cũng là luyện nhận chữ.
+## HSK2 · 1. Phần Viết HSK2 (bản 3.0) gồm những gì
+Đề mẫu HSK2 bản 3.0 có phần **书写 10 câu, 10 phút** – đây là cấp đầu tiên phải viết chữ.
+| Câu | Dạng | Làm gì
+| 51–55 | Chọn bộ phận chữ | Một từ có một chữ bị thiếu một phần (bộ thủ hoặc bộ phận). Chọn trong danh sách bộ phận (vd 寸 子 日 文 十 氵) phần còn thiếu để thành chữ đúng
+| 56–60 | Viết chữ theo pinyin | Một câu có chỗ trống, trên chỗ trống ghi pinyin của **một chữ**. Viết chữ đó vào ô
+Bản 2.0 cũ của HSK2 **không có phần viết** – nếu học theo sách cũ thì phần này là mới, cần luyện riêng.
+## HSK2 · 2. Câu 51–55: chọn bộ phận còn thiếu
+Mẹo: đừng nhìn chữ thiếu một mình – **đọc cả từ** (và câu nếu có) để đoán từ là gì, rồi nhớ chữ đó gồm những phần nào. Phần lớn chữ HSK1–2 là chữ **hình thanh**: một phần chỉ nghĩa (bộ thủ), một phần gợi âm.
+| Bộ | Nghĩa gợi ý | Chữ HSK1–2 hay gặp
+| 氵 (水) | nước | 洗 汉 没 游 泳 酒 汤
+| 亻 (人) | người | 你 他 们 住 做 休 体 作
+| 口 | miệng, nói, ăn | 吃 喝 叫 吗 呢 唱 哪
+| 扌 (手) | tay, động tác | 打 找 拿 报
+| 讠 (言) | lời nói | 说 话 请 谁 课 认 识 语
+| 木 | cây, đồ gỗ | 桌 椅 杯 机 本 楼
+| 日 | mặt trời, thời gian | 时 明 晚 早 星 昨
+| 女 | nữ | 妈 姐 妹 好 她 奶
+| 艹 | cỏ cây | 茶 菜 花 药 苹
+| 宀 | mái nhà | 家 字 室 客
+| 纟 (糸) | sợi tơ, màu | 红 绿 给 经
+| ⻊ (足) | chân | 跑 跳 踢 路
+| 目 | mắt | 看 睡 眼
+| 饣 (食) | ăn uống | 饭 馆 饺
+| 钅 (金) | kim loại, tiền | 钱 错 钟
+| 辶 | đi lại | 这 还 进 远 近 送 过 运
+| 忄 / 心 | lòng, tâm trạng | 快 忙 想 意 您
+- Bộ phận thiếu **không phải lúc nào cũng là bộ thủ**: có thể là phần gợi âm (vd 时 thiếu 寸, 好 thiếu 子). Vì vậy phải nhớ cả chữ, không chỉ nhớ bộ.
+- Loại trừ: thử ghép từng phương án vào – chữ nào ghép ra **không tồn tại** thì loại ngay.
+- Mục **Luyện → Bộ thủ của chữ** trong tab này cho bạn đoán bộ của chữ bị che trong từ – cùng kiểu suy luận.
+## HSK2 · 3. Câu 56–60: viết chữ theo pinyin
+- Đọc cả câu trước, đoán **từ** chứa chữ trống (vd …我们一起去 xué 校 → 学校), rồi mới viết chữ.
+- Pinyin có dấu thanh – dùng nó để phân biệt chữ đồng âm: 在 zài / 再 zài cùng âm cùng thanh, phải dựa vào nghĩa câu (在家 ở nhà / 再见 gặp lại).
+- Các cặp chữ đồng âm hay ra: 在/再, 他/她/它, 做/作 (做饭, 工作), 的/得 (我的书, 说得好), 坐/座, 已/以, 只/知.
+- Viết đủ nét, không viết tắt kiểu viết tay; chữ thiếu một nét hoặc thừa nét đều có thể bị tính sai.
+- Mục **Luyện → Điền chữ theo pinyin** cho 4 chữ đồng âm/gần giống để chọn – luyện xong hãy chép lại chữ đúng ra giấy 2–3 lần.
+## HSK3 · 1. Phần Viết HSK3 (bản 3.0) gồm những gì
+Đề mẫu HSK3 bản 3.0: **书写 10 câu, 20 phút**.
+| Câu | Dạng | Làm gì
+| 61–65 | Viết chữ theo pinyin | Câu có chỗ trống ghi pinyin của một chữ, viết chữ đó (như HSK2 nhưng chữ khó hơn)
+| 66–70 | Dùng từ đặt câu theo tranh | Mỗi câu cho **một bức tranh và một từ**, viết một câu dùng từ đó, đúng với tranh
+Bản 2.0 cũ của HSK3: câu 71–75 **sắp xếp từ thành câu**, câu 76–80 **viết chữ theo pinyin**. Mục Luyện có cả hai dạng.
+## HSK3 · 2. Câu 66–70: đặt câu với từ cho sẵn
+Mục tiêu: **một câu đúng, rõ, khớp tranh** – không cần câu dài hay từ khó. Một câu 8–15 chữ là đẹp.
+- Khung an toàn: **Ai + khi nào + ở đâu + làm gì + (thế nào)**: 姐姐周末在公园打羽毛球。
+- Từ cho sẵn là **danh từ** (苹果, 羽毛球…): đặt làm tân ngữ: 妹妹每天都吃一个苹果。
+- Là **động từ** (打扫, 洗…): thêm chủ ngữ + thời gian: 周末我和妈妈一起打扫房间。
+- Là **tính từ** (认真, 干净…): dùng 很/非常 hoặc bổ ngữ 得: 他上课听得很认真。 / 这个房间非常干净。
+- Là **lượng từ** (条, 双…): số + lượng từ + danh từ: 她买了一条红色的裤子。
+- Nhìn tranh để chọn **chủ ngữ** (一个男孩 / 姐姐 / 他们) và **hành động**; câu viết không khớp tranh vẫn có thể bị trừ điểm.
+## HSK3 · 3. Lỗi hay gặp khi đặt câu (người Việt)
+- Thiếu chủ ngữ hoặc thiếu dấu **。** cuối câu.
+- Đặt thời gian, nơi chốn **sau** động từ theo thói quen tiếng Việt: ✗ 我工作在工厂 → ✓ 我在工厂工作。
+- Dùng 是 trước tính từ: ✗ 我是很忙 → ✓ 我很忙。
+- Tính từ đứng một mình không có 很: ✗ 他高 (nghe như so sánh) → ✓ 他很高。
+- Dùng sai lượng từ: hãy học danh từ kèm lượng từ (一**件**衣服, 一**条**裤子, 一**本**书, 一**张**纸).
+- Lạm dụng 了 sau mọi động từ: chỉ dùng khi việc **đã xảy ra/hoàn thành**.
+## HSK3 · 4. Sắp xếp từ thành câu (dạng đề 2.0)
+- Tìm **động từ chính** trước (thường là cụm có 了/过/着 hoặc đứng sau 在/把/被), rồi tìm **ai làm** (chủ ngữ) và **làm gì** (tân ngữ).
+- Thời gian đứng đầu câu hoặc ngay sau chủ ngữ; phó từ (都, 也, 还, 已经, 经常) đứng **trước động từ**.
+- Cụm có 的 đứng trước danh từ nó bổ nghĩa: 我买的 + 书; 得 đứng sau động từ: 说 + 得很好.
+- Câu có dấu chấm hỏi thường kết thúc bằng 吗/呢 hoặc có từ hỏi (什么, 怎么, 为什么).
+## HSK4 · 1. Phần Viết HSK4 (bản 3.0) gồm những gì
+Đề mẫu HSK4 bản 3.0: **写作 6 câu, 25 phút**.
+| Câu | Dạng | Làm gì
+| 65–69 | Nhìn tranh dùng từ đặt câu | Mỗi câu một bức tranh + một từ (vd 结账, 幅, 文件, 活泼, 正式), viết một câu
+| 70 | Viết đoạn văn | Viết một bài ngắn theo đề (vd kể một chuyến đi khó quên), **không ít hơn 80 chữ**
+Bản 2.0 cũ của HSK4: câu 86–95 **sắp xếp từ thành câu**, câu 96–100 **nhìn tranh đặt câu với từ cho sẵn**. Mục Luyện có sắp xếp câu và đặt câu cấp HSK4.
+Gợi ý chia giờ (bản 3.0): 5 câu đặt câu ~10 phút (2 phút/câu), đoạn văn 80 chữ ~15 phút.
+## HSK4 · 2. Câu 65–69: câu tốt hơn câu "đúng là đủ"
+Ở HSK4, câu nên **dài hơn và cụ thể hơn** HSK3: thêm thời gian, cách thức, kết quả hoặc cảm xúc. So sánh:
+| Mức | Câu với từ 认真
+| Đủ dùng | 他很认真。
+| Tốt | 他工作非常认真。
+| Tốt hơn | 为了完成这份报告，他认真地检查了每一个数字。
+- Thêm trạng ngữ: 周末下午，… / 在会议上，… / 下班以后，…
+- Dùng cấu trúc HSK4 khi tự nhiên: 把 (他把文件放在桌子上了), 被 (杯子被弟弟打破了), 越来越, 正在…呢, 不但…而且.
+- Lượng từ cho sẵn (幅, 份, 场…) thì đặt với danh từ đúng: 一幅画, 一份文件, 一场比赛.
+- Đừng mạo hiểm với cấu trúc chưa chắc – một câu dài sai mất điểm nhiều hơn một câu ngắn đúng.
+## HSK4 · 3. Câu 70: đoạn văn ≥80 chữ
+Đề thường hỏi về **trải nghiệm hoặc đời sống của bạn** (một chuyến đi, một người bạn, một thói quen…). 80–120 chữ là khoảng 6–9 câu.
+| Phần | Viết gì | Số câu
+| Mở | Nêu chủ đề, trả lời thẳng câu hỏi của đề | 1 câu
+| Thân | 2–3 chi tiết cụ thể: khi nào, ở đâu, làm gì, chuyện gì đặc biệt | 4–6 câu
+| Kết | Cảm nghĩ / vì sao khó quên / bạn học được gì | 1–2 câu
+- Câu mở mẫu: 我最难忘的一次……是…… / 我有一个好习惯，就是…… / 对我影响最大的人是……
+- Nối các chi tiết: 首先…然后…最后, 有一次, 那天, 后来, 没想到.
+- Câu kết mẫu: 这次……让我明白了…… / 我希望以后还能…… / 所以我一直很感谢……
+- Viết xong đếm chữ: thiếu 80 chữ là lỗi nặng nhất; dư 20–40 chữ là vừa, không cần viết dài hơn.
+## HSK4 · 4. Sắp xếp từ thành câu (dạng đề 2.0)
+- Như HSK3 nhưng hay gặp **把, 被, 比, 是…的, bổ ngữ kết quả/xu hướng**.
+- 把 + tân ngữ + động từ + phần khác: 请把门关上。 – sau 把 luôn là "cái bị tác động".
+- 被 + người làm + động từ + phần khác: 我的自行车被朋友借走了。
+- 比: A 比 B + tính từ (+ một chút/得多): 今天比昨天冷多了。
+- Phó từ phủ định (不, 没) và động từ năng nguyện (会, 能, 应该) đứng **trước 把/被/在…**: 你不应该把手机放在这儿。
+## HSK6 · 1. Phần Viết HSK6 (bản 3.0) gồm những gì
+Đề mẫu HSK6 bản 3.0: **2 câu, 45 phút**.
+| Câu | Dạng | Làm gì
+| 81 | Văn bản ứng dụng (应用文) | Viết một văn bản dùng trong đời sống: thông báo, thư, tin tìm người ở ghép, đơn, lời mời… **không ít hơn 150 chữ**
+| 82 | Bài viết theo chủ đề | Nêu và chứng minh quan điểm về một vấn đề, **không ít hơn 300 chữ**
+Bản 2.0 cũ của HSK6 là **缩写** (đọc bài ~1000 chữ trong 10 phút, rồi viết lại tóm tắt ~400 chữ trong 35 phút, không xem bài gốc) – rất khác bản 3.0.
+Gợi ý chia giờ: câu 81 ~15–18 phút, câu 82 ~27–30 phút (5 phút lập dàn ý, 20 phút viết, 3–5 phút soát).
+## HSK6 · 2. Văn bản ứng dụng (câu 81)
+Điểm chính của dạng này là **đúng thể thức**: người chấm nhìn bố cục trước. Mỗi loại có khung riêng:
+| Loại | Bố cục | Câu quen dùng
+| 通知 thông báo | Tiêu đề (通知) – nội dung: việc gì, thời gian, địa điểm, yêu cầu – người/đơn vị thông báo + ngày | 特此通知。 / 请大家准时参加。 / 如有疑问，请联系……
+| 书信 thư | 称呼 (尊敬的…/亲爱的…) – lời chào – nội dung – lời chúc – ký tên – ngày | 您好！ / 此致 敬礼！ / 祝您身体健康、工作顺利！
+| 启事 thông báo tìm/cần | Tiêu đề (寻物启事, 招聘启事, 合租启事…) – mô tả cụ thể – điều kiện – cách liên hệ | 如有拾到者，请与我联系，不胜感激。 / 有意者请联系……
+| 申请书 đơn | Tiêu đề – kính gửi – lý do – đề nghị – lời cảm ơn – ký tên, ngày | 特此申请，恳请批准。
+- Viết đủ **ai, cái gì, khi nào, ở đâu, liên hệ thế nào** – văn bản ứng dụng thiếu thông tin là không dùng được.
+- Giọng văn lịch sự, rõ ràng; câu ngắn, không cần văn hoa.
+- Số điện thoại, ngày giờ có thể tự đặt hợp lý (vd 联系电话：138xxxxxxxx).
+## HSK6 · 3. Bài viết theo chủ đề ≥300 chữ (câu 82)
+Đây là bài **nghị luận ngắn**: có quan điểm rõ và lý lẽ, ví dụ để chứng minh. Bố cục 4–5 đoạn:
+| Đoạn | Nội dung | Độ dài
+| 1. Mở bài | Dẫn vấn đề + nêu thẳng quan điểm | 40–60 chữ
+| 2. Luận điểm 1 | Một lý do + ví dụ cụ thể (bản thân, người quen, hiện tượng xã hội) | 70–90 chữ
+| 3. Luận điểm 2 | Lý do thứ hai + ví dụ | 70–90 chữ
+| 4. Nhượng bộ / mặt khác | Thừa nhận ý kiến ngược lại có phần đúng, rồi giải thích vì sao vẫn giữ quan điểm | 40–60 chữ
+| 5. Kết bài | Tóm lại quan điểm, nâng lên một tầm (lời khuyên, kỳ vọng) | 30–50 chữ
+- Mở bài: 随着……的发展，…… / ……这个问题引起了很多人的讨论。在我看来，……
+- Luận điểm: 首先 / 其次 / 此外 / 更重要的是；ví dụ: 以我自己为例 / 比如说
+- Nhượng bộ: 不可否认，…… / 诚然……，但是……
+- Kết bài: 由此可见 / 总而言之 / 因此，我认为……
+- Đừng kể chuyện dài như bài HSK5 – ví dụ chỉ 2–3 câu, phần lớn bài là **lý lẽ**.
+## HSK6 · 4. Nâng câu văn từ HSK5 lên HSK6
+| Cách viết HSK4–5 | Cách viết HSK6 hơn
+| 很重要 | 至关重要 / 起着关键的作用
+| 因为……所以…… | 之所以……，是因为……
+| 但是 | 然而 / 却
+| 我觉得 | 在我看来 / 我认为
+| 越来越多的人 | 越来越多的人开始意识到……
+| 有好处也有坏处 | 有利也有弊 / 是一把双刃剑
+| 所以 | 因此 / 由此可见
+| 一定要 | 务必 / 应当
+- Mỗi bài chỉ cần **3–5 chỗ nâng cấp** như vậy là đủ "đúng trình độ"; viết toàn từ khó dễ sai và mất tự nhiên.
+- Thành ngữ (成语) chỉ dùng khi chắc chắn nghĩa và cách dùng – tab Thành ngữ có câu ví dụ.

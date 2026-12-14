@@ -1,0 +1,414 @@
+@@ 工厂里的机器人 | Robot trong nhà máy
+走进今天的现代化工厂，你会发现，生产线上的工人越来越少，取而代之的是一台台机器人。它们能够二十四小时不停地工作，不会觉得累，也很少出错。
+机器人最适合做那些重复、危险或者对精度要求很高的工作，比如焊接、喷漆、搬运重物、检测微小的零件等。以前需要十几个工人才能完成的工序，现在一台机器人就可以完成，而且质量更加稳定。
+那么，机器人会不会让工人失业呢？实际上，自动化在减少一部分简单岗位的同时，也创造了许多新的岗位，比如设备维护、程序调试、数据分析等。这些工作对员工的技术水平提出了更高的要求。
+因此，对于在工厂工作的人来说，最重要的不是担心被机器取代，而是不断学习新的知识和技能。只有跟上技术发展的步伐，才能在变化中找到自己的位置。
+==
+Bước vào nhà máy hiện đại ngày nay, bạn sẽ thấy công nhân trên dây chuyền ngày càng ít, thay vào đó là từng chiếc robot. Chúng có thể làm việc không nghỉ 24 giờ, không biết mệt và cũng rất ít sai sót.
+Robot thích hợp nhất cho những công việc lặp đi lặp lại, nguy hiểm hoặc đòi hỏi độ chính xác cao, như hàn, phun sơn, bốc dỡ vật nặng, kiểm tra các linh kiện nhỏ… Công đoạn trước kia cần hơn chục công nhân mới làm xong, nay một con robot có thể hoàn thành, chất lượng lại ổn định hơn.
+Vậy robot có khiến công nhân mất việc không? Thực tế, tự động hóa trong khi làm giảm một phần vị trí công việc đơn giản thì cũng tạo ra nhiều vị trí mới, như bảo trì thiết bị, gỡ lỗi chương trình, phân tích dữ liệu… Những công việc này đòi hỏi trình độ kỹ thuật cao hơn ở nhân viên.
+Vì vậy, với người làm trong nhà máy, quan trọng nhất không phải lo bị máy móc thay thế, mà là không ngừng học kiến thức và kỹ năng mới. Chỉ có theo kịp bước tiến của công nghệ mới tìm được chỗ đứng của mình trong sự thay đổi.
+
+@@ 守株待兔 | Ôm cây đợi thỏ
+从前，宋国有一个农民，每天都在田里辛苦地干活。有一天，他正在地里劳动，忽然看见一只兔子飞快地跑过来，一头撞在田边的一棵树上，当场就死了。
+农民高兴极了，他没花一点儿力气，就捡到了一只又肥又大的兔子。回家的路上他想：要是每天都能捡到一只兔子，那我就再也不用这么辛苦地种地了。
+从那以后，他放下了手里的农具，每天坐在那棵树下，等着兔子再撞过来。一天过去了，一个月过去了，他再也没有等到兔子，而他田里的庄稼却因为没人照顾，全都荒了。
+这个成语告诉我们：偶然的好运不能代替努力，如果把希望放在不劳而获上，最后只会一无所有。在工作中也一样，只有踏踏实实地做事，才能有稳定的收获。
+==
+Ngày xưa, nước Tống có một người nông dân ngày nào cũng làm lụng vất vả ngoài ruộng. Một hôm, đang làm đồng thì ông chợt thấy một con thỏ chạy vụt tới, đâm sầm vào một gốc cây bên bờ ruộng, chết ngay tại chỗ.
+Người nông dân mừng lắm, chẳng tốn chút sức nào mà nhặt được một con thỏ vừa béo vừa to. Trên đường về ông nghĩ: nếu ngày nào cũng nhặt được một con thỏ thì mình chẳng phải vất vả làm ruộng nữa.
+Từ đó, ông bỏ nông cụ xuống, ngày ngày ngồi dưới gốc cây ấy chờ thỏ lại đâm vào. Một ngày trôi qua, một tháng trôi qua, ông không bao giờ đợi được con thỏ nào nữa, còn hoa màu trên ruộng vì không ai chăm sóc mà bỏ hoang hết.
+Thành ngữ này cho chúng ta biết: vận may ngẫu nhiên không thể thay thế sự cố gắng, nếu đặt hy vọng vào việc không làm mà hưởng thì cuối cùng sẽ trắng tay. Trong công việc cũng vậy, chỉ có làm việc chắc chắn, chăm chỉ mới có thu hoạch ổn định.
+
+@@ 质量是企业的生命 | Chất lượng là sinh mệnh của doanh nghiệp
+在激烈的市场竞争中，一个企业要想长期发展，最重要的是什么？很多成功的企业家给出了相同的答案：质量。
+有这样一个故事：上世纪八十年代，一家冰箱厂的厂长在检查仓库时发现，有七十多台冰箱存在质量问题。有人建议把这些冰箱便宜卖给员工，可是厂长却决定当着全体员工的面，用锤子把它们全部砸掉。很多员工一边砸一边流泪，因为一台冰箱的价格相当于他们好几个月的工资。
+这件事给员工留下了深刻的印象，从此以后，"有缺陷的产品就是废品"成了每个人心中的标准。几年后，这家工厂的产品获得了国家质量奖，企业也发展成了世界有名的大公司。
+这个故事说明，质量不仅仅是检验部门的事情，而是每一个员工的责任。只有在每一道工序上都严格把关，才能生产出让客户放心的产品。
+==
+Trong cuộc cạnh tranh thị trường khốc liệt, một doanh nghiệp muốn phát triển lâu dài thì điều quan trọng nhất là gì? Nhiều doanh nhân thành công đã đưa ra cùng một câu trả lời: chất lượng.
+Có một câu chuyện thế này: vào những năm 80 thế kỷ trước, giám đốc một nhà máy tủ lạnh khi kiểm tra kho phát hiện hơn 70 chiếc tủ lạnh có vấn đề chất lượng. Có người đề nghị bán rẻ số tủ này cho nhân viên, nhưng giám đốc lại quyết định trước mặt toàn thể nhân viên dùng búa đập nát tất cả. Nhiều nhân viên vừa đập vừa rơi nước mắt, vì giá một chiếc tủ lạnh bằng mấy tháng lương của họ.
+Việc này để lại ấn tượng sâu sắc cho nhân viên, từ đó trở đi, "sản phẩm có khuyết tật chính là phế phẩm" trở thành tiêu chuẩn trong lòng mỗi người. Vài năm sau, sản phẩm của nhà máy giành giải thưởng chất lượng quốc gia, doanh nghiệp cũng phát triển thành công ty lớn nổi tiếng thế giới.
+Câu chuyện cho thấy chất lượng không chỉ là việc của bộ phận kiểm tra mà là trách nhiệm của mỗi nhân viên. Chỉ khi kiểm soát nghiêm ngặt ở từng công đoạn mới sản xuất ra được sản phẩm khiến khách hàng yên tâm.
+
+@@ 人工智能与我们的生活 | Trí tuệ nhân tạo và cuộc sống của chúng ta
+近几年，人工智能技术发展得非常迅速，已经悄悄地进入了我们生活的方方面面。手机能听懂我们说的话，地图软件能自动规划最快的路线，购物网站能根据我们的习惯推荐商品，这些背后都离不开人工智能。
+在医疗领域，人工智能可以帮助医生分析检查结果，更早地发现疾病；在交通领域，自动驾驶汽车正在一些城市进行测试；在教育领域，学习软件可以根据每个学生的水平安排不同的练习。
+然而，人工智能也带来了一些新的问题。比如，个人信息的安全怎样得到保障？如果自动驾驶汽车发生了事故，责任应该由谁来承担？有些人还担心，过度依赖人工智能会让人们失去独立思考的能力。
+可以肯定的是，人工智能本身没有好坏之分，关键在于人们怎样使用它。我们既要充分利用它带来的便利，也要对它可能产生的风险保持清醒的认识。
+==
+Mấy năm gần đây, công nghệ trí tuệ nhân tạo phát triển rất nhanh, đã lặng lẽ đi vào mọi mặt đời sống của chúng ta. Điện thoại nghe hiểu lời ta nói, phần mềm bản đồ tự lên lộ trình nhanh nhất, trang mua sắm gợi ý hàng hóa theo thói quen của ta — phía sau những điều này đều không thể thiếu trí tuệ nhân tạo.
+Trong lĩnh vực y tế, AI có thể giúp bác sĩ phân tích kết quả xét nghiệm, phát hiện bệnh sớm hơn; trong lĩnh vực giao thông, ô tô tự lái đang được chạy thử ở một số thành phố; trong lĩnh vực giáo dục, phần mềm học tập có thể sắp xếp bài luyện khác nhau tùy trình độ từng học sinh.
+Tuy nhiên, AI cũng mang đến một số vấn đề mới. Ví dụ, an toàn thông tin cá nhân được bảo đảm thế nào? Nếu ô tô tự lái gây tai nạn thì ai phải chịu trách nhiệm? Có người còn lo phụ thuộc quá mức vào AI sẽ khiến con người mất khả năng suy nghĩ độc lập.
+Điều chắc chắn là bản thân AI không phân tốt xấu, mấu chốt nằm ở cách con người sử dụng nó. Chúng ta vừa phải tận dụng đầy đủ sự tiện lợi nó mang lại, vừa phải giữ nhận thức tỉnh táo về những rủi ro nó có thể gây ra.
+
+@@ 塞翁失马 | Tái ông mất ngựa
+古时候，在北方边境住着一位老人，大家叫他"塞翁"。有一天，他家的一匹马跑到了边境外面，再也没有回来。邻居们都来安慰他，他却平静地说："这不一定是坏事。"
+几个月以后，那匹马不但自己跑回来了，还带回了一匹好马。邻居们又来向他祝贺，塞翁却说："这不一定是好事。"果然，他的儿子很喜欢骑这匹新马，有一次不小心从马上摔了下来，把腿摔断了。
+邻居们再来安慰他，塞翁仍然说："这不一定是坏事。"一年后，边境发生了战争，年轻的男人几乎都被叫去打仗，大部分都没能回来。塞翁的儿子因为腿受了伤，没有去打仗，反而保住了生命。
+"塞翁失马，焉知非福"这个成语告诉我们，好事和坏事在一定条件下是可以互相转化的。遇到不顺利的事情时，不必过于难过；遇到好事的时候，也不要得意忘形。
+==
+Thời xưa, ở vùng biên giới phía Bắc có một ông lão, mọi người gọi là "Tái ông". Một hôm, một con ngựa nhà ông chạy ra ngoài biên giới, không trở về nữa. Hàng xóm đều đến an ủi, ông lại bình thản nói: "Chưa chắc đã là chuyện xấu."
+Vài tháng sau, con ngựa không những tự chạy về mà còn dẫn theo một con ngựa tốt. Hàng xóm lại đến chúc mừng, Tái ông lại nói: "Chưa chắc đã là chuyện tốt." Quả nhiên, con trai ông rất thích cưỡi con ngựa mới này, có lần không cẩn thận ngã ngựa gãy chân.
+Hàng xóm lại đến an ủi, Tái ông vẫn nói: "Chưa chắc đã là chuyện xấu." Một năm sau, biên giới xảy ra chiến tranh, trai tráng gần như đều bị gọi đi đánh trận, phần lớn không trở về. Con trai Tái ông vì bị thương ở chân nên không phải ra trận, ngược lại giữ được tính mạng.
+Thành ngữ "Tái ông mất ngựa, biết đâu chẳng phải là phúc" cho chúng ta biết chuyện tốt và chuyện xấu trong điều kiện nhất định có thể chuyển hóa lẫn nhau. Gặp chuyện không thuận lợi thì không cần quá buồn; gặp chuyện tốt cũng đừng đắc ý quên mình.
+
+@@ 团队合作 | Làm việc nhóm
+大雁在冬天来临之前要飞往南方。科学家发现，大雁在飞行时总是排成"人"字形或者"一"字形，这样整个雁群比每只大雁单独飞行时能多飞百分之七十的距离。飞在最前面的大雁最辛苦，所以它们会轮流领飞。
+这个现象对我们很有启发。在现代企业里，一个项目往往需要很多部门共同完成，个人的能力再强，也不可能做好所有的事情。一个优秀的团队，成员之间应该互相信任、分工明确，遇到困难时互相支持。
+当然，团队合作并不意味着每个人都要放弃自己的想法。恰恰相反，好的团队鼓励成员积极发表不同的意见，通过充分的讨论找到最好的解决办法。一旦作出了决定，大家就要齐心协力，朝着同一个目标努力。
+俗话说："一根筷子容易折断，一把筷子难以折断。"这正是团队力量的最好说明。
+==
+Trước khi mùa đông đến, chim nhạn phải bay về phương Nam. Các nhà khoa học phát hiện khi bay, đàn nhạn luôn xếp thành hình chữ "人" hoặc hàng ngang, nhờ vậy cả đàn có thể bay xa hơn 70% so với mỗi con bay một mình. Con bay đầu tiên vất vả nhất nên chúng thay phiên nhau dẫn đầu.
+Hiện tượng này rất gợi mở cho chúng ta. Trong doanh nghiệp hiện đại, một dự án thường cần nhiều bộ phận cùng hoàn thành, năng lực cá nhân dù mạnh đến đâu cũng không thể làm tốt mọi việc. Một đội ngũ xuất sắc thì các thành viên phải tin tưởng nhau, phân công rõ ràng, gặp khó khăn thì hỗ trợ nhau.
+Tất nhiên, làm việc nhóm không có nghĩa là mỗi người phải từ bỏ ý kiến của mình. Ngược lại, đội ngũ tốt khuyến khích thành viên mạnh dạn đưa ra ý kiến khác nhau, qua thảo luận đầy đủ để tìm ra cách giải quyết tốt nhất. Một khi đã quyết định thì mọi người phải đồng lòng, cùng nỗ lực hướng về một mục tiêu.
+Tục ngữ có câu: "Một chiếc đũa dễ bẻ gãy, một bó đũa khó bẻ gãy." Đây chính là minh chứng tốt nhất cho sức mạnh tập thể.
+
+@@ 时间管理 | Quản lý thời gian
+每个人每天都只有二十四个小时，但是有的人能完成很多事情，有的人却总觉得时间不够用。区别往往在于是否懂得管理时间。
+一个常用的方法是把要做的事情按照"重要"和"紧急"分成四类。既重要又紧急的事情应该马上做；重要但不紧急的事情，比如学习、锻炼、制定计划，需要安排固定的时间去做；紧急但不重要的事情可以请别人帮忙；既不重要也不紧急的事情，能不做就不做。
+很多人的问题在于，每天都被各种紧急的小事包围，而那些真正重要的事情却一拖再拖。等到它们也变得紧急的时候，就只能匆匆忙忙地应付了。
+另外，一次只做一件事也很重要。研究表明，同时做几件事情看起来效率很高，实际上会让人更容易出错。学会说"不"，减少不必要的打扰，也是管理时间的关键。
+==
+Mỗi người mỗi ngày đều chỉ có 24 giờ, nhưng có người làm được rất nhiều việc, có người lại luôn thấy không đủ thời gian. Khác biệt thường nằm ở chỗ có biết quản lý thời gian hay không.
+Một cách thường dùng là chia các việc cần làm theo "quan trọng" và "khẩn cấp" thành bốn loại. Việc vừa quan trọng vừa khẩn cấp phải làm ngay; việc quan trọng nhưng không khẩn cấp, như học tập, rèn luyện, lập kế hoạch, cần dành thời gian cố định để làm; việc khẩn cấp nhưng không quan trọng có thể nhờ người khác giúp; việc không quan trọng cũng không khẩn cấp thì không làm được thì thôi.
+Vấn đề của nhiều người là ngày nào cũng bị bủa vây bởi đủ việc vặt khẩn cấp, còn những việc thực sự quan trọng thì cứ trì hoãn mãi. Đến khi chúng cũng trở nên khẩn cấp thì chỉ có thể ứng phó một cách vội vàng.
+Ngoài ra, mỗi lần chỉ làm một việc cũng rất quan trọng. Nghiên cứu cho thấy làm cùng lúc nhiều việc trông có vẻ hiệu quả, thực tế lại khiến người ta dễ sai sót hơn. Học cách nói "không", giảm bớt những sự làm phiền không cần thiết cũng là chìa khóa của quản lý thời gian.
+
+@@ 长城 | Vạn Lý Trường Thành
+长城是中国古代最伟大的建筑工程之一，也是世界文化遗产。早在两千多年前，各国为了防御敌人的进攻，就开始在边境修建城墙。秦始皇统一中国以后，把这些城墙连接起来，形成了"万里长城"。
+我们今天看到的长城大部分是明朝修建的。它东起山海关，西到嘉峪关，经过高山、草原和沙漠，全长六千多公里。在没有现代机器的古代，修建这样的工程需要大量的人力，很多工人为此付出了生命。
+长城不仅是一道军事防线，还是古代交通和贸易的重要通道。每隔一段距离，长城上就有一座烽火台，一旦发现敌人，士兵们就点燃烽火，一个接一个地把消息传下去，速度非常快。
+如今，长城已经成为中国的象征。中国有一句话叫"不到长城非好汉"，每年都有成千上万的中外游客来这里参观。
+==
+Vạn Lý Trường Thành là một trong những công trình kiến trúc vĩ đại nhất Trung Quốc cổ đại, cũng là di sản văn hóa thế giới. Từ hơn hai nghìn năm trước, các nước để phòng thủ trước sự tấn công của kẻ thù đã bắt đầu xây tường thành ở biên giới. Sau khi Tần Thủy Hoàng thống nhất Trung Quốc, ông cho nối liền các bức tường này, hình thành "Vạn Lý Trường Thành".
+Phần lớn Trường Thành chúng ta thấy ngày nay được xây dưới thời nhà Minh. Nó phía đông bắt đầu từ Sơn Hải Quan, phía tây đến Gia Dục Quan, đi qua núi cao, đồng cỏ và sa mạc, dài tổng cộng hơn sáu nghìn km. Thời cổ không có máy móc hiện đại, xây công trình như vậy cần nguồn nhân lực khổng lồ, nhiều người lao động đã phải trả giá bằng tính mạng.
+Trường Thành không chỉ là tuyến phòng thủ quân sự mà còn là con đường giao thông và thương mại quan trọng thời cổ. Cứ cách một quãng, trên Trường Thành lại có một phong hỏa đài; một khi phát hiện địch, binh lính đốt lửa hiệu, truyền tin từ đài này sang đài khác, tốc độ rất nhanh.
+Ngày nay, Trường Thành đã trở thành biểu tượng của Trung Quốc. Trung Quốc có câu "Chưa đến Trường Thành chưa phải hảo hán", mỗi năm có hàng vạn du khách trong và ngoài nước đến đây tham quan.
+
+@@ 压力与情绪 | Áp lực và cảm xúc
+现代社会生活节奏快，竞争激烈，几乎每个人都会感到压力。适当的压力可以变成动力，让人更加努力；但是如果压力太大，又长时间得不到释放，就可能影响人的身体和心理健康。
+压力大的时候，人往往会出现一些信号：晚上睡不好，没有胃口，容易发脾气，对以前喜欢的事情也失去了兴趣。如果发现自己有这些情况，就应该引起重视。
+心理专家建议，缓解压力可以从以下几个方面入手：第一，把烦恼说出来，跟家人或者朋友聊一聊；第二，保持规律的运动，运动是释放压力最有效的方法之一；第三，学会接受不完美，不要对自己要求过高；第四，培养一个兴趣爱好，让自己在工作之外有放松的空间。
+如果压力已经严重影响了正常生活，就不要犹豫，应该及时寻求专业医生的帮助。
+==
+Xã hội hiện đại nhịp sống nhanh, cạnh tranh khốc liệt, gần như ai cũng cảm thấy áp lực. Áp lực vừa phải có thể biến thành động lực, khiến người ta cố gắng hơn; nhưng nếu áp lực quá lớn mà lâu ngày không được giải tỏa thì có thể ảnh hưởng đến sức khỏe thể chất và tinh thần.
+Khi áp lực lớn, con người thường xuất hiện một số tín hiệu: buổi tối ngủ không ngon, không thấy thèm ăn, dễ nổi nóng, mất hứng thú với cả những việc trước đây yêu thích. Nếu phát hiện mình có những tình trạng này thì nên coi trọng.
+Chuyên gia tâm lý khuyên, giảm áp lực có thể bắt đầu từ mấy mặt sau: thứ nhất, nói nỗi phiền muộn ra, trò chuyện với gia đình hoặc bạn bè; thứ hai, duy trì vận động đều đặn, vận động là một trong những cách giải tỏa áp lực hiệu quả nhất; thứ ba, học cách chấp nhận sự không hoàn hảo, đừng đòi hỏi bản thân quá cao; thứ tư, nuôi dưỡng một sở thích, để bản thân có không gian thư giãn ngoài công việc.
+Nếu áp lực đã ảnh hưởng nghiêm trọng đến cuộc sống bình thường thì đừng do dự, nên kịp thời tìm sự giúp đỡ của bác sĩ chuyên môn.
+
+@@ 一位老工程师 | Một kỹ sư lão làng
+老陈是我们厂里年纪最大的工程师，今年已经五十八岁了。他在这个厂工作了三十多年，厂里的每一台设备他都非常熟悉。有时候机器出了故障，别人找了半天找不到原因，他只要听一听声音，就能判断出问题在哪儿。
+年轻的工程师都很佩服他，常常问他有什么秘诀。老陈总是笑着说："哪有什么秘诀，就是多看、多问、多动手。"他告诉我们，他刚进厂的时候，每天下班以后都会留在车间，把当天遇到的问题记在本子上。几十年下来，他记了整整二十本笔记。
+虽然快要退休了，老陈学习的劲头一点儿也没减。前年工厂引进了一批新的自动化设备，他主动报名参加培训，还和年轻人一起学习编程。
+老陈常说："技术在不断进步，如果不学习，再好的经验也会过时。"他的话一直激励着我们。
+==
+Lão Trần là kỹ sư lớn tuổi nhất nhà máy chúng tôi, năm nay đã 58 tuổi. Ông làm ở nhà máy này hơn ba mươi năm, mỗi thiết bị trong xưởng ông đều rất thông thạo. Có lúc máy hỏng, người khác tìm mãi không ra nguyên nhân, ông chỉ cần nghe âm thanh là đoán được vấn đề ở đâu.
+Các kỹ sư trẻ đều rất phục ông, thường hỏi ông có bí quyết gì. Lão Trần luôn cười nói: "Làm gì có bí quyết gì, chỉ là nhìn nhiều, hỏi nhiều, làm nhiều." Ông kể khi mới vào nhà máy, ngày nào tan ca ông cũng ở lại xưởng, ghi những vấn đề gặp trong ngày vào sổ. Mấy chục năm, ông đã ghi trọn hai mươi cuốn sổ.
+Tuy sắp nghỉ hưu, nhiệt huyết học tập của lão Trần không hề giảm. Năm kia nhà máy nhập một loạt thiết bị tự động hóa mới, ông chủ động đăng ký tham gia đào tạo, còn cùng người trẻ học lập trình.
+Lão Trần hay nói: "Công nghệ không ngừng tiến bộ, nếu không học thì kinh nghiệm giỏi đến đâu cũng sẽ lỗi thời." Lời ông luôn là động lực cho chúng tôi.
+
+@@ 垃圾分类 | Phân loại rác
+随着城市人口的增加，垃圾的数量也越来越多。如果把所有垃圾都混在一起，不仅处理起来非常困难，还会浪费大量本来可以回收利用的资源。为了解决这个问题，中国很多城市开始实行垃圾分类。
+一般来说，生活垃圾可以分成四类：可回收物、有害垃圾、厨余垃圾和其他垃圾。纸张、塑料瓶、金属等属于可回收物；电池、过期药品等属于有害垃圾，需要专门处理；剩饭剩菜、果皮等属于厨余垃圾，可以用来做肥料。
+刚开始实行的时候，很多居民不习惯，常常不知道一样东西应该扔进哪个垃圾桶。为此，社区组织了志愿者在垃圾桶旁边进行指导，还制作了简单易懂的分类说明。
+经过几年的努力，垃圾分类已经逐渐成为人们的生活习惯。这件看似简单的小事，对保护环境、节约资源有着重要的意义。
+==
+Cùng với sự gia tăng dân số đô thị, lượng rác cũng ngày càng nhiều. Nếu trộn lẫn toàn bộ rác với nhau thì không những xử lý rất khó khăn mà còn lãng phí lượng lớn tài nguyên vốn có thể tái chế. Để giải quyết vấn đề này, nhiều thành phố Trung Quốc bắt đầu thực hiện phân loại rác.
+Nói chung, rác sinh hoạt có thể chia làm bốn loại: rác tái chế, rác độc hại, rác nhà bếp và rác khác. Giấy, chai nhựa, kim loại… thuộc rác tái chế; pin, thuốc hết hạn… thuộc rác độc hại, cần xử lý chuyên biệt; cơm canh thừa, vỏ trái cây… thuộc rác nhà bếp, có thể dùng làm phân bón.
+Lúc mới thực hiện, nhiều cư dân chưa quen, thường không biết một món đồ nên vứt vào thùng nào. Vì vậy khu dân cư tổ chức tình nguyện viên hướng dẫn bên cạnh thùng rác, còn làm bản hướng dẫn phân loại đơn giản dễ hiểu.
+Sau mấy năm nỗ lực, phân loại rác đã dần trở thành thói quen sống của mọi người. Việc nhỏ trông có vẻ đơn giản này có ý nghĩa quan trọng đối với bảo vệ môi trường, tiết kiệm tài nguyên.
+
+@@ 画蛇添足 | Vẽ rắn thêm chân
+古时候，楚国有一户人家祭祖以后，把一壶酒赏给了几个帮忙的人。可是酒只有一壶，人却有好几个，大家都喝的话肯定不够。于是有人提议：每个人在地上画一条蛇，谁先画好，这壶酒就归谁。
+大家都同意了。有一个人画得特别快，很快就画好了。他拿起酒壶，看到别人还在画，就得意地说："你们画得太慢了，我还有时间给蛇添上几只脚呢！"说着，他就开始给蛇画脚。
+就在他画脚的时候，另一个人也画好了蛇。那个人一把抢过酒壶，说："蛇本来就没有脚，你画的根本不是蛇！"说完，就把酒喝了下去。那个先画好的人只能后悔不已。
+"画蛇添足"这个成语用来比喻做了多余的事，不但没有好处，反而把事情弄坏了。在工作中，我们也要注意把握分寸，不做多余的事。
+==
+Thời xưa, nước Sở có một gia đình sau khi cúng tổ tiên đã thưởng một bình rượu cho mấy người đến giúp việc. Nhưng rượu chỉ có một bình mà người lại có mấy người, ai cũng uống thì chắc chắn không đủ. Thế là có người đề nghị: mỗi người vẽ một con rắn trên đất, ai vẽ xong trước thì bình rượu thuộc về người đó.
+Mọi người đều đồng ý. Có một người vẽ rất nhanh, chẳng mấy chốc đã vẽ xong. Anh ta cầm bình rượu lên, thấy người khác còn đang vẽ, liền đắc ý nói: "Các anh vẽ chậm quá, tôi còn thời gian vẽ thêm mấy cái chân cho rắn nữa cơ!" Nói rồi anh bắt đầu vẽ chân cho rắn.
+Đúng lúc anh ta đang vẽ chân thì một người khác cũng vẽ xong rắn. Người đó giật lấy bình rượu, nói: "Rắn vốn không có chân, cái anh vẽ hoàn toàn không phải là rắn!" Nói xong liền uống cạn rượu. Người vẽ xong trước chỉ biết hối hận mãi.
+Thành ngữ "Vẽ rắn thêm chân" dùng để ví việc làm thừa, không những chẳng có lợi mà ngược lại còn làm hỏng việc. Trong công việc, chúng ta cũng cần chú ý giữ chừng mực, không làm những việc thừa thãi.
+
+@@ 越南与中国的贸易 | Thương mại Việt Nam – Trung Quốc
+越南和中国是邻国，两国之间的经济往来有着悠久的历史。近年来，随着交通条件的改善，两国的贸易规模不断扩大，中国已经连续多年成为越南最大的贸易伙伴。
+越南向中国出口的产品主要有电子产品、农产品和水产品等，其中榴莲、火龙果等水果在中国市场非常受欢迎。同时，越南也从中国进口大量的机械设备、原材料和日用品。
+另外，越来越多的中国企业来越南投资建厂，特别是在电子、纺织和制造业领域。这些工厂不仅为当地创造了大量的就业机会，也促进了技术和管理经验的交流。
+正因为如此，会说汉语的越南人在就业市场上很有优势。很多工厂需要既懂技术又会汉语的员工，在中方管理人员和越南工人之间起到沟通的作用。
+==
+Việt Nam và Trung Quốc là hai nước láng giềng, giao lưu kinh tế giữa hai nước có lịch sử lâu đời. Những năm gần đây, cùng với việc cải thiện điều kiện giao thông, quy mô thương mại hai nước không ngừng mở rộng, Trung Quốc nhiều năm liền là đối tác thương mại lớn nhất của Việt Nam.
+Sản phẩm Việt Nam xuất khẩu sang Trung Quốc chủ yếu gồm hàng điện tử, nông sản và thủy sản…, trong đó các loại trái cây như sầu riêng, thanh long rất được thị trường Trung Quốc ưa chuộng. Đồng thời, Việt Nam cũng nhập khẩu từ Trung Quốc lượng lớn máy móc thiết bị, nguyên vật liệu và hàng tiêu dùng.
+Ngoài ra, ngày càng nhiều doanh nghiệp Trung Quốc đến Việt Nam đầu tư xây nhà máy, đặc biệt trong lĩnh vực điện tử, dệt may và chế tạo. Những nhà máy này không chỉ tạo ra nhiều việc làm cho địa phương mà còn thúc đẩy giao lưu kỹ thuật và kinh nghiệm quản lý.
+Chính vì vậy, người Việt biết nói tiếng Trung có nhiều lợi thế trên thị trường việc làm. Nhiều nhà máy cần nhân viên vừa hiểu kỹ thuật vừa biết tiếng Trung, đóng vai trò cầu nối giữa quản lý phía Trung Quốc và công nhân Việt Nam.
+
+@@ 读书的意义 | Ý nghĩa của việc đọc sách
+在信息时代，人们获取知识的方式越来越多：上网搜索、看短视频、听网络课程……有人认为，既然随时都能查到需要的信息，读书已经没有那么重要了。
+但是，网上的信息往往是零散的，而且真假难辨。一本好书则不同，它是作者经过长时间的思考和研究写成的，内容系统、完整，能帮助读者建立起对一个问题的全面认识。
+更重要的是，读书是一个主动思考的过程。读书时，我们会停下来想一想作者的观点是否正确，会把书中的内容和自己的经验联系起来。正是在这样的过程中，我们的思考能力得到了锻炼。
+当然，读书也要讲究方法。与其匆匆忙忙地读完十本书，不如认认真真地读懂一本书。读完以后，最好能写一写自己的体会，这样才能真正把书中的知识变成自己的东西。
+==
+Trong thời đại thông tin, cách con người tiếp nhận tri thức ngày càng nhiều: tìm kiếm trên mạng, xem video ngắn, nghe khóa học trực tuyến… Có người cho rằng đã lúc nào cũng tra được thông tin cần thiết thì đọc sách không còn quan trọng như vậy nữa.
+Nhưng thông tin trên mạng thường rời rạc, lại khó phân biệt thật giả. Một cuốn sách hay thì khác, nó được tác giả viết ra qua thời gian dài suy nghĩ và nghiên cứu, nội dung có hệ thống, đầy đủ, có thể giúp người đọc xây dựng nhận thức toàn diện về một vấn đề.
+Quan trọng hơn, đọc sách là một quá trình suy nghĩ chủ động. Khi đọc, chúng ta sẽ dừng lại nghĩ xem quan điểm của tác giả có đúng không, sẽ liên hệ nội dung trong sách với kinh nghiệm của bản thân. Chính trong quá trình đó, năng lực tư duy của chúng ta được rèn luyện.
+Tất nhiên đọc sách cũng phải có phương pháp. Thay vì vội vàng đọc xong mười cuốn sách, chi bằng đọc kỹ và hiểu thấu một cuốn. Đọc xong, tốt nhất nên viết lại cảm nhận của mình, như vậy mới thực sự biến kiến thức trong sách thành của mình.
+
+@@ 中医与西医 | Đông y và Tây y
+中医是中国传统医学，已经有几千年的历史。中医认为人体是一个整体，生病是因为身体内部失去了平衡，所以治疗时重视调理全身，常用的方法有中药、针灸、推拿等。
+西医则是建立在现代科学基础上的医学。西医重视通过仪器检查找到病因，治疗方法包括西药、手术等。对于急性病和需要手术的疾病，西医的效果往往更快、更明显。
+过去，有些人认为中医和西医是对立的，只能选择其中一种。但是现在，越来越多的医院采用"中西医结合"的方法：先用现代仪器准确诊断，再根据病人的情况，把两种医学的长处结合起来进行治疗。
+在越南，传统医学也有很长的历史，被称为"东医"。很多越南家庭在感冒、咳嗽时，也习惯先用一些传统的方法来调理身体。
+==
+Đông y là y học truyền thống Trung Quốc, đã có lịch sử mấy nghìn năm. Đông y cho rằng cơ thể con người là một chỉnh thể, sinh bệnh là do bên trong cơ thể mất cân bằng, nên khi chữa trị coi trọng điều hòa toàn thân, phương pháp thường dùng có thuốc Bắc, châm cứu, xoa bóp…
+Tây y thì là nền y học xây dựng trên cơ sở khoa học hiện đại. Tây y coi trọng việc tìm nguyên nhân bệnh qua kiểm tra bằng máy móc, phương pháp điều trị gồm thuốc Tây, phẫu thuật… Với bệnh cấp tính và bệnh cần phẫu thuật, hiệu quả của Tây y thường nhanh hơn, rõ rệt hơn.
+Trước đây, có người cho rằng Đông y và Tây y đối lập nhau, chỉ có thể chọn một. Nhưng hiện nay ngày càng nhiều bệnh viện áp dụng phương pháp "kết hợp Đông Tây y": dùng máy móc hiện đại chẩn đoán chính xác trước, rồi tùy tình trạng bệnh nhân kết hợp ưu điểm của hai nền y học để điều trị.
+Ở Việt Nam, y học truyền thống cũng có lịch sử rất lâu đời, được gọi là "Đông y". Nhiều gia đình Việt khi cảm cúm, ho cũng quen dùng một số cách truyền thống để điều dưỡng cơ thể trước.
+
+@@ 第一印象 | Ấn tượng đầu tiên
+心理学研究发现，人们在第一次见面时，只需要几秒钟就会对对方形成一个初步的印象，而这个印象往往会在很长时间内影响双方的关系。这就是所谓的"第一印象效应"。
+第一印象主要来自一个人的外表、表情、说话的方式和行为举止。比如，面试的时候，一个穿着整洁、面带微笑、说话清楚的人，很容易让面试官产生好感；相反，如果迟到、衣服不整齐，即使能力很强，也可能让人先失去了兴趣。
+当然，第一印象并不一定准确。有些人一开始给人的感觉不太好，但是接触久了，你会发现他其实很热情、很可靠。因此，我们在评价别人时，不应该只凭第一印象就下结论。
+不过，从另一个角度来说，既然第一印象这么重要，我们在参加面试、拜访客户等重要场合时，就更应该注意自己的形象，给对方留下一个良好的印象。
+==
+Nghiên cứu tâm lý học phát hiện khi gặp nhau lần đầu, con người chỉ cần vài giây là hình thành ấn tượng ban đầu về đối phương, và ấn tượng này thường ảnh hưởng đến quan hệ hai bên trong thời gian dài. Đây chính là cái gọi là "hiệu ứng ấn tượng đầu tiên".
+Ấn tượng đầu tiên chủ yếu đến từ ngoại hình, nét mặt, cách nói chuyện và cử chỉ hành vi của một người. Ví dụ, khi phỏng vấn, một người ăn mặc gọn gàng, tươi cười, nói năng rõ ràng rất dễ tạo thiện cảm với người phỏng vấn; ngược lại, nếu đến muộn, quần áo xộc xệch, dù năng lực giỏi cũng có thể khiến người ta mất hứng thú trước.
+Tất nhiên, ấn tượng đầu tiên chưa chắc đã chính xác. Có người lúc đầu tạo cảm giác không tốt lắm, nhưng tiếp xúc lâu bạn sẽ thấy thật ra họ rất nhiệt tình, rất đáng tin cậy. Vì thế khi đánh giá người khác, ta không nên chỉ dựa vào ấn tượng đầu tiên mà kết luận.
+Tuy nhiên, nhìn từ góc độ khác, đã ấn tượng đầu tiên quan trọng như vậy thì khi tham gia phỏng vấn, đi gặp khách hàng và những dịp quan trọng, chúng ta càng nên chú ý hình ảnh của mình, để lại cho đối phương một ấn tượng tốt đẹp.
+
+@@ 节能减排 | Tiết kiệm năng lượng, giảm phát thải
+工厂是消耗能源的大户。在电费不断上涨、环保要求越来越严格的今天，节能减排已经成为每个企业都必须面对的课题。
+其实，工厂里有很多节能的机会。比如，很多设备在待机状态下仍然会消耗电能，如果在不生产的时候及时关闭电源，一年就能节省不少电费。又如，空压机的管道如果有漏气，不仅浪费能源，还会影响设备的正常运行，所以需要定期检查。
+有一家工厂做过统计：他们把车间的普通灯全部换成LED灯，又给部分电机安装了变频器，一年下来，用电量减少了将近百分之二十。
+节能减排不仅能为企业节约成本，也是对社会和环境负责任的表现。正如一位厂长所说："省下来的每一度电，都是企业的利润。"
+==
+Nhà máy là hộ tiêu thụ năng lượng lớn. Ngày nay khi tiền điện không ngừng tăng, yêu cầu bảo vệ môi trường ngày càng nghiêm ngặt, tiết kiệm năng lượng và giảm phát thải đã trở thành bài toán mà mọi doanh nghiệp đều phải đối mặt.
+Thật ra trong nhà máy có rất nhiều cơ hội tiết kiệm năng lượng. Ví dụ, nhiều thiết bị ở trạng thái chờ vẫn tiêu thụ điện, nếu kịp thời tắt nguồn khi không sản xuất thì một năm đã tiết kiệm được không ít tiền điện. Hay đường ống máy nén khí nếu bị rò khí thì không chỉ lãng phí năng lượng mà còn ảnh hưởng đến sự vận hành bình thường của thiết bị, nên cần kiểm tra định kỳ.
+Có một nhà máy đã thống kê: họ thay toàn bộ đèn thường trong xưởng bằng đèn LED, lại lắp biến tần cho một phần động cơ, sau một năm lượng điện tiêu thụ giảm gần 20%.
+Tiết kiệm năng lượng, giảm phát thải không chỉ giúp doanh nghiệp tiết kiệm chi phí mà còn thể hiện trách nhiệm với xã hội và môi trường. Đúng như một giám đốc nhà máy nói: "Mỗi số điện tiết kiệm được đều là lợi nhuận của doanh nghiệp."
+
+@@ 丝绸之路 | Con đường tơ lụa
+两千多年前的汉朝，张骞两次出使西域，开辟了一条从中国通往中亚、西亚，甚至欧洲的道路。因为通过这条路运往西方的货物中，丝绸最有名，所以后人把它叫作"丝绸之路"。
+在丝绸之路上，商人们骑着骆驼，穿过一望无际的沙漠，把中国的丝绸、瓷器、茶叶运到西方，又把西方的葡萄、香料、玻璃等带回中国。这条路不仅促进了商品的交换，更促进了不同文化之间的交流。佛教就是通过这条路传入中国的。
+除了陆地上的丝绸之路，古代还有一条"海上丝绸之路"，从中国东南沿海出发，经过东南亚，一直到达非洲东海岸。越南的一些港口当时也是这条航线上的重要站点。
+今天，"丝绸之路"已经成为东西方友好交流的象征，它告诉我们，开放和交流能够给不同的国家带来共同的发展。
+==
+Hơn hai nghìn năm trước, thời nhà Hán, Trương Khiên hai lần đi sứ Tây Vực, mở ra con đường từ Trung Quốc thông tới Trung Á, Tây Á, thậm chí cả châu Âu. Vì trong hàng hóa chở sang phương Tây qua con đường này, tơ lụa nổi tiếng nhất nên người đời sau gọi nó là "Con đường tơ lụa".
+Trên con đường tơ lụa, thương nhân cưỡi lạc đà băng qua sa mạc mênh mông bất tận, đưa tơ lụa, đồ sứ, chè của Trung Quốc sang phương Tây, lại mang nho, hương liệu, thủy tinh… của phương Tây về Trung Quốc. Con đường này không chỉ thúc đẩy trao đổi hàng hóa mà còn thúc đẩy giao lưu giữa các nền văn hóa khác nhau. Phật giáo chính là truyền vào Trung Quốc qua con đường này.
+Ngoài con đường tơ lụa trên đất liền, thời cổ còn có "Con đường tơ lụa trên biển", xuất phát từ vùng duyên hải đông nam Trung Quốc, qua Đông Nam Á, đến tận bờ biển phía đông châu Phi. Một số cảng của Việt Nam khi đó cũng là điểm dừng quan trọng trên tuyến hàng hải này.
+Ngày nay, "Con đường tơ lụa" đã trở thành biểu tượng giao lưu hữu nghị Đông – Tây, nó cho chúng ta thấy mở cửa và giao lưu có thể mang lại sự phát triển chung cho các quốc gia khác nhau.
+
+@@ 学会倾听 | Học cách lắng nghe
+很多人认为，善于沟通就是能说会道。其实，沟通中更重要的能力是倾听。一个好的倾听者，往往比一个口才好的人更受欢迎。
+在日常生活中，我们常常会犯这样的错误：别人还没说完，我们就急着打断，发表自己的看法；或者表面上在听，心里却在想别的事情。这样做不仅会让对方觉得不被尊重，还可能让我们误解对方真正的意思。
+真正的倾听需要做到以下几点：首先，要集中注意力，用眼神和点头表示你在认真听；其次，要有耐心，等对方把话说完再发表意见；最后，如果有不明白的地方，可以把对方的话用自己的语言重复一遍，确认自己理解得是否正确。
+在工作中，特别是在交接工作、处理问题时，认真倾听可以避免很多不必要的误会和损失。
+==
+Nhiều người cho rằng giỏi giao tiếp là ăn nói khéo léo. Thật ra năng lực quan trọng hơn trong giao tiếp là lắng nghe. Một người biết lắng nghe thường được yêu mến hơn một người có tài ăn nói.
+Trong đời sống hàng ngày, chúng ta thường mắc lỗi thế này: người khác chưa nói xong, ta đã vội ngắt lời để nêu quan điểm của mình; hoặc bề ngoài thì nghe, trong lòng lại nghĩ chuyện khác. Làm vậy không chỉ khiến đối phương thấy không được tôn trọng mà còn có thể khiến ta hiểu sai ý thật của họ.
+Lắng nghe thực sự cần làm được mấy điểm sau: đầu tiên, phải tập trung chú ý, dùng ánh mắt và cái gật đầu để cho thấy bạn đang nghe chăm chú; tiếp theo, phải kiên nhẫn, đợi đối phương nói xong rồi mới nêu ý kiến; cuối cùng, nếu có chỗ chưa hiểu, có thể nhắc lại lời đối phương bằng ngôn ngữ của mình để xác nhận mình hiểu đúng hay không.
+Trong công việc, đặc biệt là khi bàn giao công việc, xử lý sự cố, chăm chú lắng nghe có thể tránh được nhiều hiểu lầm và tổn thất không cần thiết.
+
+@@ 网购退货 | Trả hàng mua trên mạng
+为了保护消费者的权益，中国的法律规定：在网上购买的大部分商品，消费者可以在收到货物后七天内无理由退货。这就是人们常说的"七天无理由退货"。
+这项规定给消费者带来了很大的保障。买到的衣服不合适、商品和描述不一致，都可以申请退货。退货的流程一般也很简单：在网站上提交申请，把商品包装好，交给快递员寄回去，商家收到后就会退款。
+不过，并不是所有的商品都可以无理由退货。比如，定做的商品、新鲜的食品、已经打开的音像制品等，一般不在退货范围之内。另外，商品需要保持完好，如果已经使用并且影响了再次销售，商家有权拒绝退货。
+也有少数消费者利用这项规定，买了东西用几天就退，给商家带来了损失。因此，消费者在享受权利的同时，也应该诚实守信。
+==
+Để bảo vệ quyền lợi người tiêu dùng, pháp luật Trung Quốc quy định: phần lớn hàng hóa mua trên mạng, người tiêu dùng có thể trả hàng không cần lý do trong vòng bảy ngày sau khi nhận hàng. Đây chính là điều người ta hay gọi là "bảy ngày trả hàng không cần lý do".
+Quy định này mang lại sự bảo đảm lớn cho người tiêu dùng. Quần áo mua về không vừa, hàng không đúng mô tả đều có thể xin trả. Quy trình trả hàng thường cũng rất đơn giản: gửi yêu cầu trên trang web, đóng gói hàng cẩn thận, giao cho người chuyển phát gửi lại, người bán nhận được sẽ hoàn tiền.
+Tuy nhiên, không phải mọi hàng hóa đều được trả không lý do. Ví dụ, hàng đặt làm riêng, thực phẩm tươi sống, sản phẩm âm thanh hình ảnh đã mở… thường không nằm trong phạm vi trả hàng. Ngoài ra, hàng phải còn nguyên vẹn; nếu đã sử dụng và ảnh hưởng đến việc bán lại thì người bán có quyền từ chối.
+Cũng có một số ít người tiêu dùng lợi dụng quy định này, mua đồ dùng vài hôm rồi trả, gây tổn thất cho người bán. Vì vậy người tiêu dùng khi hưởng quyền lợi cũng nên trung thực, giữ chữ tín.
+
+@@ 改变从小事开始 | Thay đổi bắt đầu từ việc nhỏ
+一家工厂的生产效率一直不高，管理层想了很多办法，比如提高奖金、延长工作时间，可是效果都不明显。后来，他们请来了一位管理顾问。
+顾问在车间里观察了一个星期，发现了一个大家都没注意到的问题：工具和材料摆放得很乱，工人们每天要花很多时间寻找需要的东西。于是，他建议在车间里推行"5S管理"，也就是整理、整顿、清扫、清洁和素养。
+刚开始，很多工人觉得这些都是小事，跟生产没有关系。但是，当每一种工具都有了固定的位置，每一个通道都保持干净畅通以后，大家发现，工作变得轻松多了，出错的次数也明显减少了。
+三个月后，这家工厂的生产效率提高了百分之十五。这个例子告诉我们，有时候改变并不需要什么大动作，从身边的小事做起，往往能带来意想不到的效果。
+==
+Năng suất sản xuất của một nhà máy luôn không cao, ban quản lý đã nghĩ nhiều cách như tăng tiền thưởng, kéo dài thời gian làm việc nhưng hiệu quả đều không rõ rệt. Sau đó họ mời một cố vấn quản lý đến.
+Cố vấn quan sát trong xưởng một tuần, phát hiện một vấn đề mà mọi người đều không để ý: dụng cụ và vật liệu để rất lộn xộn, công nhân mỗi ngày mất rất nhiều thời gian tìm thứ mình cần. Thế là ông đề nghị áp dụng "quản lý 5S" trong xưởng, tức là Sàng lọc, Sắp xếp, Sạch sẽ, Săn sóc và Sẵn sàng (tố chất).
+Lúc đầu, nhiều công nhân nghĩ đây toàn là việc nhỏ, chẳng liên quan gì đến sản xuất. Nhưng khi mỗi dụng cụ đều có vị trí cố định, mỗi lối đi đều sạch sẽ thông thoáng, mọi người nhận thấy công việc nhẹ nhàng hơn nhiều, số lần sai sót cũng giảm rõ rệt.
+Ba tháng sau, năng suất của nhà máy tăng 15%. Ví dụ này cho thấy, có lúc thay đổi không cần động thái gì lớn lao, bắt đầu từ những việc nhỏ quanh mình thường mang lại hiệu quả không ngờ.
+
+@@ 中秋节 | Tết Trung thu
+农历八月十五是中国的传统节日——中秋节。这一天的月亮又圆又亮，人们认为圆圆的月亮象征着团圆，所以中秋节也被叫作"团圆节"。
+关于中秋节，有很多美丽的传说，其中最有名的是"嫦娥奔月"的故事。传说嫦娥吃了长生不老的药，飞到了月亮上，从此只能一个人住在月宫里，思念着人间的亲人。
+中秋节最重要的食物是月饼。月饼的种类非常多，有甜的，也有咸的；有传统的豆沙、五仁月饼，也有现在流行的冰皮、水果月饼。晚上，一家人围坐在一起，一边吃月饼，一边赏月，聊聊这一年的生活。
+越南也过中秋节，不过越南的中秋节更像是孩子们的节日。孩子们提着各种各样的灯笼在街上游玩，还可以看到舞狮表演，非常热闹。
+==
+Ngày rằm tháng Tám âm lịch là ngày lễ truyền thống của Trung Quốc — Tết Trung thu. Hôm đó trăng vừa tròn vừa sáng, mọi người cho rằng trăng tròn tượng trưng cho đoàn viên, nên Trung thu còn được gọi là "Tết đoàn viên".
+Về Trung thu có nhiều truyền thuyết đẹp, nổi tiếng nhất là câu chuyện "Hằng Nga bay lên cung trăng". Tương truyền Hằng Nga uống thuốc trường sinh bất lão, bay lên mặt trăng, từ đó chỉ có thể sống một mình trong cung trăng, nhớ thương người thân ở trần gian.
+Món ăn quan trọng nhất ngày Trung thu là bánh trung thu. Bánh trung thu có rất nhiều loại, có ngọt, có mặn; có bánh nhân đậu đỏ, ngũ nhân truyền thống, cũng có bánh dẻo lạnh, bánh nhân hoa quả thịnh hành hiện nay. Buổi tối, cả nhà quây quần bên nhau, vừa ăn bánh vừa ngắm trăng, trò chuyện về cuộc sống một năm qua.
+Việt Nam cũng ăn Tết Trung thu, nhưng Trung thu ở Việt Nam giống ngày hội của trẻ em hơn. Trẻ em cầm đủ loại đèn lồng đi chơi trên phố, còn được xem múa lân, rất náo nhiệt.
+
+@@ 设备的日常保养 | Bảo dưỡng thiết bị hằng ngày
+很多工厂只在设备坏了以后才去修理，这种做法看起来节约了时间和成本，实际上却可能造成更大的损失。一台关键设备突然停机，可能导致整条生产线停产，耽误订单的交货时间。
+因此，越来越多的企业开始重视设备的日常保养。日常保养的内容并不复杂：每天开机前检查设备的外观和安全装置是否正常；按时给需要的部位加润滑油；及时清理设备上的灰尘和废料；运行时注意听有没有不正常的声音，看看温度和压力是否在规定范围内。
+除了日常保养以外，还要制定定期维护计划，比如每个月检查一次皮带和轴承，每半年对电气部分进行一次全面检查。所有的检查和维修情况都应该记录下来，这样一旦出现问题，技术人员就能很快找到原因。
+俗话说"防患于未然"，做好日常保养，就是把问题解决在发生之前。
+==
+Nhiều nhà máy chỉ sửa thiết bị sau khi hỏng, cách làm này trông có vẻ tiết kiệm thời gian và chi phí nhưng thực tế có thể gây tổn thất lớn hơn. Một thiết bị then chốt đột ngột dừng máy có thể khiến cả dây chuyền ngừng sản xuất, làm chậm thời hạn giao đơn hàng.
+Vì vậy, ngày càng nhiều doanh nghiệp coi trọng việc bảo dưỡng thiết bị hằng ngày. Nội dung bảo dưỡng hằng ngày không phức tạp: mỗi ngày trước khi bật máy kiểm tra bề ngoài thiết bị và các thiết bị an toàn có bình thường không; tra dầu bôi trơn cho các bộ phận cần thiết đúng hạn; kịp thời làm sạch bụi bẩn và phế liệu trên máy; khi chạy chú ý nghe có tiếng động bất thường không, xem nhiệt độ và áp suất có trong phạm vi quy định không.
+Ngoài bảo dưỡng hằng ngày còn phải lập kế hoạch bảo trì định kỳ, ví dụ mỗi tháng kiểm tra dây đai và vòng bi một lần, mỗi nửa năm kiểm tra toàn diện phần điện một lần. Mọi tình hình kiểm tra và sửa chữa đều nên ghi lại, như vậy một khi có sự cố, nhân viên kỹ thuật có thể nhanh chóng tìm ra nguyên nhân.
+Tục ngữ nói "phòng bệnh hơn chữa bệnh", làm tốt bảo dưỡng hằng ngày chính là giải quyết vấn đề trước khi nó xảy ra.
+
+@@ 孔子与教育 | Khổng Tử và giáo dục
+孔子是中国古代伟大的思想家和教育家，生活在两千五百多年前的春秋时期。他的思想对中国以及东亚的许多国家，包括越南，都产生了深远的影响。
+在孔子以前，只有贵族的孩子才有机会接受教育。孔子提出了"有教无类"的主张，认为不管出身贫富，每个人都应该有学习的权利。据说他一生有三千多个学生，其中很多都来自普通人家。
+孔子非常重视学习的方法。他说："学而不思则罔，思而不学则殆。"意思是只学习不思考，就会感到迷惑；只思考不学习，就会陷入危险。他还主张"因材施教"，也就是根据每个学生的特点采用不同的教育方法。
+孔子的学生把他的言行记录下来，编成了《论语》。直到今天，书中的很多句子仍然被人们引用，比如"三人行，必有我师焉"，提醒我们要虚心向别人学习。
+==
+Khổng Tử là nhà tư tưởng và nhà giáo dục vĩ đại thời cổ đại Trung Quốc, sống cách đây hơn 2.500 năm vào thời Xuân Thu. Tư tưởng của ông có ảnh hưởng sâu rộng đến Trung Quốc và nhiều nước Đông Á, trong đó có Việt Nam.
+Trước Khổng Tử, chỉ con cái quý tộc mới có cơ hội được học hành. Khổng Tử đưa ra chủ trương "hữu giáo vô loại" (dạy học không phân biệt), cho rằng bất kể xuất thân giàu nghèo, mỗi người đều nên có quyền được học. Tương truyền cả đời ông có hơn ba nghìn học trò, trong đó nhiều người xuất thân từ gia đình bình thường.
+Khổng Tử rất coi trọng phương pháp học. Ông nói: "Học mà không nghĩ thì mờ mịt, nghĩ mà không học thì nguy." Ý là chỉ học mà không suy nghĩ sẽ thấy mơ hồ; chỉ suy nghĩ mà không học sẽ rơi vào nguy hiểm. Ông còn chủ trương "nhân tài thi giáo", tức là căn cứ đặc điểm từng học trò mà dùng phương pháp dạy khác nhau.
+Học trò của Khổng Tử ghi chép lại lời nói và việc làm của ông, biên soạn thành sách "Luận ngữ". Cho đến tận ngày nay, nhiều câu trong sách vẫn được trích dẫn, như "Ba người cùng đi, ắt có người là thầy ta", nhắc nhở chúng ta phải khiêm tốn học hỏi người khác.
+
+@@ 远程办公 | Làm việc từ xa
+近几年，随着网络技术的发展，越来越多的公司开始允许员工在家办公。员工只需要一台电脑和稳定的网络，就可以参加视频会议、处理文件，和同事们保持联系。
+远程办公的好处很明显：员工节省了上下班路上的时间，工作时间安排更加灵活；公司也可以减少办公室的租金和其他费用。对于住得离公司很远的人来说，这无疑是一个好消息。
+但是，远程办公也有不少挑战。在家工作容易受到家人和各种事情的打扰，很难集中注意力；工作和生活的界限变得模糊，有些人反而工作得更晚；另外，同事之间缺少面对面的交流，团队合作的效果可能会受到影响。
+当然，并不是所有的工作都适合远程办公。像工厂的生产、设备维修这类需要在现场完成的工作，仍然需要员工到岗。因此，很多企业选择了"混合办公"的模式，把两种方式的优点结合起来。
+==
+Mấy năm gần đây, cùng với sự phát triển của công nghệ mạng, ngày càng nhiều công ty cho phép nhân viên làm việc tại nhà. Nhân viên chỉ cần một chiếc máy tính và mạng ổn định là có thể tham gia họp trực tuyến, xử lý tài liệu, giữ liên lạc với đồng nghiệp.
+Lợi ích của làm việc từ xa rất rõ ràng: nhân viên tiết kiệm thời gian đi lại, sắp xếp giờ làm linh hoạt hơn; công ty cũng giảm được tiền thuê văn phòng và các chi phí khác. Với người ở xa công ty, đây chắc chắn là tin vui.
+Nhưng làm việc từ xa cũng có không ít thách thức. Làm ở nhà dễ bị người nhà và đủ thứ việc làm phiền, khó tập trung; ranh giới giữa công việc và cuộc sống trở nên mờ nhạt, có người ngược lại còn làm muộn hơn; ngoài ra, đồng nghiệp thiếu giao tiếp trực tiếp, hiệu quả làm việc nhóm có thể bị ảnh hưởng.
+Tất nhiên, không phải công việc nào cũng hợp làm từ xa. Những việc cần làm tại hiện trường như sản xuất trong nhà máy, sửa chữa thiết bị vẫn cần nhân viên có mặt. Vì vậy nhiều doanh nghiệp chọn mô hình "làm việc kết hợp", gộp ưu điểm của cả hai cách lại.
+
+@@ 亡羊补牢 | Mất bò mới lo làm chuồng
+古时候，有一个人养了几十只羊。一天早上，他去羊圈里放羊，发现少了一只。仔细一看，原来羊圈的墙上破了一个洞，夜里狼从洞里钻进来，把羊叼走了。
+邻居劝他说："赶快把墙修好吧，不然还会丢羊的。"可是他满不在乎地说："羊已经丢了，现在修还有什么用呢？"他没有听邻居的话。
+第二天早上，他发现羊又少了一只。原来狼又从那个洞里钻进来了。这下他后悔极了，心想：现在修还来得及，不然剩下的羊都会被叼走。于是他马上找来石头和泥土，把洞堵得严严实实。从那以后，他的羊再也没有丢过。
+后来，人们用"亡羊补牢"这个成语来比喻：出了问题以后及时想办法补救，还可以避免更大的损失。
+在工厂里，这个道理同样适用。一个零件出了质量问题并不可怕，可怕的是找不到原因，或者找到了原因却不去改正。很多企业都有"纠正与预防措施"的制度，要求每次出现问题以后，都要分析根本原因，并且制定措施，防止同样的问题再次发生。
+当然，比亡羊补牢更好的，是在羊丢之前就检查好羊圈的墙。也就是说，我们不仅要善于解决问题，更要学会提前发现问题、预防问题。
+==
+Thời xưa có một người nuôi mấy chục con cừu. Một buổi sáng, ông vào chuồng thả cừu thì phát hiện thiếu mất một con. Nhìn kỹ mới thấy tường chuồng thủng một lỗ, đêm qua sói đã chui qua lỗ vào tha cừu đi.
+Hàng xóm khuyên ông: "Mau sửa tường đi, không thì còn mất cừu nữa đấy." Nhưng ông thản nhiên đáp: "Cừu đã mất rồi, giờ sửa thì còn ích gì?" Ông không nghe lời hàng xóm.
+Sáng hôm sau, ông phát hiện cừu lại thiếu một con. Hóa ra sói lại chui vào từ cái lỗ ấy. Lần này ông hối hận vô cùng, thầm nghĩ: giờ sửa vẫn còn kịp, không thì số cừu còn lại sẽ bị tha đi hết. Thế là ông lập tức tìm đá và đất, bịt kín cái lỗ. Từ đó về sau, cừu của ông không bao giờ mất nữa.
+Về sau người ta dùng thành ngữ "vong dương bổ lao" (mất cừu mới sửa chuồng) để ví: sau khi xảy ra vấn đề kịp thời tìm cách khắc phục thì vẫn có thể tránh tổn thất lớn hơn.
+Trong nhà máy, đạo lý này cũng áp dụng được. Một linh kiện gặp vấn đề chất lượng không đáng sợ, đáng sợ là không tìm ra nguyên nhân, hoặc tìm ra nguyên nhân mà không sửa. Nhiều doanh nghiệp có chế độ "hành động khắc phục và phòng ngừa", yêu cầu mỗi lần xảy ra sự cố đều phải phân tích nguyên nhân gốc rễ và đề ra biện pháp, ngăn vấn đề tương tự tái diễn.
+Tất nhiên, tốt hơn cả mất cừu mới sửa chuồng là kiểm tra kỹ tường chuồng trước khi mất cừu. Nói cách khác, chúng ta không chỉ phải giỏi giải quyết vấn đề, mà càng phải học cách phát hiện sớm và phòng ngừa vấn đề.
+
+@@ 现场管理5S | Quản lý hiện trường 5S
+走进一些管理得好的工厂，你会发现车间里干干净净，工具摆放得整整齐齐，地上的线条清清楚楚。这背后往往有一套简单而有效的方法，叫做"5S"。
+5S来自日本，指的是五个以S开头的日语词，翻译成中文就是：整理、整顿、清扫、清洁、素养。整理，就是把需要的东西和不需要的东西分开，不需要的坚决清除；整顿，就是把需要的东西按规定的位置放好，并且做好标识，让任何人都能在三十秒内找到；清扫，就是把工作场所打扫干净，同时检查设备有没有异常。
+清洁，是指把前面三个S的做法变成制度，定期检查，保持下去；素养，则是让每个员工养成遵守规定的习惯。很多人认为，最后一个S最难，也最重要。
+有人觉得5S不过是打扫卫生，花这么多时间不值得。其实不然。工具找不到、材料放错地方，每天都在浪费时间；地上的油没有及时擦掉，可能导致有人滑倒；设备上的灰尘多了，小问题就不容易被发现，最后变成大故障。
+我们车间推行5S已经两年了。刚开始的时候，大家都觉得麻烦，有的人还偷偷把不用的东西藏起来。后来，车间主任每周组织一次检查，把结果贴在公告栏上，表现好的小组还能得到奖励。慢慢地，大家都习惯了。现在，换一次模具的时间从原来的四十分钟缩短到了十五分钟。
+5S看起来都是小事，但正是这些小事，决定了一个工厂的基础管理水平。
+==
+Bước vào những nhà máy được quản lý tốt, bạn sẽ thấy phân xưởng sạch sẽ tinh tươm, dụng cụ bày biện ngay ngắn, vạch kẻ trên sàn rõ ràng. Phía sau thường là một phương pháp đơn giản mà hiệu quả gọi là "5S".
+5S xuất phát từ Nhật Bản, chỉ năm từ tiếng Nhật bắt đầu bằng chữ S, dịch ra là: sàng lọc, sắp xếp, sạch sẽ, săn sóc, sẵn sàng (tố chất). Sàng lọc là tách đồ cần dùng và đồ không cần, đồ không cần thì kiên quyết loại bỏ; sắp xếp là đặt đồ cần dùng vào đúng vị trí quy định và dán nhãn rõ ràng, để bất kỳ ai cũng tìm thấy trong vòng ba mươi giây; sạch sẽ là quét dọn nơi làm việc, đồng thời kiểm tra thiết bị có bất thường không.
+Săn sóc là biến cách làm của ba chữ S trước thành chế độ, kiểm tra định kỳ để duy trì; sẵn sàng (tố chất) là giúp mỗi nhân viên hình thành thói quen tuân thủ quy định. Nhiều người cho rằng chữ S cuối cùng là khó nhất và cũng quan trọng nhất.
+Có người cho rằng 5S chẳng qua là quét dọn vệ sinh, tốn nhiều thời gian như vậy không đáng. Thật ra không phải vậy. Dụng cụ tìm không thấy, vật liệu để nhầm chỗ, ngày nào cũng đang lãng phí thời gian; dầu trên sàn không lau kịp thời có thể làm người khác trượt ngã; bụi trên thiết bị nhiều thì vấn đề nhỏ khó bị phát hiện, cuối cùng thành sự cố lớn.
+Phân xưởng chúng tôi áp dụng 5S đã hai năm. Lúc đầu ai cũng thấy phiền, có người còn lén giấu đồ không dùng đi. Về sau, quản đốc phân xưởng mỗi tuần tổ chức một lần kiểm tra, dán kết quả lên bảng thông báo, tổ nào làm tốt còn được thưởng. Dần dần mọi người đều quen. Giờ thời gian thay khuôn một lần đã giảm từ bốn mươi phút xuống còn mười lăm phút.
+5S trông đều là việc nhỏ, nhưng chính những việc nhỏ ấy quyết định trình độ quản lý cơ bản của một nhà máy.
+
+@@ 拔苗助长 | Nhổ mạ cho mau lớn
+宋国有一个农民，他每天都到田里去看他种的禾苗，总觉得禾苗长得太慢了。他在田边走来走去，心里非常着急："有什么办法能让它们长得快一点儿呢？"
+有一天，他终于想出了一个"好办法"。他跳进田里，把禾苗一棵一棵地往上拔高了一点儿。从早上一直忙到太阳落山，他累得腰都直不起来了，可是心里非常得意。
+回到家里，他高兴地对家里人说："今天可把我累坏了，不过我帮禾苗长高了一大截！"他的儿子听了，觉得不对劲，赶紧跑到田里去看。结果发现，田里的禾苗全都枯死了。
+这个故事后来变成了成语"拔苗助长"，比喻违反事物发展的客观规律，急于求成，结果反而把事情办坏了。
+在现实生活中，这样的例子并不少见。有的家长为了让孩子"不输在起跑线上"，从小就给孩子报了七八个培训班，结果孩子失去了学习的兴趣。有的企业为了追求产量，让机器长时间超负荷运转，省掉必要的保养，结果设备频繁出故障，产量反而下降了。
+学习汉语也是一样。有人希望三个月就能说得非常流利，每天背几百个生词，可是第二天就忘了大半。语言的积累需要时间，与其急于求成，不如每天坚持一点点，稳扎稳打，时间长了自然会看到效果。
+==
+Nước Tống có một người nông dân, ngày nào cũng ra ruộng xem lúa mình trồng, lúc nào cũng thấy lúa lớn chậm quá. Ông đi tới đi lui bên bờ ruộng, trong lòng sốt ruột vô cùng: "Có cách nào làm chúng lớn nhanh hơn một chút không nhỉ?"
+Một hôm, cuối cùng ông cũng nghĩ ra một "cách hay". Ông nhảy xuống ruộng, kéo từng cây lúa nhích lên cao một chút. Từ sáng bận đến tận lúc mặt trời lặn, ông mệt đến không đứng thẳng lưng lên được, nhưng trong lòng rất đắc ý.
+Về đến nhà, ông vui vẻ nói với người nhà: "Hôm nay mệt chết đi được, nhưng tôi đã giúp lúa cao thêm một đoạn lớn!" Con trai ông nghe xong thấy có gì đó không ổn, vội chạy ra ruộng xem. Kết quả phát hiện lúa ngoài ruộng đều đã héo chết cả.
+Câu chuyện này về sau thành thành ngữ "bạt miêu trợ trưởng", ví việc làm trái quy luật khách quan của sự phát triển, nóng vội muốn thành công, kết quả lại làm hỏng việc.
+Trong cuộc sống thực tế, những ví dụ như vậy không hiếm. Có phụ huynh để con "không thua ngay từ vạch xuất phát" mà từ nhỏ đã đăng ký cho con bảy tám lớp học thêm, kết quả đứa trẻ mất hứng thú học tập. Có doanh nghiệp vì chạy theo sản lượng mà để máy móc chạy quá tải trong thời gian dài, bỏ qua bảo dưỡng cần thiết, kết quả thiết bị hỏng liên tục, sản lượng lại giảm.
+Học tiếng Trung cũng vậy. Có người mong ba tháng đã nói thật trôi chảy, mỗi ngày học thuộc mấy trăm từ mới, nhưng hôm sau đã quên quá nửa. Tích lũy ngôn ngữ cần thời gian; thay vì nóng vội, chi bằng ngày nào cũng kiên trì một chút, chắc chắn từng bước, lâu dần tự nhiên sẽ thấy hiệu quả.
+
+@@ 电动汽车 | Xe điện
+这几年，在中国的大城市里，挂着绿色车牌的汽车越来越多了。这些都是新能源汽车，其中大部分是电动汽车。
+电动汽车受欢迎，首先是因为使用成本低。同样跑一百公里，汽油车的油费可能要五六十块，而电动汽车的电费只要十块左右。其次，电动汽车开起来很安静，起步快，也没有尾气排放，对城市的空气有好处。再加上政府在购车、上牌等方面给了很多优惠政策，不少家庭在买第一辆车的时候，都选择了电动汽车。
+不过，电动汽车也有让人头疼的地方。最常听到的抱怨是"充电难"。在一些老小区，没有地方安装充电桩；节假日在高速公路上，充电站前常常排起长队。另外，冬天气温低的时候，电池的续航里程会明显缩短，让一些车主不敢开远路。
+电池的安全和回收也是人们关心的问题。一块电池用了七八年以后，性能会下降，如果处理不当，不仅浪费资源，还会污染环境。因此，许多企业正在研究怎样让旧电池"再就业"，比如用在储能设备上，或者拆开后回收里面的金属。
+可以预见，随着技术的进步，电池会越来越便宜、充电会越来越快。电动汽车的发展，也为工厂带来了新的机会，从电池、电机到控制系统，都需要大量懂技术的工人和工程师。
+==
+Mấy năm nay, ở các thành phố lớn của Trung Quốc, ô tô gắn biển số màu xanh lá ngày càng nhiều. Đó đều là xe năng lượng mới, phần lớn trong số đó là xe điện.
+Xe điện được ưa chuộng trước hết vì chi phí sử dụng thấp. Cùng chạy một trăm cây số, xe xăng có thể tốn năm sáu chục tệ tiền xăng, còn xe điện chỉ tốn khoảng mười tệ tiền điện. Thứ hai, xe điện chạy êm, khởi động nhanh, lại không xả khí thải, có lợi cho không khí thành phố. Thêm vào đó, chính phủ có nhiều chính sách ưu đãi về mua xe, đăng ký biển số…, nên không ít gia đình khi mua chiếc xe đầu tiên đã chọn xe điện.
+Tuy nhiên, xe điện cũng có những điểm khiến người ta đau đầu. Lời phàn nàn nghe nhiều nhất là "sạc điện khó". Ở một số khu dân cư cũ không có chỗ lắp trụ sạc; ngày lễ trên đường cao tốc, trước trạm sạc thường xếp hàng dài. Ngoài ra, mùa đông nhiệt độ thấp, quãng đường đi được của pin sẽ giảm rõ rệt, khiến một số chủ xe không dám đi xa.
+An toàn và tái chế pin cũng là vấn đề mọi người quan tâm. Một khối pin dùng bảy tám năm, tính năng sẽ giảm, nếu xử lý không đúng thì không chỉ lãng phí tài nguyên mà còn gây ô nhiễm môi trường. Vì vậy, nhiều doanh nghiệp đang nghiên cứu cách cho pin cũ "tái tuyển dụng", chẳng hạn dùng cho thiết bị lưu trữ năng lượng, hoặc tháo ra thu hồi kim loại bên trong.
+Có thể thấy trước rằng cùng với tiến bộ kỹ thuật, pin sẽ ngày càng rẻ, sạc ngày càng nhanh. Sự phát triển của xe điện cũng mang lại cơ hội mới cho các nhà máy, từ pin, động cơ điện đến hệ thống điều khiển, đều cần một lượng lớn công nhân và kỹ sư hiểu kỹ thuật.
+
+@@ 外卖时代 | Thời đại đồ ăn giao tận nơi
+中午十二点，写字楼下的路边总是停满了电动车，穿着黄色或蓝色衣服的外卖员拿着饭盒，一路小跑地冲进电梯。这已经成了中国城市里最常见的风景之一。
+点外卖的方便是显而易见的。打开手机，几十家甚至上百家饭店的菜单就出现在眼前，动动手指就能下单，半个小时左右热乎乎的饭菜就送到了门口。对于工作忙碌的上班族来说，这节省了大量时间；对于很多小饭馆来说，外卖平台也让它们找到了更多的顾客。
+然而，外卖带来的问题也不容忽视。首先是健康问题。为了让饭菜好吃，很多外卖油多、盐多，长期吃容易引发肥胖等疾病。其次是环境问题。每一份外卖都要用到塑料饭盒、塑料袋和一次性筷子，全国每天产生的外卖垃圾数量惊人。
+外卖员的工作状况也引起了社会的关注。平台用算法计算每一单的送达时间，为了不超时，有的外卖员不得不闯红灯、逆行，既危险又违反交通规则。近年来，有关部门要求平台适当放宽时间限制，并为外卖员提供保险。
+外卖改变了人们的吃饭方式，也提醒我们思考：在追求效率和方便的同时，怎样才能兼顾健康、环境和劳动者的权益？也许，偶尔放下手机，自己动手做一顿饭，也是一种不错的选择。
+==
+Mười hai giờ trưa, ven đường dưới các tòa văn phòng lúc nào cũng đỗ kín xe điện, những người giao đồ ăn mặc áo vàng hoặc xanh cầm hộp cơm, chạy lon ton suốt dọc đường lao vào thang máy. Đây đã trở thành một trong những cảnh thường gặp nhất ở các thành phố Trung Quốc.
+Sự tiện lợi của việc gọi đồ ăn là điều ai cũng thấy. Mở điện thoại, thực đơn của mấy chục thậm chí cả trăm quán ăn hiện ra trước mắt, động ngón tay là đặt được món, khoảng nửa tiếng sau cơm canh nóng hổi đã tới cửa. Với dân văn phòng bận rộn, điều này tiết kiệm rất nhiều thời gian; với nhiều quán nhỏ, nền tảng giao đồ ăn cũng giúp họ tìm được nhiều khách hơn.
+Tuy nhiên, những vấn đề do đồ ăn giao tận nơi mang lại cũng không thể xem nhẹ. Trước hết là vấn đề sức khỏe. Để món ăn ngon miệng, nhiều món giao tận nơi nhiều dầu, nhiều muối, ăn lâu dài dễ dẫn đến béo phì và các bệnh khác. Thứ hai là vấn đề môi trường. Mỗi suất ăn đều dùng hộp nhựa, túi nhựa và đũa dùng một lần, lượng rác từ đồ ăn giao tận nơi phát sinh mỗi ngày trên cả nước nhiều đến kinh ngạc.
+Điều kiện làm việc của người giao đồ ăn cũng thu hút sự quan tâm của xã hội. Nền tảng dùng thuật toán tính thời gian giao của từng đơn, để không bị trễ, có người giao hàng buộc phải vượt đèn đỏ, đi ngược chiều, vừa nguy hiểm vừa vi phạm luật giao thông. Những năm gần đây, các cơ quan liên quan yêu cầu nền tảng nới lỏng giới hạn thời gian một cách hợp lý và mua bảo hiểm cho người giao hàng.
+Đồ ăn giao tận nơi đã thay đổi cách ăn uống của mọi người, cũng nhắc chúng ta suy nghĩ: trong khi theo đuổi hiệu suất và tiện lợi, làm sao để cân nhắc cả sức khỏe, môi trường và quyền lợi người lao động? Có lẽ thỉnh thoảng đặt điện thoại xuống, tự tay nấu một bữa cơm cũng là một lựa chọn không tồi.
+
+@@ 一次客户投诉 | Một lần khách hàng khiếu nại
+上个月，我们公司收到了一个老客户的投诉。对方说，我们上一批发过去的产品中，有一部分外壳上有细小的划痕，影响了他们的组装，要求我们给出解释，并且尽快处理。
+接到投诉以后，质量部的王经理马上召集了生产、仓库和物流几个部门开会。会上，有人认为划痕很小，不影响使用，是客户太挑剔了；也有人担心，如果处理不好，可能会失去这个重要的客户。王经理听完大家的意见，说："客户的感受就是标准。先别争论是谁的责任，先把原因找出来。"
+接下来的两天里，我们把那一批产品的生产记录一条一条地查，又到现场模拟了从包装到装车的全过程。最后发现，问题出在包装上：新换的一批包装盒里，隔板的尺寸小了两毫米，运输的时候产品之间会互相摩擦，于是产生了划痕。
+找到原因以后，我们马上采取了三项措施：第一，给客户补发合格的产品，并承担全部运费；第二，要求包装材料的供应商更换隔板；第三，在出货检验中增加了一项包装检查。同时，我们写了一份详细的报告发给客户，说明了原因和改进的办法。
+一个月后，客户来工厂进行了现场审核，对我们的处理非常满意，还增加了下一年的订单。王经理在总结会上说："投诉不可怕，可怕的是不重视投诉。每一次投诉，都是让我们变得更好的机会。"
+==
+Tháng trước, công ty chúng tôi nhận được khiếu nại của một khách hàng lâu năm. Phía khách nói trong lô hàng trước chúng tôi gửi sang, một phần vỏ sản phẩm có vết xước nhỏ, ảnh hưởng đến việc lắp ráp của họ, yêu cầu chúng tôi giải thích và xử lý càng sớm càng tốt.
+Nhận được khiếu nại, trưởng phòng chất lượng Vương lập tức triệu tập mấy bộ phận sản xuất, kho và vận chuyển họp. Trong cuộc họp, có người cho rằng vết xước rất nhỏ, không ảnh hưởng sử dụng, là do khách quá khó tính; cũng có người lo nếu xử lý không tốt có thể mất khách hàng quan trọng này. Trưởng phòng Vương nghe xong ý kiến mọi người, nói: "Cảm nhận của khách hàng chính là tiêu chuẩn. Đừng vội tranh cãi trách nhiệm của ai, trước hết hãy tìm ra nguyên nhân."
+Hai ngày tiếp theo, chúng tôi rà từng dòng hồ sơ sản xuất của lô hàng đó, lại ra hiện trường mô phỏng toàn bộ quá trình từ đóng gói đến xếp lên xe. Cuối cùng phát hiện vấn đề nằm ở khâu đóng gói: trong lô hộp đóng gói mới đổi, kích thước tấm ngăn nhỏ đi hai milimét, khi vận chuyển các sản phẩm cọ xát vào nhau nên sinh ra vết xước.
+Tìm ra nguyên nhân, chúng tôi lập tức áp dụng ba biện pháp: thứ nhất, gửi bù sản phẩm đạt chuẩn cho khách và chịu toàn bộ cước vận chuyển; thứ hai, yêu cầu nhà cung cấp vật liệu đóng gói thay tấm ngăn; thứ ba, thêm một hạng mục kiểm tra đóng gói vào khâu kiểm tra xuất hàng. Đồng thời, chúng tôi viết một bản báo cáo chi tiết gửi khách, trình bày nguyên nhân và cách cải tiến.
+Một tháng sau, khách hàng đến nhà máy đánh giá tại hiện trường, rất hài lòng với cách xử lý của chúng tôi, còn tăng đơn hàng năm sau. Trưởng phòng Vương nói trong buổi họp tổng kết: "Khiếu nại không đáng sợ, đáng sợ là không coi trọng khiếu nại. Mỗi lần bị khiếu nại đều là một cơ hội để chúng ta trở nên tốt hơn."
+
+@@ 端午节 | Tết Đoan Ngọ
+农历五月初五是中国的传统节日——端午节。关于这个节日的来历，流传最广的说法和战国时期的诗人屈原有关。
+屈原是楚国的大臣，他热爱自己的国家，多次向国王提出改革的建议，可是国王不但不听，反而把他赶出了都城。后来，楚国被别的国家打败了，屈原非常痛苦，在五月初五这一天跳进了汨罗江。
+当地的百姓听到这个消息，纷纷划着船到江上寻找他。为了不让鱼虾伤害屈原的身体，人们把用竹叶包好的米饭扔进江里。据说，这就是端午节赛龙舟和吃粽子的由来。
+如今，端午节已经成为中国的法定假日，各地的过节方式也各有特色。南方很多地方会举行热闹的龙舟比赛，几十个人坐在一条细长的船上，随着鼓声一起划桨，岸上的观众大声加油。粽子的口味也是南北不同：北方人爱吃甜粽子，里面包着红枣或者豆沙；南方人则喜欢咸粽子，里面有肉和蛋黄。
+越南也有端午节，越南人叫它"Tết Đoan Ngọ"，同样在农历五月初五。不过越南的习俗和中国不完全一样，很多家庭会在这一天早上吃水果和米酒，据说可以"杀虫"，让身体更健康。
+同一个节日，在不同的地方有不同的过法。了解这些差异，能让我们更好地理解邻国的文化，也更珍惜自己的传统。
+==
+Mùng 5 tháng 5 âm lịch là ngày lễ truyền thống của Trung Quốc — Tết Đoan Ngọ. Về nguồn gốc ngày lễ này, thuyết lưu truyền rộng nhất liên quan đến nhà thơ Khuất Nguyên thời Chiến Quốc.
+Khuất Nguyên là đại thần nước Sở, ông yêu đất nước mình, nhiều lần đề xuất cải cách với nhà vua, nhưng vua không những không nghe mà còn đuổi ông ra khỏi kinh đô. Về sau, nước Sở bị nước khác đánh bại, Khuất Nguyên vô cùng đau khổ, đã nhảy xuống sông Mịch La vào ngày mùng 5 tháng 5.
+Dân chúng địa phương nghe tin, lũ lượt chèo thuyền ra sông tìm ông. Để cá tôm không làm hại thi thể Khuất Nguyên, người ta ném cơm gói trong lá tre xuống sông. Tương truyền đó chính là nguồn gốc của tục đua thuyền rồng và ăn bánh ú trong Tết Đoan Ngọ.
+Ngày nay, Tết Đoan Ngọ đã trở thành ngày nghỉ theo luật định của Trung Quốc, cách đón lễ của từng nơi cũng mỗi nơi một nét. Nhiều nơi ở phía nam tổ chức đua thuyền rồng náo nhiệt, mấy chục người ngồi trên một chiếc thuyền dài hẹp, theo tiếng trống cùng nhau khua mái chèo, khán giả trên bờ hò reo cổ vũ. Hương vị bánh ú cũng khác nhau giữa nam và bắc: người phương bắc thích bánh ú ngọt, bên trong gói táo đỏ hoặc nhân đậu; người phương nam lại thích bánh ú mặn, bên trong có thịt và lòng đỏ trứng.
+Việt Nam cũng có Tết Đoan Ngọ, cũng vào mùng 5 tháng 5 âm lịch. Nhưng phong tục Việt Nam không hoàn toàn giống Trung Quốc, nhiều gia đình sáng hôm đó ăn hoa quả và rượu nếp, tương truyền để "giết sâu bọ", giúp cơ thể khỏe mạnh hơn.
+Cùng một ngày lễ, mỗi nơi đón một kiểu. Hiểu những khác biệt này giúp chúng ta hiểu rõ hơn văn hóa nước láng giềng, cũng trân trọng truyền thống của mình hơn.
+
+@@ 扫码支付 | Thanh toán bằng quét mã
+在中国生活过的人都会有这样的体会：出门几乎不需要带钱包，只要带上一部手机就够了。不管是在大商场买衣服，还是在路边小摊买早饭，拿出手机对着二维码"扫一扫"，几秒钟就完成了付款。
+移动支付在中国能发展得这么快，有几个原因。首先，智能手机在中国非常普及，价格也不高；其次，二维码技术简单、成本低，一个小摊主只要打印一张纸，贴在摊位上，就能收款；再次，几个大的互联网公司投入了大量资金推广，还经常给用户发红包、打折扣，吸引大家使用。
+移动支付给生活带来了很多便利。交水电费、买火车票、在医院挂号，都可以在手机上完成，不用再去窗口排长队。对于商家来说，不用准备零钱，也不用担心收到假钱。
+但是，移动支付也有风险。有的骗子把商家的二维码换成自己的，顾客付的钱就进了骗子的口袋；有人在网上点开陌生的链接，结果银行卡里的钱被盗走了。此外，很多老年人不会用智能手机，在一些只能扫码付款的地方，他们反而遇到了麻烦。因此，政府也规定商家不能拒收现金。
+专家提醒，使用移动支付要注意几点：付款前看清楚收款人的名字；不要把支付密码告诉任何人；不要随便点击不明链接。只有既享受便利，又提高警惕，新技术才能真正为我们服务。
+==
+Ai từng sống ở Trung Quốc đều có trải nghiệm thế này: ra ngoài gần như không cần mang ví, chỉ cần mang một chiếc điện thoại là đủ. Dù mua quần áo ở trung tâm thương mại lớn hay mua bữa sáng ở quầy hàng ven đường, rút điện thoại ra "quét" mã QR, vài giây là thanh toán xong.
+Thanh toán di động phát triển nhanh như vậy ở Trung Quốc có mấy nguyên nhân. Thứ nhất, điện thoại thông minh rất phổ biến ở Trung Quốc, giá cũng không cao; thứ hai, công nghệ mã QR đơn giản, chi phí thấp, chủ quầy hàng nhỏ chỉ cần in một tờ giấy dán lên quầy là thu được tiền; thứ ba, mấy công ty Internet lớn đã bỏ ra lượng vốn lớn để quảng bá, còn thường xuyên phát lì xì, giảm giá cho người dùng để thu hút mọi người sử dụng.
+Thanh toán di động mang lại nhiều tiện lợi cho cuộc sống. Đóng tiền điện nước, mua vé tàu, đăng ký khám ở bệnh viện đều làm được trên điện thoại, không phải ra quầy xếp hàng dài nữa. Với người bán, không phải chuẩn bị tiền lẻ, cũng không lo nhận phải tiền giả.
+Nhưng thanh toán di động cũng có rủi ro. Có kẻ lừa đảo đổi mã QR của người bán thành mã của mình, tiền khách trả liền chui vào túi kẻ lừa đảo; có người bấm mở đường link lạ trên mạng, kết quả tiền trong thẻ ngân hàng bị đánh cắp. Ngoài ra, nhiều người cao tuổi không biết dùng điện thoại thông minh, ở những nơi chỉ nhận thanh toán quét mã họ lại gặp rắc rối. Vì vậy chính phủ cũng quy định người bán không được từ chối tiền mặt.
+Chuyên gia nhắc nhở, dùng thanh toán di động cần chú ý mấy điểm: trước khi trả tiền xem rõ tên người nhận; không cho bất kỳ ai biết mật khẩu thanh toán; không tùy tiện bấm vào đường link không rõ. Chỉ khi vừa tận hưởng tiện lợi vừa nâng cao cảnh giác, công nghệ mới thật sự phục vụ chúng ta.
+
+@@ 健康饮食 | Ăn uống lành mạnh
+俗话说："民以食为天。"吃饭是每个人每天都要做的事情，可是怎样吃才健康，很多人并不清楚。
+随着生活水平的提高，人们的餐桌越来越丰富，可是与饮食有关的疾病也越来越多。高血压、糖尿病、肥胖等，过去被认为是"富贵病"，现在却在年轻人中越来越常见。医生指出，这些疾病和吃得太油、太咸、太甜有很大关系。
+那么，什么样的饮食才算健康呢？营养专家提出了一个简单的原则：食物要多样，比例要合理。具体来说，每天要吃一定量的粮食，最好有一部分是粗粮；多吃蔬菜和水果；适量吃鱼、肉、蛋和奶；少吃油炸食品和加工食品；做菜的时候少放盐和糖。
+除了吃什么，怎么吃也很重要。很多上班族吃饭不规律，早饭不吃，午饭随便吃点儿，晚饭却吃得很多，有的人还喜欢吃夜宵。这样不仅会加重肠胃的负担，还会影响睡眠。专家建议，三餐要定时，晚饭要吃得清淡一些，吃饭的时候要细嚼慢咽。
+对于在工厂上夜班的人来说，健康饮食更要注意。夜班时人容易饿，很多人会吃方便面、饼干等零食来填饱肚子。其实，更好的办法是带一些水果、酸奶或者全麦面包，既能补充能量，又不会给身体增加负担。
+健康不是一天两天就能得到的，而是靠每天的好习惯一点一点积累起来的。从下一顿饭开始，不妨试着做一点儿改变。
+==
+Tục ngữ có câu: "Dân lấy ăn làm trời." Ăn uống là việc ngày nào ai cũng phải làm, nhưng ăn thế nào mới lành mạnh thì nhiều người không rõ.
+Cùng với việc mức sống được nâng cao, mâm cơm của mọi người ngày càng phong phú, nhưng bệnh tật liên quan đến ăn uống cũng ngày càng nhiều. Cao huyết áp, tiểu đường, béo phì… trước đây bị coi là "bệnh nhà giàu", nay lại ngày càng phổ biến ở người trẻ. Bác sĩ chỉ ra những bệnh này có liên quan lớn đến việc ăn quá nhiều dầu mỡ, quá mặn, quá ngọt.
+Vậy chế độ ăn thế nào mới gọi là lành mạnh? Chuyên gia dinh dưỡng đưa ra một nguyên tắc đơn giản: thực phẩm phải đa dạng, tỉ lệ phải hợp lý. Cụ thể, mỗi ngày ăn một lượng lương thực nhất định, tốt nhất có một phần là ngũ cốc thô; ăn nhiều rau và hoa quả; ăn vừa phải cá, thịt, trứng và sữa; ăn ít đồ chiên rán và thực phẩm chế biến sẵn; nấu ăn cho ít muối và đường.
+Ngoài ăn gì, ăn thế nào cũng rất quan trọng. Nhiều người đi làm ăn uống không điều độ, bỏ bữa sáng, bữa trưa ăn qua loa, bữa tối lại ăn rất nhiều, có người còn thích ăn khuya. Như vậy không những tăng gánh nặng cho dạ dày ruột mà còn ảnh hưởng đến giấc ngủ. Chuyên gia khuyên ba bữa phải đúng giờ, bữa tối ăn thanh đạm hơn, khi ăn phải nhai kỹ nuốt chậm.
+Với người làm ca đêm ở nhà máy, ăn uống lành mạnh càng phải chú ý. Làm ca đêm dễ đói, nhiều người ăn mì gói, bánh quy… cho no bụng. Thật ra cách tốt hơn là mang theo ít hoa quả, sữa chua hoặc bánh mì nguyên cám, vừa bổ sung năng lượng vừa không tăng gánh nặng cho cơ thể.
+Sức khỏe không phải một hai ngày là có được, mà nhờ thói quen tốt mỗi ngày tích lũy dần dần. Từ bữa ăn tới, chi bằng thử thay đổi một chút.
+
+@@ 做志愿者 | Làm tình nguyện viên
+去年冬天，我在网上看到一个通知：城里的一家养老院正在招募志愿者，周末去陪老人聊天、帮他们打扫房间。我犹豫了一下，还是报了名。
+第一次去养老院，我心里有点儿紧张，担心自己汉语说得不好，老人们听不懂。负责人李阿姨看出了我的担心，笑着说："别紧张，他们最需要的不是你说得多好，而是有人愿意听他们说话。"
+我被分配去照顾一位八十多岁的张爷爷。张爷爷年轻的时候是一名机械工程师，一提起以前在工厂的日子，他就特别有精神。他给我讲怎么用最简单的工具修好复杂的机器，讲他们那一代人怎样在条件很差的情况下建起一座座工厂。听着听着，我觉得自己好像在上一堂生动的历史课。
+从那以后，我几乎每个周末都去养老院。有时候帮老人们剪指甲、读报纸，有时候教他们用手机和家里人视频。张爷爷还专门让护工给我留了一张他年轻时的工作照，背面写着："送给越南的小朋友，好好学技术。"
+很多人以为做志愿者是在帮助别人，可是对我来说，收获最大的其实是我自己。我的汉语进步了，也更懂得了珍惜和感恩。我想，奉献并不一定要做什么大事，每个人付出一点点时间和关心，就能让身边的世界变得温暖一些。
+==
+Mùa đông năm ngoái, tôi thấy trên mạng một thông báo: một viện dưỡng lão trong thành phố đang tuyển tình nguyện viên, cuối tuần đến trò chuyện cùng các cụ, giúp các cụ dọn phòng. Tôi do dự một lúc rồi vẫn đăng ký.
+Lần đầu đến viện dưỡng lão, tôi hơi lo, sợ mình nói tiếng Trung không tốt, các cụ nghe không hiểu. Người phụ trách là cô Lý nhận ra nỗi lo của tôi, cười nói: "Đừng căng thẳng, điều các cụ cần nhất không phải cháu nói hay đến đâu, mà là có người chịu nghe các cụ nói."
+Tôi được phân công chăm sóc ông Trương hơn tám mươi tuổi. Hồi trẻ ông là kỹ sư cơ khí, hễ nhắc đến những ngày làm ở nhà máy là ông đặc biệt phấn chấn. Ông kể cho tôi nghe cách dùng dụng cụ đơn giản nhất sửa được máy móc phức tạp, kể thế hệ của ông đã dựng nên từng nhà máy trong điều kiện thiếu thốn ra sao. Nghe mãi, tôi thấy mình như đang học một tiết lịch sử sinh động.
+Từ đó, gần như cuối tuần nào tôi cũng đến viện dưỡng lão. Có khi giúp các cụ cắt móng tay, đọc báo, có khi dạy các cụ dùng điện thoại gọi video cho người nhà. Ông Trương còn đặc biệt nhờ hộ lý để lại cho tôi một tấm ảnh hồi trẻ ông chụp lúc làm việc, mặt sau ghi: "Tặng cháu nhỏ người Việt Nam, học kỹ thuật cho giỏi nhé."
+Nhiều người nghĩ làm tình nguyện viên là giúp người khác, nhưng với tôi, người được nhiều nhất thật ra là chính tôi. Tiếng Trung của tôi tiến bộ, tôi cũng hiểu hơn về sự trân trọng và lòng biết ơn. Tôi nghĩ cống hiến không nhất thiết phải làm việc gì lớn lao, mỗi người bỏ ra một chút thời gian và sự quan tâm là có thể khiến thế giới quanh mình ấm áp hơn.

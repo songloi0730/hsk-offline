@@ -1,0 +1,88 @@
+# Hướng dẫn phần Viết (书写/写作) HSK5 – mỗi '## ' là một mục; '| ' dòng bảng; '- ' gạch đầu dòng; còn lại là đoạn văn. **đậm**
+## 1. Phần Viết HSK5 gồm những gì
+Từ HSK 3.0 (đề mẫu CTI, kỳ thi đầu tiên tháng 12/2026), phần Viết HSK5 chỉ còn **2 câu, làm trong 40 phút**. Đề HSK 2.0 cũ (12 đề HSK5 bản 2.0 trong tab "Đề chính thức") có dạng khác – vẫn nên làm để luyện, nhưng khi đi thi hãy kiểm tra trung tâm thi dùng dạng nào.
+| | HSK5 bản 3.0 (đề mẫu mới) | HSK5 bản 2.0 (đề cũ)
+| Số câu, thời gian | 2 câu, 40 phút | 10 câu, 40 phút
+| Dạng 1 | Câu 71 **看图写作**: nhìn 4 bức tranh, kể câu chuyện xảy ra với nhân vật đề cho, **không ít hơn 100 chữ** | Câu 91–98 **完成句子**: sắp xếp các cụm từ thành câu đúng
+| Dạng 2 | Câu 72 **话题作文**: đề nêu một ý (vd 尝试 – thử làm một việc), yêu cầu kể một trải nghiệm của bạn và cảm nhận, **không ít hơn 200 chữ** | Câu 99: dùng **5 từ** cho sẵn viết đoạn ~80 chữ; câu 100: nhìn **1 bức tranh** viết đoạn ~80 chữ
+| Gợi ý chia giờ | Câu 71 ~15 phút, câu 72 ~25 phút | Câu 91–98 ~10 phút, câu 99–100 ~15 phút/câu
+Đáp án đề mẫu chỉ ghi "（略）" cho hai bài viết – không có bài mẫu chính thức. Các bài mẫu trong tab này là **bài tự soạn** để tham khảo cách làm, không phải đáp án của CTI.
+## 2. Bài viết được chấm theo hướng nào
+CTI không in barem chi tiết trong đề mẫu. Theo cách chấm bài viết thông thường, người chấm nhìn vào 4 điểm sau – hãy tự soát bài theo đúng thứ tự này:
+- **Làm đúng yêu cầu**: đúng nhân vật, đúng 4 tranh / đúng chủ đề, **đủ số chữ**. Thiếu chữ hoặc lạc đề mất điểm nhiều nhất, viết hay mấy cũng không bù được.
+- **Nội dung rõ, có trình tự**: người đọc hiểu chuyện gì xảy ra trước, sau; có mở – diễn biến – kết; bài 200 chữ có cảm nhận/bài học thật, không chung chung.
+- **Từ vựng và ngữ pháp đúng**: ít lỗi quan trọng hơn dùng từ khó. Một câu đơn giản đúng tốt hơn một câu dài sai.
+- **Đa dạng, đúng trình độ**: dùng được vài từ nối, vài cấu trúc HSK4–5 (不但…而且, 虽然…但是, 于是, 没想到, 只好…) và từ ngữ cụ thể thay cho từ chung chung.
+## 3. Câu 71 – Nhìn 4 tranh kể chuyện (≥100 chữ, ~15 phút)
+Bốn tranh là bốn bước của một câu chuyện. Cách làm nhanh và chắc nhất: **mỗi tranh viết 2–3 câu**, rồi thêm 1 câu mở đầu và 1 câu kết. 4 × 25 chữ + mở + kết là đủ 120–140 chữ.
+- **Bước 1 (1–2 phút)**: nhìn cả 4 tranh, tự trả lời: ai? ở đâu? muốn làm gì? gặp chuyện gì? kết quả thế nào? Đặt tiêu đề trong đầu (không bắt buộc viết).
+- **Bước 2**: câu mở đầu nêu **thời gian – nhân vật – địa điểm**: 一个星期天的早上，李明和几个好朋友约好去公园打球。
+- **Bước 3**: mỗi tranh một đoạn ý, nối bằng từ chỉ thời gian: 刚…就…, 正当…的时候, 过了一会儿, 后来, 最后.
+- **Bước 4**: thêm **cảm xúc và lời nói ngắn** để bài sống động: 他急得满头大汗。 / 大家高兴地喊：“太好了！”
+- **Bước 5**: câu kết nêu kết quả hoặc bài học: 通过这件事，李明明白了……
+- Dùng đúng **tên nhân vật đề cho** (vd 李明), không tự đổi tên; viết ngôi thứ ba, thì quá khứ (dùng 了, 过, 起来 khi cần).
+- Tranh có chi tiết lạ không hiểu: bỏ qua hoặc viết chung chung (他们遇到了一点儿麻烦), đừng đoán bừa thành chuyện khác.
+## 4. Câu 72 – Viết theo chủ đề (≥200 chữ, ~25 phút)
+Dạng đề mẫu: đề đưa một nhận định ngắn (vd "thử thì có thể thành công hoặc thất bại, nhưng không thử thì không bao giờ thành công") rồi yêu cầu **kể một trải nghiệm của bạn + cảm nhận**. Đây là bài **kể chuyện có suy nghĩ**, không phải bài nghị luận dài.
+| Phần | Nội dung | Độ dài | Câu mở mẫu
+| 开头 Mở bài | Nêu quan điểm / dẫn vào chủ đề, 1–2 câu | 30–40 chữ | 我觉得……。 / 很多人都说……，我对这句话深有体会。
+| 经历 Trải nghiệm | Một chuyện **cụ thể**: khi nào, làm gì, khó ở đâu, đã làm thế nào | 100–120 chữ | 记得去年……的时候，我……。
+| 感受 Cảm nhận | Kết quả + mình học được gì, thay đổi gì | 40–60 chữ | 这次经历让我明白了……。
+| 结尾 Kết bài | Quay lại chủ đề, 1–2 câu | 20–30 chữ | 总之，……。 / 所以，……。
+- Chọn **chuyện thật, nhỏ, cụ thể** (lần đầu nấu ăn, học lái xe, đổi công việc, sửa một cái máy) – dễ viết đủ chữ và tự nhiên hơn chuyện to tát.
+- Mỗi phần một đoạn, **4 đoạn** là đẹp. Đầu mỗi đoạn lùi 2 ô (thi giấy) hoặc 2 dấu cách toàn khổ (thi máy).
+- Không chép lại nguyên câu đề làm mở bài – diễn đạt lại bằng lời mình.
+- Đủ 200 chữ thì dừng ở 230–280 chữ: viết dài hơn không thêm điểm mà dễ thêm lỗi và hết giờ soát.
+## 5. Từ nối và mẫu câu nên dùng
+| Chức năng | Từ / mẫu câu | Ví dụ
+| Thời gian, trình tự | 起初 / 刚开始，后来，接着，最后；刚…就…；一…就…；正当…的时候 | 他刚出门，就下起了大雨。
+| Bất ngờ, chuyển ý | 可是，然而，没想到，谁知道，突然 | 没想到，比赛开始不到十分钟，他就摔倒了。
+| Nguyên nhân – kết quả | 因为…所以…，由于…，因此，于是，只好 | 车坏了，我们只好走路回家。
+| Tăng tiến | 不但…而且…，不仅…还…，甚至 | 他不但没生气，而且还帮了我。
+| Nhượng bộ, giả thiết | 虽然…但是…，即使…也…，尽管…，如果…就… | 即使失败了，也能学到很多东西。
+| Cảm nhận | 让我明白了，使我意识到，我深深地体会到，从那以后 | 这件事让我明白了坚持的重要性。
+| Kết luận | 总之，总的来说，通过这件事，可见 | 总之，不去尝试就永远不知道结果。
+| Tả cảm xúc | 高兴得跳了起来，急得满头大汗，紧张得说不出话，不好意思地笑了 | 听到这个消息，她高兴得跳了起来。
+Mẹo: mỗi bài dùng **3–5 từ nối khác nhau**, đừng lặp 然后 suốt bài. Các mẫu 得 + bổ ngữ trạng thái (急得…, 高兴得…) làm bài kể chuyện sống động mà rất dễ dùng.
+## 6. Quy tắc viết trên giấy ô vuông (稿纸) và dấu câu
+- Mỗi chữ Hán **một ô**; mỗi dấu câu cũng **một ô** (，。、；：？！). Dấu ngoặc kép “ ” và dấu ba chấm …… đặc biệt hơn (…… chiếm 2 ô).
+- Đầu mỗi đoạn **lùi 2 ô**.
+- Dấu câu **không đặt ở đầu dòng**: nếu dòng trên hết ô, đặt dấu câu chung ô với chữ cuối dòng trên (hoặc ra lề phải).
+- Dấu chấm là **。** (vòng tròn nhỏ), không dùng dấu chấm tròn đặc kiểu "."; liệt kê từ ngữ dùng dấu **、** (vd 苹果、香蕉、西瓜).
+- Lời nói trực tiếp: 他说：“……。” – dấu hai chấm rồi mở ngoặc kép.
+- Chữ viết rõ ràng quan trọng hơn viết nhanh; không chắc chữ thì đổi sang từ khác mình chắc chắn viết đúng.
+- Số chữ "không ít hơn 100/200" – để an toàn hãy **đếm chữ Hán**, đừng trông vào dấu câu. Ô luyện viết trong tab này đếm cả hai.
+## 7. Nếu thi trên máy (网考): gõ pinyin
+Nhiều điểm thi HSK làm bài trên máy tính, phần viết gõ bằng bộ gõ pinyin. Lỗi hay gặp nhất không phải quên chữ mà là **chọn nhầm chữ đồng âm** trong danh sách gợi ý:
+| Hay chọn nhầm | Phân biệt nhanh
+| 在 / 再 (zài) | 在: ở, đang (我在工厂工作)；再: lại, nữa (明天再来)
+| 做 / 作 (zuò) | 做: làm việc cụ thể (做饭、做作业)；作: dùng trong từ ghép (工作、作文、作业)
+| 的 / 得 / 地 (de) | 的 + danh từ；động từ + 得 + bổ ngữ；trạng ngữ + 地 + động từ
+| 他 / 她 / 它 (tā) | anh ấy / cô ấy / nó (con vật, đồ vật)
+| 以 / 已 (yǐ) | 以后、可以 / 已经
+| 象 / 像 (xiàng) | so sánh "giống như" dùng 像；象 là con voi (大象)
+| 那 / 哪 (nà / nǎ) | 那: kia, đó；哪: nào (哪里、哪个)
+| 做 / 坐 / 座 (zuò) | làm / ngồi / chỗ ngồi, lượng từ núi, tòa nhà
+| 带 / 戴 (dài) | 带: mang theo；戴: đeo, đội (帽子、眼镜)
+Gõ **cả từ** (gōngzuò → 工作) thay vì gõ từng chữ thì ít chọn nhầm hơn. Luyện thêm ở tab **Kiểm tra gõ chữ** và **Từ dễ nhầm**.
+## 8. Lỗi người Việt hay mắc khi viết tiếng Trung
+| ✗ Sai (dịch sát tiếng Việt) | ✓ Đúng | Quy tắc
+| 我工作在工厂。 | 我在工厂工作。 | Nơi chốn, thời gian đứng **trước** động từ
+| 我学习汉语每天一个小时。 | 我每天学习一个小时汉语。 | Thời gian thời điểm trước động từ; thời lượng sau động từ
+| 他是很高。 | 他很高。 | Tính từ làm vị ngữ **không cần 是**
+| 我非常很喜欢。 | 我非常喜欢。 | Không dùng hai phó từ mức độ chồng nhau
+| 一本书新 | 一本新书 | Định ngữ đứng **trước** danh từ
+| 他跑很快。 | 他跑得很快。 | Động từ + **得** + bổ ngữ trạng thái
+| 我昨天去了超市买了东西了。 | 我昨天去超市买了东西。 | Không rải 了 khắp câu; chuỗi động từ chỉ cần 了 ở động từ chính
+| 我看书完了。 | 我看完书了。 | Bổ ngữ kết quả đi **liền** động từ
+| 我见面他。 | 我跟他见面。 | 见面 là động từ ly hợp, không mang tân ngữ
+| 我帮忙他。 | 我帮他的忙。 / 我帮他。 | 帮忙 là động từ ly hợp, không mang tân ngữ trực tiếp
+| 虽然下雨，可是但是我们去了。 | 虽然下雨，但是我们还是去了。 | Mỗi cặp liên từ dùng một vế sau
+| 因为……，所以因此…… | 因为……，所以…… | Không chồng 所以 và 因此
+## 9. Cách luyện để lên tay
+- **Chép lại bài mẫu** 1–2 lần (gõ hoặc viết tay), gạch chân từ nối và cấu trúc hay, rồi tự viết lại theo ý mình không nhìn bài.
+- **Viết có bấm giờ**: 15 phút cho bài tranh, 25 phút cho bài chủ đề. Bài chưa xong cũng dừng – quen với áp lực giờ quan trọng như viết hay.
+- **Soát lỗi theo danh sách**: số chữ → tên nhân vật/đúng đề → 的地得 → 了 → vị trí trạng ngữ → chữ đồng âm.
+- **Ghi sổ lỗi**: mỗi lỗi mình hay sai ghi lại một câu đúng; trước khi viết bài mới đọc lại sổ 1 phút.
+- **Viết lại sau 2–3 ngày**: cùng đề viết lại một lần nữa, so với bản đầu – sẽ thấy tiến bộ rõ.
+- Đọc nhiều thì viết tốt: bài đọc dài HSK5 trong tab **Bài đọc** có rất nhiều câu kể chuyện, câu chuyển ý có thể mượn dùng.

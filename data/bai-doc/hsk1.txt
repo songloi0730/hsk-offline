@@ -1,0 +1,129 @@
+@@ 我的家 | Gia đình tôi
+我叫王小明，今年二十岁，是大学生。我家有五个人：爸爸、妈妈、哥哥、妹妹和我。
+爸爸是医生，妈妈是老师。哥哥在公司工作。妹妹八岁，是小学生。我爱我的家。
+==
+Tôi tên là Vương Tiểu Minh, năm nay hai mươi tuổi, là sinh viên. Nhà tôi có năm người: bố, mẹ, anh trai, em gái và tôi.
+Bố là bác sĩ, mẹ là giáo viên. Anh trai làm việc ở công ty. Em gái tám tuổi, là học sinh tiểu học. Tôi yêu gia đình tôi.
+?? 王小明今年多大？ | 二十岁 | 八岁 | 十二岁 | 二十八岁
+?? 小明的妈妈做什么工作？ | 老师 | 医生 | 在公司工作 | 学生
+?? 小明家有几个人？ | 五个 | 四个 | 三个 | 六个
+
+@@ 星期一 | Thứ Hai
+今天是星期一。我早上六点起床，七点吃早饭。我喜欢吃包子，喝牛奶。
+八点我去公司上班。中午我在公司吃午饭。下午五点下班。晚上我看电视，十点睡觉。
+==
+Hôm nay là thứ Hai. Sáng tôi sáu giờ dậy, bảy giờ ăn sáng. Tôi thích ăn bánh bao, uống sữa.
+Tám giờ tôi đến công ty đi làm. Buổi trưa tôi ăn trưa ở công ty. Năm giờ chiều tan làm. Buổi tối tôi xem ti vi, mười giờ đi ngủ.
+?? 他几点起床？ | 六点 | 七点 | 八点 | 十点
+?? 他早上喝什么？ | 牛奶 | 茶 | 水
+?? 他晚上做什么？ | 看电视 | 看电影 | 去商店 | 学习汉语
+
+@@ 去商店 | Đi cửa hàng
+星期六上午，我和妈妈去商店买东西。商店里人很多。
+妈妈买了一件衣服，一百二十块钱。我买了两本书，三十块钱。我们还买了一些水果。
+中午，我们在饭店吃饺子。今天我很高兴。
+==
+Sáng thứ Bảy, tôi và mẹ đi cửa hàng mua đồ. Trong cửa hàng rất đông người.
+Mẹ mua một bộ quần áo, một trăm hai mươi tệ. Tôi mua hai quyển sách, ba mươi tệ. Chúng tôi còn mua ít hoa quả.
+Buổi trưa, chúng tôi ăn sủi cảo ở nhà hàng. Hôm nay tôi rất vui.
+?? 妈妈买了什么？ | 一件衣服 | 两本书 | 一个手机 | 一些包子
+?? 两本书多少钱？ | 三十块 | 一百二十块 | 二十块 | 一百块
+?? 中午他们吃什么？ | 饺子 | 米饭 | 面条儿 | 包子
+
+@@ 我的中国朋友 | Bạn Trung Quốc của tôi
+我有一个中国朋友，她叫李月。她是大学生，在北京上学。
+李月很漂亮，喜欢唱歌，也喜欢做饭。她做的中国菜非常好吃。
+星期天我和她去电影院看电影。我很喜欢这个朋友。
+==
+Tôi có một người bạn Trung Quốc, cô ấy tên là Lý Nguyệt. Cô ấy là sinh viên, học ở Bắc Kinh.
+Lý Nguyệt rất xinh, thích hát, cũng thích nấu ăn. Món Trung Quốc cô ấy nấu rất ngon.
+Chủ nhật tôi và cô ấy đi rạp xem phim. Tôi rất quý người bạn này.
+?? 李月在哪儿上学？ | 北京 | 上海 | 河内 | 广州
+?? 李月喜欢做什么？ | 唱歌和做饭 | 看书和写字 | 开车 | 打电话
+?? 星期天他们去哪儿？ | 电影院 | 商店 | 医院 | 学校
+
+@@ 下雨了 | Trời mưa
+今天天气不好，很冷，下午还下雨了。我没有去学校，在家里看书。
+妈妈做了面条儿，非常好吃。明天天气会好吗？我想明天和同学去外边玩。
+==
+Hôm nay thời tiết không đẹp, rất lạnh, buổi chiều còn mưa. Tôi không đến trường, ở nhà đọc sách.
+Mẹ nấu mì, rất ngon. Ngày mai thời tiết có đẹp không? Tôi muốn ngày mai cùng bạn học ra ngoài chơi.
+?? 今天天气怎么样？ | 很冷，下午下雨了 | 很热 | 下雪了 | 非常好
+?? 他今天在哪儿？ | 在家里 | 在学校 | 在商店 | 在医院
+?? 妈妈做了什么？ | 面条儿 | 饺子 | 米饭 | 包子
+
+@@ 生病了 | Bị ốm
+昨天我生病了，没有去上班。上午我去医院看病。医生说：“你要多喝水，多休息。”
+下午我在家睡觉。晚上我的女朋友来看我，给我买了一些苹果。今天我好了，可以去公司了。
+==
+Hôm qua tôi bị ốm, không đi làm. Buổi sáng tôi đến bệnh viện khám bệnh. Bác sĩ nói: “Anh phải uống nhiều nước, nghỉ ngơi nhiều.”
+Buổi chiều tôi ngủ ở nhà. Buổi tối bạn gái đến thăm tôi, mua cho tôi ít táo. Hôm nay tôi khỏi rồi, có thể đến công ty rồi.
+?? 他昨天怎么了？ | 他生病了 | 他去北京了 | 他去商店了 | 他工作很忙
+?? 医生说他要做什么？ | 多喝水，多休息 | 多吃水果 | 多工作 | 去公司
+?? 谁晚上来看他？ | 他的女朋友 | 他的妈妈 | 医生 | 他的同学
+
+@@ 坐出租车 | Đi taxi
+今天上午，我要去北京大学看朋友。我坐出租车去。
+在车上，我问开车的先生：“请问，到北京大学要多少分钟？”他说：“二十分钟。”
+到了，我给了他五十块钱。他说：“谢谢，再见！”
+==
+Sáng nay tôi muốn đến Đại học Bắc Kinh thăm bạn. Tôi đi taxi.
+Trên xe, tôi hỏi bác tài: “Xin hỏi, đến Đại học Bắc Kinh mất bao nhiêu phút?” Bác nói: “Hai mươi phút.”
+Đến nơi, tôi đưa bác năm mươi tệ. Bác nói: “Cảm ơn, tạm biệt!”
+?? 他去北京大学做什么？ | 看朋友 | 上课 | 买书 | 看病
+?? 到北京大学要多少分钟？ | 二十分钟 | 十分钟 | 五十分钟 | 一个小时
+?? 他给了多少钱？ | 五十块 | 二十块 | 一百块 | 十块
+
+@@ 我的猫 | Con mèo của tôi
+我家有一只猫，它叫“小白”。小白三岁了，很漂亮。它喜欢喝牛奶。
+白天它在桌子上睡觉，晚上很爱玩。我回家的时候，它都来找我。我很爱我的小白。
+==
+Nhà tôi có một con mèo, tên là “Tiểu Bạch”. Tiểu Bạch ba tuổi rồi, rất xinh. Nó thích uống sữa.
+Ban ngày nó ngủ trên bàn, buổi tối rất thích chơi. Lúc tôi về nhà, lần nào nó cũng đến tìm tôi. Tôi rất yêu Tiểu Bạch của tôi.
+?? 小白几岁了？ | 三岁 | 两岁 | 五岁 | 一岁
+?? 小白白天做什么？ | 在桌子上睡觉 | 喝牛奶 | 玩儿 | 去外边
+?? 小白喜欢喝什么？ | 牛奶 | 水 | 茶
+
+@@ 学汉语 | Học tiếng Trung
+我是越南人，现在在中国的一家公司工作。我想学习汉语。
+星期一到星期五，我晚上七点去学校上课。我的老师叫张老师，她是北京人。
+我觉得汉语很好听，汉字有点儿不好写。现在我认识三百多个汉字了，我很高兴。
+==
+Tôi là người Việt Nam, hiện làm việc ở một công ty tại Trung Quốc. Tôi muốn học tiếng Trung.
+Từ thứ Hai đến thứ Sáu, bảy giờ tối tôi đến trường học. Cô giáo của tôi là cô Trương, cô là người Bắc Kinh.
+Tôi thấy tiếng Trung nghe rất hay, chữ Hán hơi khó viết. Bây giờ tôi đã biết hơn ba trăm chữ Hán, tôi rất vui.
+?? 他在哪儿工作？ | 中国的一家公司 | 越南的一家公司 | 学校 | 医院
+?? 他几点去上课？ | 晚上七点 | 早上七点 | 下午五点 | 晚上九点
+?? 他现在认识多少个汉字？ | 三百多个 | 三十多个 | 一百多个 | 一千多个
+
+@@ 打电话 | Gọi điện thoại
+“喂，你好！请问，王老师在家吗？”“她不在家，她去医院了。你是谁？”
+“我是她的学生，我叫大山。王老师几点回家？”“晚上六点。”
+“好，我晚上再打电话。谢谢您！”“不客气，再见！”
+==
+“A lô, chào bác! Xin hỏi cô Vương có nhà không ạ?” “Cô ấy không có nhà, cô ấy đi bệnh viện rồi. Cháu là ai?”
+“Cháu là học sinh của cô, cháu tên là Đại Sơn. Khi nào cô Vương về nhà ạ?” “Sáu giờ tối.”
+“Vâng, tối cháu gọi lại. Cảm ơn bác!” “Không có gì, tạm biệt!”
+?? 王老师去哪儿了？ | 医院 | 学校 | 北京 | 商店
+?? 大山是谁？ | 王老师的学生 | 王老师的儿子 | 医生 | 王老师的朋友
+?? 王老师几点回家？ | 晚上六点 | 下午三点 | 明天 | 中午
+
+@@ 爸爸六十岁了 | Bố sáu mươi tuổi
+今天爸爸六十岁了。中午，我们一家人去饭店吃饭。我们吃了饺子、米饭，还有很多菜。
+哥哥给爸爸买了一个新的手机，我给爸爸买了一件衣服。爸爸非常高兴，他说：“谢谢你们！”
+==
+Hôm nay bố tròn sáu mươi tuổi. Buổi trưa, cả nhà chúng tôi đi nhà hàng ăn cơm. Chúng tôi ăn sủi cảo, cơm, còn có rất nhiều món.
+Anh trai mua cho bố một chiếc điện thoại mới, tôi mua cho bố một bộ quần áo. Bố rất vui, nói: “Cảm ơn các con!”
+?? 爸爸今年多大？ | 六十岁 | 五十岁 | 七十岁 | 四十岁
+?? 哥哥给爸爸买了什么？ | 一个新手机 | 一件衣服 | 一些水果 | 一本书
+?? 他们中午在哪儿吃饭？ | 饭店 | 家里 | 公司 | 学校
+
+@@ 我的新家 | Nhà mới của tôi
+这是我的新家。我的房间不太大，房间里有桌子、椅子和电脑。桌子上有很多书和一个杯子。
+我家前边是一个小学，后边是一个超市。我很喜欢我的新家。
+==
+Đây là nhà mới của tôi. Phòng tôi không lớn lắm, bên trong có bàn, ghế và máy tính. Trên bàn có rất nhiều sách và một cái cốc.
+Phía trước nhà tôi là một trường tiểu học, phía sau là một siêu thị. Tôi rất thích nhà mới của tôi.
+?? 桌子上有什么？ | 很多书和一个杯子 | 一个手机 | 一只猫 | 一些水果
+?? 他家前边是什么？ | 一个小学 | 一个超市 | 一个医院 | 一个商店
+?? 他家后边是什么？ | 一个超市 | 一个小学 | 一个饭店 | 一个书店

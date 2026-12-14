@@ -1,0 +1,354 @@
+@@ 我的一天 | Một ngày của tôi
+我叫阿明，是越南人，现在在一家工厂工作。我每天早上六点起床，先洗澡，然后吃早饭。我一般七点坐公司的车去上班。
+工厂离我家不太远，坐车二十分钟就到了。我们八点开始工作，中午有一个小时休息。下午五点半下班以后，我常常和同事一起去打篮球。
+晚上我会学习一个小时汉语。虽然工作很累，但是我觉得每天都过得很有意思。
+==
+Tôi tên là A Minh, là người Việt Nam, hiện làm việc ở một nhà máy. Mỗi ngày tôi dậy lúc 6 giờ sáng, tắm trước rồi ăn sáng. Thường thì 7 giờ tôi đi xe của công ty đến chỗ làm.
+Nhà máy cách nhà tôi không xa lắm, đi xe 20 phút là tới. Chúng tôi bắt đầu làm lúc 8 giờ, buổi trưa được nghỉ một tiếng. Chiều 5 rưỡi tan ca, tôi thường cùng đồng nghiệp đi chơi bóng rổ.
+Buổi tối tôi học tiếng Trung một tiếng. Tuy công việc rất mệt nhưng tôi thấy ngày nào cũng trôi qua rất thú vị.
+
+@@ 去超市买东西 | Đi siêu thị mua đồ
+周六上午，我和妻子一起去超市买东西。超市里的人特别多，我们先买了一些水果和鸡蛋，又买了两斤牛肉。
+妻子说家里的牛奶快喝完了，所以我们又拿了三瓶牛奶。最后，我们一共花了两百多块钱。
+回家的路上，妻子笑着说："下次我们应该先写好要买什么，不然总是买得太多。"我觉得她说得很对。
+==
+Sáng thứ Bảy, tôi cùng vợ đi siêu thị mua đồ. Trong siêu thị rất đông người, chúng tôi mua ít hoa quả và trứng trước, rồi mua thêm hai cân thịt bò.
+Vợ tôi nói sữa ở nhà sắp uống hết, nên chúng tôi lấy thêm ba chai sữa. Cuối cùng, chúng tôi tiêu hết tổng cộng hơn hai trăm tệ.
+Trên đường về, vợ tôi cười nói: "Lần sau mình nên viết sẵn cần mua gì, không thì lần nào cũng mua quá nhiều." Tôi thấy cô ấy nói rất đúng.
+
+@@ 我的同事小王 | Đồng nghiệp Tiểu Vương của tôi
+小王是我的同事，他今年二十五岁，是北京人。他个子很高，戴着一副眼镜，看起来很认真。
+小王对人很热情。我刚来公司的时候，什么都不懂，是他一点一点地教我。有时候我听不懂他说的话，他就慢慢地再说一遍。
+现在我的汉语越来越好了，这跟小王的帮助是分不开的。我非常感谢他。
+==
+Tiểu Vương là đồng nghiệp của tôi, năm nay 25 tuổi, người Bắc Kinh. Cậu ấy cao, đeo kính, trông rất nghiêm túc.
+Tiểu Vương rất nhiệt tình với mọi người. Khi tôi mới vào công ty, cái gì cũng không biết, chính cậu ấy đã dạy tôi từng chút một. Có lúc tôi nghe không hiểu, cậu ấy lại nói chậm lại một lần nữa.
+Bây giờ tiếng Trung của tôi càng ngày càng tốt, điều này không thể tách rời sự giúp đỡ của Tiểu Vương. Tôi rất cảm ơn cậu ấy.
+
+@@ 一次难忘的旅行 | Một chuyến du lịch khó quên
+去年夏天，我和朋友去了一次上海。我们是坐火车去的，路上花了五个多小时。
+到了上海以后，我们先去了外滩。晚上的外滩特别漂亮，到处都是灯，河上还有很多船。第二天，我们去了一个很有名的公园，还吃了很多好吃的东西。
+这次旅行虽然只有三天，但是我们玩得很高兴。我拍了很多照片，现在还常常拿出来看。
+==
+Mùa hè năm ngoái, tôi và bạn đi Thượng Hải một chuyến. Chúng tôi đi bằng tàu hỏa, mất hơn năm tiếng trên đường.
+Đến Thượng Hải, chúng tôi đến Bến Thượng Hải trước. Bến Thượng Hải về đêm đẹp lắm, khắp nơi đều là đèn, trên sông còn có rất nhiều thuyền. Ngày thứ hai, chúng tôi đi một công viên rất nổi tiếng, còn ăn rất nhiều món ngon.
+Chuyến đi tuy chỉ có ba ngày nhưng chúng tôi chơi rất vui. Tôi chụp rất nhiều ảnh, giờ vẫn thường lấy ra xem.
+
+@@ 感冒了 | Bị cảm rồi
+昨天晚上下了一场大雨，我回家的时候没带伞，衣服都湿了。今天早上起床以后，我觉得头很疼，还有点儿发烧。
+我给经理打了一个电话，请了一天假，然后去了医院。医生说我感冒了，让我回家多喝水，多休息，还给我开了一些药。
+吃了药以后，我睡了一个下午，现在觉得好多了。以后出门前，我一定要先看看天气。
+==
+Tối qua trời mưa to, lúc về nhà tôi không mang ô nên quần áo ướt hết. Sáng nay ngủ dậy, tôi thấy rất đau đầu, còn hơi sốt.
+Tôi gọi điện cho quản lý xin nghỉ một ngày rồi đi bệnh viện. Bác sĩ nói tôi bị cảm, bảo tôi về nhà uống nhiều nước, nghỉ ngơi nhiều, còn kê cho tôi ít thuốc.
+Uống thuốc xong tôi ngủ cả buổi chiều, giờ thấy đỡ nhiều rồi. Sau này trước khi ra ngoài, tôi nhất định phải xem thời tiết trước.
+
+@@ 我的房间 | Phòng của tôi
+我的房间不大，但是很干净。进门的左边是一张床，右边有一个衣柜。窗户前面放着一张桌子，桌子上有一台电脑和几本书。
+我最喜欢的是窗户，因为从这里能看到外面的小河和绿树。每天早上，太阳从窗户照进来，让我觉得很舒服。
+周末的时候，我常常坐在桌子旁边，一边喝茶，一边看书。
+==
+Phòng của tôi không lớn nhưng rất sạch sẽ. Bước vào cửa, bên trái là một chiếc giường, bên phải có một tủ quần áo. Trước cửa sổ đặt một cái bàn, trên bàn có một chiếc máy tính và mấy quyển sách.
+Tôi thích nhất là cửa sổ, vì từ đây có thể nhìn thấy con sông nhỏ và hàng cây xanh bên ngoài. Mỗi sáng, ánh nắng chiếu vào qua cửa sổ khiến tôi thấy rất dễ chịu.
+Cuối tuần, tôi thường ngồi cạnh bàn, vừa uống trà vừa đọc sách.
+
+@@ 学做中国菜 | Học nấu món Trung Quốc
+我很喜欢吃中国菜，所以最近开始学习做菜。我的中国朋友小李教我做了一个西红柿炒鸡蛋。
+她说这个菜很简单：先把鸡蛋炒好，放在一边，再炒西红柿，最后把鸡蛋放进去，加一点儿盐和糖就可以了。
+第一次我做得不太好，因为盐放得太多了。可是我又试了两次，现在已经做得很不错了。朋友们吃了以后都说好吃。
+==
+Tôi rất thích ăn món Trung Quốc nên dạo này bắt đầu học nấu ăn. Bạn Trung Quốc của tôi là Tiểu Lý đã dạy tôi làm món cà chua xào trứng.
+Cô ấy nói món này rất đơn giản: trước tiên xào trứng chín, để sang một bên, rồi xào cà chua, cuối cùng cho trứng vào, thêm chút muối và đường là xong.
+Lần đầu tôi làm không ngon lắm vì cho quá nhiều muối. Nhưng tôi thử thêm hai lần nữa, giờ đã làm khá ngon rồi. Bạn bè ăn xong đều khen ngon.
+
+@@ 坐地铁 | Đi tàu điện ngầm
+我住的城市有很多条地铁，坐地铁又快又方便。早上上班的时候，地铁里的人非常多，有时候要等两三趟车才能上去。
+坐地铁的时候，很多人都在看手机，也有人在看书或者听音乐。如果看到老人上车，大家一般都会给他们让座。
+我觉得坐地铁比坐出租车便宜多了，而且不用担心路上堵车。
+==
+Thành phố tôi sống có rất nhiều tuyến tàu điện ngầm, đi tàu điện ngầm vừa nhanh vừa tiện. Buổi sáng giờ đi làm, trong tàu rất đông người, có lúc phải chờ hai ba chuyến mới lên được.
+Lúc đi tàu, nhiều người xem điện thoại, cũng có người đọc sách hoặc nghe nhạc. Nếu thấy người già lên tàu, mọi người thường nhường chỗ cho họ.
+Tôi thấy đi tàu điện ngầm rẻ hơn đi taxi nhiều, mà lại không phải lo tắc đường.
+
+@@ 生日礼物 | Quà sinh nhật
+下个星期五是妈妈的生日，我想送她一个礼物。可是我不知道应该买什么，所以去问了姐姐。
+姐姐说："妈妈最近总是说眼睛不舒服，看书看不清楚，你可以给她买一副新眼镜。"我觉得这个主意很好。
+周末我带妈妈去了眼镜店，帮她选了一副。妈妈戴上新眼镜以后，高兴地说："现在看什么都清楚多了！"
+==
+Thứ Sáu tuần sau là sinh nhật mẹ, tôi muốn tặng mẹ một món quà. Nhưng tôi không biết nên mua gì nên đi hỏi chị gái.
+Chị nói: "Dạo này mẹ cứ kêu mắt khó chịu, đọc sách không rõ, em có thể mua cho mẹ một cặp kính mới." Tôi thấy ý kiến này rất hay.
+Cuối tuần tôi đưa mẹ đến cửa hàng kính, giúp mẹ chọn một cặp. Đeo kính mới vào, mẹ vui vẻ nói: "Giờ nhìn cái gì cũng rõ hơn nhiều rồi!"
+
+@@ 我的爱好 | Sở thích của tôi
+我的爱好很多，比如游泳、跑步、看电影，但是我最喜欢的是爬山。
+我家附近有一座山，不太高，爬到上面只需要一个小时。每个周末，只要天气好，我就会去爬山。山上的空气很新鲜，还能看到整个城市。
+爬山不但能锻炼身体，而且能让我忘记工作中的不快。我希望以后能去爬更高的山。
+==
+Tôi có nhiều sở thích, ví dụ bơi lội, chạy bộ, xem phim, nhưng tôi thích nhất là leo núi.
+Gần nhà tôi có một ngọn núi, không cao lắm, leo lên đỉnh chỉ mất một tiếng. Cuối tuần nào, chỉ cần trời đẹp là tôi sẽ đi leo núi. Không khí trên núi rất trong lành, còn có thể nhìn thấy toàn thành phố.
+Leo núi không những rèn luyện sức khỏe mà còn giúp tôi quên đi những chuyện không vui trong công việc. Tôi mong sau này có thể leo những ngọn núi cao hơn.
+
+@@ 搬家 | Chuyển nhà
+上个月我搬家了。以前的房子离公司太远，每天坐车要一个多小时，所以我决定搬到公司附近。
+新房子虽然比以前的小一点儿，但是很安静，旁边还有一个小公园。搬家那天，几个同事都来帮忙，我们从早上一直忙到下午才搬完。
+为了感谢他们，晚上我请大家去饭馆吃了一顿饭。现在我走路十分钟就能到公司，方便多了。
+==
+Tháng trước tôi chuyển nhà. Nhà cũ cách công ty quá xa, mỗi ngày đi xe mất hơn một tiếng, nên tôi quyết định chuyển đến gần công ty.
+Nhà mới tuy nhỏ hơn nhà cũ một chút nhưng rất yên tĩnh, bên cạnh còn có một công viên nhỏ. Hôm chuyển nhà, mấy đồng nghiệp đều đến giúp, chúng tôi bận từ sáng đến tận chiều mới chuyển xong.
+Để cảm ơn mọi người, buổi tối tôi mời cả nhóm đi ăn ở nhà hàng. Bây giờ tôi đi bộ mười phút là tới công ty, tiện hơn nhiều.
+
+@@ 春节 | Tết Nguyên Đán
+春节是中国最重要的节日。春节前，很多在外面工作的人都要回家，和家人在一起。
+春节的前一天晚上，一家人坐在一起吃年夜饭，一边吃一边聊天。北方人一般会吃饺子。孩子们最高兴，因为大人会给他们红包。
+越南也过春节，叫"Tết"。两个国家的春节有很多一样的地方，比如都要打扫房间，都要去看亲戚朋友。
+==
+Tết Xuân (Tết Nguyên Đán) là ngày lễ quan trọng nhất của Trung Quốc. Trước Tết, nhiều người làm việc xa nhà đều phải về nhà, sum họp với gia đình.
+Tối hôm trước Tết, cả nhà ngồi cùng nhau ăn bữa cơm tất niên, vừa ăn vừa trò chuyện. Người miền Bắc thường ăn sủi cảo. Trẻ con vui nhất vì người lớn sẽ cho lì xì.
+Việt Nam cũng ăn Tết. Tết của hai nước có nhiều điểm giống nhau, ví dụ đều dọn dẹp nhà cửa, đều đi thăm họ hàng bạn bè.
+
+@@ 第一次面试 | Lần phỏng vấn đầu tiên
+大学毕业以后，我去一家公司参加面试。那天我很紧张，早上很早就起床了，还穿上了新买的衬衫。
+面试的时候，经理问了我很多问题，比如我为什么想来这家公司，以前做过什么工作。我认真地回答了每一个问题。
+一个星期以后，公司给我打电话，说我通过了面试。听到这个消息，我高兴得跳了起来。
+==
+Sau khi tốt nghiệp đại học, tôi đến một công ty tham gia phỏng vấn. Hôm đó tôi rất hồi hộp, dậy từ rất sớm, còn mặc chiếc áo sơ mi mới mua.
+Lúc phỏng vấn, quản lý hỏi tôi nhiều câu, ví dụ vì sao tôi muốn vào công ty này, trước đây đã làm công việc gì. Tôi trả lời nghiêm túc từng câu một.
+Một tuần sau, công ty gọi điện báo tôi đã qua vòng phỏng vấn. Nghe tin này, tôi vui đến mức nhảy cẫng lên.
+
+@@ 天气预报 | Dự báo thời tiết
+每天晚上，爷爷都要看电视里的天气预报。他说，知道了明天的天气，才能决定穿什么衣服，要不要带伞。
+今天的天气预报说，明天会刮大风，气温比今天低八度，晚上可能还会下雪。爷爷听了以后，马上让我们把厚衣服找出来。
+我以前觉得爷爷太小心了，可是有好几次，就是因为听了他的话，我才没有感冒。
+==
+Tối nào ông nội cũng xem dự báo thời tiết trên tivi. Ông nói biết thời tiết ngày mai rồi mới quyết định được mặc áo gì, có cần mang ô không.
+Dự báo hôm nay nói ngày mai gió to, nhiệt độ thấp hơn hôm nay tám độ, buổi tối có thể còn có tuyết. Ông nghe xong lập tức bảo chúng tôi lấy quần áo dày ra.
+Trước đây tôi nghĩ ông cẩn thận quá, nhưng đã mấy lần chính nhờ nghe lời ông mà tôi không bị cảm.
+
+@@ 借书 | Mượn sách
+我们公司有一个小图书馆，里面有很多书和杂志。员工可以免费借书，一次最多借三本，两个星期以内要还。
+上个月我借了一本关于电脑的书，可是因为工作太忙，我两个星期还没看完。我去问图书馆的老师能不能再借一个星期，她笑着说："没问题。"
+我很喜欢这个图书馆，下班以后常常在那儿坐一会儿，看看报纸和杂志。
+==
+Công ty chúng tôi có một thư viện nhỏ, trong đó có nhiều sách và tạp chí. Nhân viên được mượn sách miễn phí, mỗi lần mượn tối đa ba quyển, phải trả trong vòng hai tuần.
+Tháng trước tôi mượn một quyển sách về máy tính, nhưng vì công việc bận quá nên hai tuần vẫn chưa đọc xong. Tôi đến hỏi cô ở thư viện có thể mượn thêm một tuần không, cô cười nói: "Không vấn đề gì."
+Tôi rất thích thư viện này, tan làm thường ngồi đó một lát, đọc báo và tạp chí.
+
+@@ 去医院看朋友 | Đến bệnh viện thăm bạn
+我的朋友小张上个星期踢足球的时候，不小心把腿摔坏了，现在住在医院里。
+星期天下午，我买了一些水果和花去医院看他。小张看到我很高兴，他说医生让他在床上休息一个月，他觉得很没意思。
+我告诉他别着急，好好休息，身体最重要。走的时候，我还把几本有意思的书留给了他。
+==
+Bạn tôi là Tiểu Trương tuần trước đá bóng không cẩn thận bị ngã gãy chân, giờ đang nằm viện.
+Chiều Chủ nhật, tôi mua ít hoa quả và hoa đến bệnh viện thăm cậu ấy. Tiểu Trương thấy tôi thì rất vui, cậu ấy nói bác sĩ bắt nằm nghỉ trên giường một tháng, cậu ấy thấy rất chán.
+Tôi bảo cậu ấy đừng sốt ruột, cứ nghỉ ngơi cho tốt, sức khỏe là quan trọng nhất. Lúc về, tôi còn để lại cho cậu ấy mấy quyển sách hay.
+
+@@ 公园里的早上 | Buổi sáng trong công viên
+早上六点的公园非常热闹。有的老人在打太极拳，有的在跳舞，还有的在唱歌。
+年轻人大多在跑步，他们一边跑一边听音乐。湖边有几个孩子在玩，他们的爸爸妈妈在旁边照顾他们。
+我每天早上都来这里跑步。跑完步以后，我会在湖边坐一会儿，看看周围的人，然后再回家吃早饭。
+==
+Công viên lúc 6 giờ sáng rất náo nhiệt. Có cụ già tập thái cực quyền, có người nhảy múa, còn có người hát.
+Thanh niên phần lớn chạy bộ, họ vừa chạy vừa nghe nhạc. Bên hồ có mấy đứa trẻ đang chơi, bố mẹ chúng trông chừng bên cạnh.
+Sáng nào tôi cũng đến đây chạy bộ. Chạy xong, tôi ngồi bên hồ một lát, ngắm mọi người xung quanh rồi mới về nhà ăn sáng.
+
+@@ 我的老师 | Thầy giáo của tôi
+我的汉语老师姓陈，她已经教了二十年汉语了。陈老师上课的时候很认真，可是下课以后很喜欢跟我们开玩笑。
+每次上课以前，她都会先问问我们最近过得怎么样。如果我们有不懂的地方，她会一直讲到我们懂为止。
+陈老师常常说："学习语言没有别的办法，只有多听、多说、多读、多写。"我一直记着这句话。
+==
+Cô giáo dạy tiếng Trung của tôi họ Trần, cô đã dạy tiếng Trung 20 năm rồi. Cô Trần lúc lên lớp rất nghiêm túc, nhưng tan học lại rất thích đùa với chúng tôi.
+Mỗi lần trước khi vào học, cô đều hỏi chúng tôi dạo này thế nào. Nếu chúng tôi có chỗ nào không hiểu, cô sẽ giảng mãi đến khi chúng tôi hiểu mới thôi.
+Cô Trần hay nói: "Học ngôn ngữ không có cách nào khác, chỉ có nghe nhiều, nói nhiều, đọc nhiều, viết nhiều." Tôi luôn ghi nhớ câu này.
+
+@@ 迟到了 | Đi muộn rồi
+今天早上我的手机没电了，闹钟没有响，等我醒来的时候已经七点半了。
+我马上穿好衣服，连早饭都没吃就跑出了门。可是路上又遇到了堵车，到公司的时候已经八点二十了。
+经理没有批评我，只是让我以后注意。从那天起，我每天晚上睡觉以前都会检查一下手机有没有电。
+==
+Sáng nay điện thoại của tôi hết pin, chuông báo thức không kêu, lúc tôi tỉnh dậy đã 7 rưỡi.
+Tôi lập tức mặc quần áo, ngay cả bữa sáng cũng không ăn đã chạy ra khỏi nhà. Nhưng trên đường lại gặp tắc xe, lúc đến công ty đã 8 giờ 20.
+Quản lý không phê bình tôi, chỉ bảo tôi lần sau chú ý. Từ hôm đó, tối nào trước khi ngủ tôi cũng kiểm tra xem điện thoại còn pin không.
+
+@@ 中国的茶 | Trà Trung Quốc
+中国人很喜欢喝茶，喝茶已经有几千年的历史了。中国的茶有很多种，比如绿茶、红茶、花茶。
+南方人比较喜欢喝绿茶，北方人比较喜欢喝花茶。很多人每天早上第一件事就是给自己泡一杯茶。
+有客人来的时候，中国人也常常用茶来招待他们。在越南，很多人也有喝茶的习惯，这一点两个国家差不多。
+==
+Người Trung Quốc rất thích uống trà, việc uống trà đã có lịch sử mấy nghìn năm. Trà Trung Quốc có nhiều loại, ví dụ trà xanh, hồng trà, trà hoa.
+Người miền Nam thích uống trà xanh hơn, người miền Bắc thích uống trà hoa hơn. Nhiều người sáng nào việc đầu tiên cũng là pha cho mình một cốc trà.
+Khi có khách đến, người Trung Quốc cũng thường dùng trà để tiếp khách. Ở Việt Nam, nhiều người cũng có thói quen uống trà, điểm này hai nước khá giống nhau.
+
+@@ 骑自行车上班 | Đạp xe đi làm
+以前我都是开车上班，可是最近我开始骑自行车了。原因很简单：我变胖了，医生让我多运动。
+刚开始的时候，骑二十分钟就觉得很累。但是一个月以后，我已经习惯了，而且身体也比以前好多了。
+骑自行车不但能锻炼身体，还不用花油钱，也不用找地方停车。现在我越来越喜欢骑车了。
+==
+Trước đây tôi toàn lái ô tô đi làm, nhưng dạo này tôi bắt đầu đạp xe. Lý do rất đơn giản: tôi béo lên, bác sĩ bảo tôi vận động nhiều hơn.
+Lúc mới bắt đầu, đạp hai mươi phút đã thấy rất mệt. Nhưng một tháng sau tôi đã quen, mà sức khỏe cũng tốt hơn trước nhiều.
+Đạp xe không những rèn luyện sức khỏe mà còn không tốn tiền xăng, cũng không phải tìm chỗ đỗ xe. Giờ tôi càng ngày càng thích đạp xe.
+
+@@ 打电话订饭 | Gọi điện đặt cơm
+中午工作太忙，没时间出去吃饭，我们常常打电话订饭。附近有一家饭馆，饭菜又好吃又便宜，送得也很快。
+今天我给饭馆打电话，要了五份米饭、两个肉菜和一个汤。服务员说大概需要三十分钟。
+结果不到二十分钟饭就送来了，菜还是热的。同事们都说，以后就在这家饭馆订饭了。
+==
+Buổi trưa công việc bận quá, không có thời gian ra ngoài ăn, chúng tôi thường gọi điện đặt cơm. Gần đây có một nhà hàng, cơm vừa ngon vừa rẻ, giao cũng rất nhanh.
+Hôm nay tôi gọi cho nhà hàng, đặt năm suất cơm, hai món thịt và một món canh. Nhân viên nói khoảng ba mươi phút.
+Kết quả chưa đến hai mươi phút cơm đã được giao tới, thức ăn vẫn còn nóng. Đồng nghiệp đều nói từ nay cứ đặt ở nhà hàng này.
+
+@@ 找钥匙 | Tìm chìa khóa
+昨天下班回家，我到了门口才发现钥匙不见了。我把包里的东西都拿出来找了一遍，还是没找到。
+我只好给妻子打电话，可是她在外面开会，要很晚才能回来。我站在门口，不知道该怎么办。
+这时候，住在旁边的阿姨出来了，她说："刚才在楼下捡到一把钥匙，是不是你的？"我一看，正是我的钥匙！
+==
+Hôm qua tan làm về nhà, đến cửa tôi mới phát hiện chìa khóa không thấy đâu. Tôi lấy hết đồ trong túi ra tìm một lượt mà vẫn không thấy.
+Tôi đành gọi điện cho vợ, nhưng cô ấy đang họp ở ngoài, rất muộn mới về được. Tôi đứng ở cửa, không biết làm thế nào.
+Lúc đó, cô hàng xóm bên cạnh đi ra, nói: "Lúc nãy dưới tầng có nhặt được một chùm chìa khóa, có phải của cháu không?" Tôi nhìn qua, đúng là chìa khóa của tôi!
+
+@@ 学开车 | Học lái xe
+我今年二十八岁，一直想学开车。上个月，我终于报名参加了一个开车的班。
+教我开车的师傅很严格，我做错了，他就会大声地说我。第一天我很紧张，手和脚都不知道应该放在哪儿。
+可是练习了几次以后，我就慢慢习惯了。师傅说，只要我认真练习，下个月就能参加考试了。
+==
+Năm nay tôi 28 tuổi, vẫn luôn muốn học lái xe. Tháng trước, cuối cùng tôi cũng đăng ký tham gia một lớp học lái.
+Thầy dạy lái rất nghiêm, tôi làm sai là thầy nói to ngay. Ngày đầu tôi rất căng thẳng, tay chân không biết để đâu.
+Nhưng luyện tập vài lần thì tôi dần quen. Thầy nói chỉ cần tôi luyện tập nghiêm túc thì tháng sau có thể đi thi được rồi.
+
+@@ 周末的计划 | Kế hoạch cuối tuần
+这个周末天气很好，我和朋友们打算一起去河边玩。
+我们准备星期六早上八点出发，先骑自行车去河边，中午在那儿吃自己带的东西。下午，有的人想钓鱼，有的人想游泳，我想在树下看看书。
+如果星期六下雨的话，我们就改成星期天去。大家都希望那天是个好天气。
+==
+Cuối tuần này trời đẹp, tôi và các bạn định cùng nhau ra bờ sông chơi.
+Chúng tôi chuẩn bị xuất phát lúc 8 giờ sáng thứ Bảy, đạp xe ra bờ sông trước, buổi trưa ăn đồ tự mang theo ở đó. Buổi chiều, người thì muốn câu cá, người thì muốn bơi, tôi muốn ngồi đọc sách dưới gốc cây.
+Nếu thứ Bảy trời mưa thì chúng tôi đổi sang Chủ nhật. Ai cũng mong hôm đó trời đẹp.
+
+@@ 我的新手机 | Chiếc điện thoại mới của tôi
+我以前的手机已经用了四年，电话常常听不清楚，照片也不好看。上个星期发了工资，我决定去买一个新手机。
+星期六上午，我和同事小李一起去了商店。商店里的手机很多，有的很贵，有的比较便宜。服务员很热情，给我们介绍了好几个。
+我最喜欢一个白色的，它很轻，照片也很清楚，但是要五千多块。小李说："你每天上班用手机的时间不多，不用买这么贵的。"
+我想了想，觉得他说得对。最后我买了一个两千块的黑色手机，它的颜色我也很喜欢。
+现在我每天晚上用新手机给家里人打电话，还能看见妈妈的脸，我觉得非常高兴。
+==
+Chiếc điện thoại trước đây của tôi đã dùng bốn năm, gọi điện thường nghe không rõ, chụp ảnh cũng không đẹp. Tuần trước nhận lương, tôi quyết định đi mua một chiếc điện thoại mới.
+Sáng thứ Bảy, tôi cùng đồng nghiệp Tiểu Lý đi đến cửa hàng. Trong cửa hàng có rất nhiều điện thoại, có cái rất đắt, có cái khá rẻ. Nhân viên rất nhiệt tình, giới thiệu cho chúng tôi mấy chiếc liền.
+Tôi thích nhất một chiếc màu trắng, nó rất nhẹ, chụp ảnh cũng rất rõ, nhưng giá hơn năm nghìn tệ. Tiểu Lý nói: "Mỗi ngày đi làm cậu dùng điện thoại không nhiều, không cần mua cái đắt thế đâu."
+Tôi nghĩ một lúc, thấy cậu ấy nói đúng. Cuối cùng tôi mua một chiếc màu đen giá hai nghìn tệ, màu này tôi cũng rất thích.
+Bây giờ tối nào tôi cũng dùng điện thoại mới gọi cho người nhà, còn nhìn thấy được mặt mẹ, tôi thấy vô cùng vui.
+
+@@ 下雨天 | Ngày mưa
+今天早上起床的时候，外面在下大雨。我看了看手机，天气预报说一整天都会下雨。
+我找了半天才找到我的伞，可是它已经坏了。没办法，我只好穿上雨衣，骑自行车去上班。路上的车比平时多，走得也很慢。
+到了工厂，我的衣服和鞋都湿了。同事小王看见我，马上给了我一条干毛巾，还给我倒了一杯热水。我觉得心里很暖和。
+中午休息的时候，雨小了一点儿。我和小王一起去公司旁边的商店，买了一把新伞。这把伞很大，两个人用也没问题。
+下班的时候，雨又大了。我用新伞把小王送到了车站，然后才回家。虽然今天下雨，但是我过得很开心。
+==
+Sáng nay lúc thức dậy, bên ngoài đang mưa to. Tôi xem điện thoại, dự báo thời tiết nói cả ngày sẽ mưa.
+Tôi tìm mãi mới thấy cái ô, nhưng nó đã hỏng rồi. Hết cách, tôi đành mặc áo mưa, đạp xe đi làm. Trên đường xe cộ đông hơn mọi ngày, đi cũng rất chậm.
+Đến nhà máy, quần áo và giày của tôi đều ướt cả. Đồng nghiệp Tiểu Vương nhìn thấy tôi, lập tức đưa cho tôi một chiếc khăn khô, còn rót cho tôi một cốc nước nóng. Tôi thấy trong lòng rất ấm áp.
+Lúc nghỉ trưa, mưa nhỏ đi một chút. Tôi và Tiểu Vương cùng đến cửa hàng cạnh công ty, mua một cái ô mới. Cái ô này rất to, hai người dùng cũng không thành vấn đề.
+Lúc tan ca, mưa lại to. Tôi dùng ô mới đưa Tiểu Vương ra bến xe rồi mới về nhà. Tuy hôm nay trời mưa nhưng tôi đã có một ngày rất vui.
+
+@@ 在饭馆吃饭 | Ăn cơm ở quán
+上个周末，我和三个朋友去一家新开的饭馆吃饭。这家饭馆离我们的宿舍很近，走路十分钟就到了。
+饭馆里的人很多，我们等了二十分钟才有桌子。服务员拿来菜单，上面有很多中国菜，也有几个越南菜。
+我们点了一个鱼、一个鸡肉、两个青菜和一碗汤，还要了四碗米饭。朋友阿兰不吃辣的，所以我们告诉服务员，菜里不要放太多辣椒。
+菜做得很快，味道也非常好，特别是那条鱼，又香又甜。我们一边吃一边聊天，聊工作，也聊家里的事情。
+吃完饭，一共是二百八十块，每个人七十块，不算贵。我们都觉得这家饭馆很不错，下个月发工资以后还要再来。
+==
+Cuối tuần trước, tôi và ba người bạn đi ăn ở một quán mới mở. Quán này rất gần ký túc xá của chúng tôi, đi bộ mười phút là tới.
+Trong quán rất đông người, chúng tôi đợi hai mươi phút mới có bàn. Nhân viên mang thực đơn đến, trong đó có nhiều món Trung Quốc, cũng có vài món Việt Nam.
+Chúng tôi gọi một món cá, một món thịt gà, hai món rau và một bát canh, còn gọi thêm bốn bát cơm. Bạn A Lan không ăn cay, nên chúng tôi dặn nhân viên đừng cho nhiều ớt vào món ăn.
+Món ăn ra rất nhanh, mùi vị cũng rất ngon, nhất là con cá, vừa thơm vừa ngọt. Chúng tôi vừa ăn vừa trò chuyện, nói chuyện công việc, cũng nói chuyện gia đình.
+Ăn xong, tổng cộng là 280 tệ, mỗi người 70 tệ, không đắt. Chúng tôi đều thấy quán này rất được, tháng sau nhận lương xong sẽ lại đến.
+
+@@ 我的家乡 | Quê hương tôi
+我的家乡在越南北方的一个小地方，离河内不太远，坐车两个多小时就能到。
+我的家乡不大，但是很漂亮。村子旁边有一条河，河的两边都是绿色的稻田。夏天的时候，我和小朋友们常常在河里游泳。
+家乡的人都很热情。谁家有事情，大家都会来帮忙。每到春节，家家都做很多好吃的东西，亲戚朋友们一起吃饭，非常热闹。
+现在我在中国工作，一年只能回家一次。我常常想家，想我的爸爸妈妈，也想家乡的饭菜。
+我打算在这里认真工作，好好学习汉语。几年以后，我想回到家乡，用学到的东西帮助家乡变得更好。
+==
+Quê tôi ở một vùng nhỏ miền Bắc Việt Nam, cách Hà Nội không xa lắm, đi xe hơn hai tiếng là tới.
+Quê tôi không lớn nhưng rất đẹp. Cạnh làng có một con sông, hai bên bờ sông đều là ruộng lúa xanh. Mùa hè, tôi và lũ bạn nhỏ thường bơi dưới sông.
+Người quê tôi đều rất nhiệt tình. Nhà ai có việc, mọi người đều đến giúp. Mỗi dịp Tết, nhà nhà đều làm nhiều món ngon, họ hàng bạn bè cùng ăn cơm, vô cùng náo nhiệt.
+Bây giờ tôi làm việc ở Trung Quốc, mỗi năm chỉ về nhà được một lần. Tôi thường nhớ nhà, nhớ bố mẹ, cũng nhớ cơm canh quê nhà.
+Tôi định ở đây làm việc chăm chỉ, học tiếng Trung thật tốt. Vài năm nữa, tôi muốn trở về quê, dùng những gì đã học để giúp quê hương ngày càng tốt đẹp hơn.
+
+@@ 学游泳 | Học bơi
+我小时候很怕水，所以一直不会游泳。去年夏天，公司旁边新开了一个游泳馆，我决定去学一学。
+第一次去的时候，我站在水边，不敢下去。教游泳的老师很年轻，他笑着对我说："别担心，水不深，我会一直在你旁边。"
+老师先让我在水里走一走，习惯一下，然后教我怎么呼吸，怎么用腿。一开始我总是喝水，觉得很难，有几次都想放弃了。
+但是我没有放弃。每个星期我去三次，每次练习一个小时。一个月以后，我终于能自己游二十米了。
+现在游泳已经成了我的爱好。下班以后去游一会儿，身体舒服多了，晚上也睡得更好。我发现，只要不怕困难，就能学会新的东西。
+==
+Hồi nhỏ tôi rất sợ nước nên mãi không biết bơi. Mùa hè năm ngoái, cạnh công ty mới mở một bể bơi, tôi quyết định đi học thử.
+Lần đầu đến, tôi đứng bên mép nước, không dám xuống. Thầy dạy bơi rất trẻ, thầy cười nói với tôi: "Đừng lo, nước không sâu, tôi sẽ luôn ở bên cạnh anh."
+Thầy cho tôi đi lại trong nước trước để làm quen, sau đó dạy tôi cách thở, cách đạp chân. Lúc đầu tôi toàn bị uống nước, thấy rất khó, có mấy lần đã muốn bỏ cuộc.
+Nhưng tôi không bỏ cuộc. Mỗi tuần tôi đi ba lần, mỗi lần tập một tiếng. Một tháng sau, cuối cùng tôi đã tự bơi được hai mươi mét.
+Giờ bơi đã trở thành sở thích của tôi. Tan ca đi bơi một lát, cơ thể dễ chịu hơn nhiều, buổi tối cũng ngủ ngon hơn. Tôi nhận ra rằng chỉ cần không sợ khó khăn là có thể học được điều mới.
+
+@@ 给妈妈打电话 | Gọi điện cho mẹ
+每个星期天晚上，我都会给妈妈打电话。这是我来中国工作以后养成的习惯。
+妈妈每次都先问我："吃饭了吗？工作累不累？"我总是说："吃了，不累。"其实有时候工作很忙，但是我不想让她担心。
+然后妈妈会告诉我家里的事情：爸爸的身体怎么样，妹妹的考试成绩好不好，邻居家又买了什么新东西。我很喜欢听这些。
+上个星期天，我忘了打电话。第二天早上，妈妈就给我打了过来，她的声音有点儿着急。我这才知道，她一直在等我的电话。
+从那以后，不管多忙，星期天晚上我都一定会给妈妈打电话。我知道，对妈妈来说，听到我的声音就是最好的礼物。
+==
+Tối Chủ nhật nào tôi cũng gọi điện cho mẹ. Đây là thói quen tôi hình thành từ khi sang Trung Quốc làm việc.
+Lần nào mẹ cũng hỏi trước: "Ăn cơm chưa? Làm có mệt không?" Tôi luôn nói: "Ăn rồi ạ, không mệt." Thật ra có lúc công việc rất bận, nhưng tôi không muốn mẹ lo.
+Sau đó mẹ kể cho tôi chuyện nhà: sức khỏe bố thế nào, em gái thi có tốt không, nhà hàng xóm lại mua thứ gì mới. Tôi rất thích nghe những chuyện này.
+Chủ nhật tuần trước tôi quên gọi điện. Sáng hôm sau mẹ đã gọi sang, giọng mẹ có chút sốt ruột. Lúc ấy tôi mới biết mẹ vẫn luôn chờ điện thoại của tôi.
+Từ đó về sau, dù bận đến đâu, tối Chủ nhật tôi nhất định gọi cho mẹ. Tôi biết, với mẹ, được nghe giọng tôi chính là món quà tuyệt nhất.
+
+@@ 一次足球比赛 | Một trận bóng đá
+上个月，我们公司举行了一次足球比赛。每个车间都有一个队，我们车间的队里有三个越南人，我也是其中一个。
+比赛以前，我们每天下班后都练习一个小时。队长是一位老师傅，他告诉我们："踢足球最重要的不是一个人踢得好，而是大家一起努力。"
+比赛那天，天气很热，来看比赛的同事特别多。第一场我们踢得不错，二比零赢了。可是第二场的对手非常厉害，上半场我们就输了一个球。
+下半场，大家都很认真，你帮我，我帮你。最后五分钟，我把球踢给了队长，他一脚就踢进了！比赛结束的时候是一比一。
+虽然我们最后只得了第三名，但是大家都很高兴。通过这次比赛，我认识了很多新朋友，也更了解什么是团队了。
+==
+Tháng trước, công ty chúng tôi tổ chức một giải bóng đá. Mỗi phân xưởng có một đội, đội của phân xưởng tôi có ba người Việt Nam, tôi là một trong số đó.
+Trước giải, ngày nào tan ca chúng tôi cũng tập một tiếng. Đội trưởng là một bác thợ lâu năm, bác bảo chúng tôi: "Đá bóng quan trọng nhất không phải một người đá giỏi mà là mọi người cùng cố gắng."
+Hôm thi đấu trời rất nóng, đồng nghiệp đến xem rất đông. Trận đầu chúng tôi đá khá tốt, thắng hai không. Nhưng đối thủ trận thứ hai rất mạnh, hiệp một chúng tôi đã bị thủng một bàn.
+Sang hiệp hai, mọi người đều rất tập trung, giúp đỡ lẫn nhau. Năm phút cuối, tôi chuyền bóng cho đội trưởng, bác sút một cú là vào! Lúc kết thúc trận đấu tỉ số là một đều.
+Tuy cuối cùng chúng tôi chỉ được giải ba nhưng mọi người đều rất vui. Qua giải đấu này, tôi quen được nhiều bạn mới, cũng hiểu rõ hơn thế nào là đồng đội.
+
+@@ 去银行 | Đi ngân hàng
+来中国工作以后，我需要每个月给家里寄钱。所以我第一个月就去银行办了一张银行卡。
+那天我拿着护照去了公司附近的银行。银行里人不少，我先在机器上拿了一个号，然后坐在椅子上等。
+等了大概半个小时，就轮到我了。银行的工作人员是一位年轻的女孩子，她说话很慢，所以我能听懂。她让我填了一张表，还问了我的电话号码和住的地方。
+填完表以后，她又教我怎么用手机银行。她说："以后寄钱、查钱都可以用手机，不用每次都来银行了。"
+现在我每个月发工资以后，只用几分钟就能把钱寄回家。我很感谢那位工作人员，她让我觉得在这里生活越来越方便了。
+==
+Từ khi sang Trung Quốc làm việc, tháng nào tôi cũng cần gửi tiền về nhà. Vì vậy ngay tháng đầu tiên tôi đã đến ngân hàng làm một chiếc thẻ.
+Hôm đó tôi cầm hộ chiếu đến ngân hàng gần công ty. Trong ngân hàng khá đông người, tôi lấy số trên máy trước rồi ngồi ghế đợi.
+Đợi khoảng nửa tiếng thì đến lượt tôi. Nhân viên ngân hàng là một cô gái trẻ, cô nói chậm nên tôi nghe hiểu được. Cô bảo tôi điền một tờ đơn, còn hỏi số điện thoại và chỗ ở của tôi.
+Điền đơn xong, cô lại hướng dẫn tôi cách dùng ngân hàng trên điện thoại. Cô nói: "Sau này gửi tiền, kiểm tra tiền đều có thể dùng điện thoại, không cần lần nào cũng đến ngân hàng nữa."
+Giờ mỗi tháng nhận lương xong, tôi chỉ mất vài phút là gửi được tiền về nhà. Tôi rất cảm ơn cô nhân viên ấy, cô khiến tôi thấy cuộc sống ở đây ngày càng tiện lợi.
+
+@@ 我的好朋友 | Người bạn thân của tôi
+我在工厂里最好的朋友叫阿强。他比我大两岁，和我一样，也是从越南来的。
+我刚来的时候，什么都不知道，也不会说汉语。是阿强带我去买东西，带我去医院看病，还教我怎么用机器。没有他，我不知道那段时间会有多难。
+阿强是一个很认真的人。他工作的时候从来不说话，可是休息的时候特别喜欢说笑话，大家都很喜欢他。
+阿强的汉语说得很好，因为他每天晚上都看中文书。他常常对我说："多看，多听，多说，你的汉语一定会越来越好。"
+下个月阿强就要回越南结婚了。我已经给他准备好了礼物。我希望他以后的生活越来越幸福，也希望我们永远是好朋友。
+==
+Người bạn thân nhất của tôi ở nhà máy tên là A Cường. Anh ấy lớn hơn tôi hai tuổi, cũng giống tôi, từ Việt Nam sang.
+Hồi tôi mới đến, cái gì cũng không biết, cũng không nói được tiếng Trung. Chính A Cường đưa tôi đi mua đồ, đưa tôi đi bệnh viện khám bệnh, còn dạy tôi cách dùng máy. Không có anh ấy, tôi không biết quãng thời gian đó sẽ khó khăn đến mức nào.
+A Cường là người rất nghiêm túc. Lúc làm việc anh ấy chẳng bao giờ nói chuyện, nhưng lúc nghỉ thì đặc biệt thích kể chuyện cười, mọi người đều rất quý anh ấy.
+A Cường nói tiếng Trung rất giỏi vì tối nào anh ấy cũng đọc sách tiếng Trung. Anh ấy hay bảo tôi: "Đọc nhiều, nghe nhiều, nói nhiều, tiếng Trung của cậu nhất định sẽ ngày càng tốt."
+Tháng sau A Cường sẽ về Việt Nam cưới vợ. Tôi đã chuẩn bị sẵn quà cho anh ấy. Tôi mong cuộc sống sau này của anh ấy ngày càng hạnh phúc, cũng mong chúng tôi mãi là bạn tốt.
+
+@@ 宿舍生活 | Cuộc sống ký túc xá
+我住在公司的宿舍里。我的房间不大，住着四个人，两个越南人，两个中国人。
+刚开始的时候，我们的生活习惯很不一样。有的人喜欢早睡，有的人喜欢晚上看电视；有的人觉得房间里很热，有的人觉得很冷。所以我们有时候会不高兴。
+后来我们一起开了一个会，决定了几件事：晚上十一点以后要安静；每个人每星期打扫一次房间；用完东西要放回原来的地方。
+从那以后，我们的房间干净了很多，大家的关系也越来越好了。周末的时候，我们还常常一起做饭，中国朋友教我们做饺子，我们教他们做越南春卷。
+我觉得，住在一起最重要的是互相关心、互相理解。现在我们不只是同事，更像一家人。
+==
+Tôi sống trong ký túc xá của công ty. Phòng tôi không lớn, có bốn người ở, hai người Việt Nam, hai người Trung Quốc.
+Lúc đầu, thói quen sinh hoạt của chúng tôi rất khác nhau. Có người thích ngủ sớm, có người thích tối xem tivi; có người thấy trong phòng nóng, có người lại thấy lạnh. Vì thế đôi khi chúng tôi không vui.
+Sau đó chúng tôi cùng họp một buổi, quyết định mấy việc: sau mười một giờ đêm phải yên lặng; mỗi người mỗi tuần dọn phòng một lần; dùng đồ xong phải để lại chỗ cũ.
+Từ đó trở đi, phòng chúng tôi sạch sẽ hơn nhiều, quan hệ giữa mọi người cũng ngày càng tốt. Cuối tuần, chúng tôi còn hay cùng nhau nấu cơm, bạn Trung Quốc dạy chúng tôi làm sủi cảo, chúng tôi dạy họ làm nem rán Việt Nam.
+Tôi thấy sống chung với nhau quan trọng nhất là quan tâm và thấu hiểu lẫn nhau. Bây giờ chúng tôi không chỉ là đồng nghiệp mà còn giống như người một nhà.

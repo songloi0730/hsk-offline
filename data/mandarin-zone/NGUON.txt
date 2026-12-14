@@ -1,0 +1,4 @@
+Nguồn: https://github.com/Make-dream-clear/hsk4-mock-exam (Mandarin Zone, mandarinzone.com)
+Giấy phép: CC BY-NC-SA 4.0 – chỉ dùng phi thương mại, ghi nguồn, chia sẻ lại cùng giấy phép.
+Chỉ lấy các đề do Mandarin Zone tự soạn (test 01, 02, 04, 05, 07, 12); bỏ các đề chép/dựa trên đề thi chính thức (03, 06, 08–19).
+Chỉ dùng phần Đọc + Viết (phần nghe cần audio trực tuyến, không có lời thoại).

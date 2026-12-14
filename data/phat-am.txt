@@ -1,0 +1,82 @@
+# Phát âm & pinyin cho người Việt – tự soạn. "## " mở bài mới; dòng "| " là bảng (dòng đầu là tiêu đề); "- " là gạch đầu dòng; **đậm**.
+# So sánh với âm tiếng Việt chỉ là GẦN ĐÚNG để dễ hình dung – bản không loa nên tả bằng chữ; có loa thì bấm 🔊 ở Từ vựng để nghe.
+
+## 1. Một âm tiết gồm những gì
+Mỗi chữ Hán đọc thành **một âm tiết**. Âm tiết = **thanh mẫu** (phụ âm đầu) + **vận mẫu** (phần vần) + **thanh điệu**.
+| Chữ | Thanh mẫu | Vận mẫu | Thanh | Pinyin |
+| 好 | h | ao | 3 | hǎo |
+| 学 | x | üe | 2 | xué |
+| 爱 | (không có) | ai | 4 | ài |
+| 中 | zh | ong | 1 | zhōng |
+Tiếng Trung phổ thông chỉ có khoảng 400 âm tiết (khoảng 1.300 khi tính cả thanh), ít hơn nhiều so với tiếng Việt, nên **rất nhiều chữ đọc giống nhau** (是, 事, 市, 试 đều là shì). Vì vậy phải học chữ, không thể chỉ học âm.
+- Pinyin là cách ghi âm bằng chữ Latin, KHÔNG đọc theo kiểu tiếng Việt: "x" không đọc như "x" Việt hoàn toàn, "e" không phải "e", "u" sau j/q/x thật ra là "ü".
+- Âm Hán Việt (学 = học, 生 = sinh) giúp đoán NGHĨA rất tốt nhưng không giúp đọc đúng âm tiếng Trung – đừng đọc tiếng Trung theo âm Hán Việt.
+
+## 2. Bốn thanh và thanh nhẹ
+Độ cao giọng chia 5 mức (1 thấp nhất – 5 cao nhất). So với dấu tiếng Việt:
+| Thanh | Ký hiệu | Độ cao | Gần với tiếng Việt | Ví dụ |
+| 1 | ā | 5→5 cao, bằng | thanh ngang nhưng CAO hơn hẳn, giữ đều | mā 妈 (mẹ) |
+| 2 | á | 3→5 đi lên | gần dấu sắc, lên từ từ | má 麻 (tê) |
+| 3 | ǎ | 2→1→4 xuống thấp rồi lên | gần dấu hỏi nhưng xuống THẤP hơn; trong câu thường chỉ đọc nửa đầu (xuống thấp, không lên) | mǎ 马 (ngựa) |
+| 4 | à | 5→1 rơi mạnh | rơi từ cao xuống thấp dứt khoát, gần dấu huyền đọc mạnh và nhanh | mà 骂 (mắng) |
+| nhẹ | a | ngắn, nhẹ | đọc lướt, không dấu | ma 吗 (trợ từ hỏi) |
+- Lỗi hay gặp: thanh 1 không đủ cao; thanh 4 đọc thành dấu nặng (bị ngắt cụt); thanh 3 đọc thành dấu hỏi tiếng Việt đầy đủ.
+- Thanh 3 đứng trước thanh 1, 2, 4 hoặc thanh nhẹ: chỉ đọc nửa đầu (xuống thấp rồi dừng) – 好吃 hǎochī, 很忙 hěn máng.
+- Luyện: đọc 4 thanh của cùng một âm: mā má mǎ mà, rồi đọc từ hai chữ (飞机 fēijī 1-1, 中国 Zhōngguó 1-2, 老师 lǎoshī 3-1, 再见 zàijiàn 4-4).
+
+## 3. Thanh mẫu (phụ âm đầu)
+| Nhóm | Thanh mẫu | Gần với tiếng Việt | Ví dụ |
+| Môi | b · p · m · f | b ≈ "p" Việt nhưng KHÔNG bật hơi; p = bật hơi mạnh; m như Việt; f ≈ "ph" | 爸 bà · 怕 pà · 妈 mā · 飞 fēi |
+| Đầu lưỡi | d · t · n · l | d ≈ "t" Việt (không bật hơi); t ≈ "th" Việt (bật hơi); n, l như Việt | 大 dà · 他 tā · 你 nǐ · 来 lái |
+| Cuống lưỡi | g · k · h | g ≈ "c/k" Việt; k = "c" bật hơi mạnh (KHÁC "kh" Việt); h ≈ "kh" Việt (có tiếng cọ ở cổ) | 哥 gē · 看 kàn · 好 hǎo |
+| Mặt lưỡi | j · q · x | j ≈ "ch" Việt nhẹ, đầu lưỡi tì răng dưới, miệng bè; q = j bật hơi; x ≈ "x" Việt nhưng mặt lưỡi nâng, miệng bè | 叫 jiào · 去 qù · 小 xiǎo |
+| Uốn lưỡi | zh · ch · sh · r | uốn đầu lưỡi lên vòm: zh ≈ "tr" (không bật hơi); ch ≈ "tr" bật hơi; sh ≈ "s" uốn lưỡi; r ≈ giữa "r" và "gi", KHÔNG rung lưỡi | 中 zhōng · 吃 chī · 是 shì · 人 rén |
+| Đầu lưỡi thẳng | z · c · s | z ≈ "tz" đầu lưỡi sau răng trên (không có trong tiếng Việt); c = z bật hơi (≈ "tx"); s ≈ "x" Việt | 在 zài · 菜 cài · 四 sì |
+**Bật hơi**: 6 cặp b/p, d/t, g/k, j/q, zh/ch, z/c chỉ khác nhau ở luồng hơi. Thử để tờ giấy trước miệng: đọc p, t, k, q, ch, c thì giấy phải rung; đọc b, d, g, j, zh, z thì giấy gần như không động. Tiếng Việt không phân biệt kiểu này nên người Việt hay đọc 怕 pà thành bà.
+- Ba nhóm dễ lẫn nhất: j/q/x (miệng bè, lưỡi phẳng) – zh/ch/sh (uốn lưỡi) – z/c/s (đầu lưỡi thẳng). So sánh: 鸡 jī · 知 zhī · 资 zī; 七 qī · 吃 chī · 次 cì; 西 xī · 是 shì · 四 sì.
+
+## 4. Vận mẫu (phần vần)
+| Vận mẫu | Đọc gần như | Ví dụ |
+| a · o · i · u | a · ô (hơi tròn môi, gần "ua") · i · u | 八 bā · 我 wǒ · 你 nǐ · 不 bù |
+| e | gần "ơ" lùi về sau (khi đứng riêng); trong ie, üe, ei đọc gần "ê" | 饿 è · 谢 xiè · 给 gěi |
+| ü | đọc "i" nhưng chúm tròn môi (gần "uy" chúm) | 女 nǚ · 去 qù · 鱼 yú |
+| i sau z c s | KHÔNG đọc "i" – đọc gần "ư" | 字 zì · 次 cì · 四 sì |
+| i sau zh ch sh r | KHÔNG đọc "i" – đọc "ư" khi đang uốn lưỡi | 知 zhī · 吃 chī · 是 shì · 日 rì |
+| ai · ei · ao · ou | ai · ây · ao · âu | 爱 ài · 黑 hēi · 好 hǎo · 走 zǒu |
+| an · en · ang · eng · ong | an · ân · ang · âng · ung | 看 kàn · 人 rén · 忙 máng · 冷 lěng · 红 hóng |
+| ian · uan · üan | iên · oan · uyên | 天 tiān · 晚 wǎn · 远 yuǎn |
+| in · ing | in · inh | 今 jīn · 星 xīng |
+| er | "ơ" rồi uốn lưỡi | 二 èr · 儿 ér |
+- **-n và -ng**: an/ang, en/eng, in/ing phải tách bạch (人 rén ≠ 扔 rēng; 今 jīn ≠ 京 jīng). Người miền Nam Việt Nam hay lẫn – tập kết thúc âm -n đầu lưỡi chạm lợi, -ng lưỡi lùi về sau.
+- **ian đọc "iên"**, không đọc "i-an": 天 tiān ≈ "thiên", 见 jiàn ≈ "chiên".
+
+## 5. Quy tắc viết pinyin
+- **y, w**: âm tiết không có thanh mẫu mà mở đầu bằng i, u, ü thì viết y/w: i → yi, ia → ya, ie → ye, iou → you, in → yin, ing → ying; u → wu, ua → wa, uo → wo, uei → wei, uen → wen; ü → yu, üe → yue, üan → yuan, ün → yun.
+- **ü bỏ hai chấm** sau j, q, x, y: ju, qu, xu, yu, jue, quan, xun (thực chất vẫn đọc ü). Sau n, l thì GIỮ ü để phân biệt: nǚ 女 ≠ nǔ 努, lǜ 绿 ≠ lù 路.
+- **Viết gọn** khi có thanh mẫu: iou → iu (liù 六), uei → ui (duì 对), uen → un (lùn 论).
+- **Đặt dấu thanh**: có a thì đặt trên a; không có a thì đặt trên e hoặc o (ou đặt trên o); iu và ui đặt trên chữ đứng SAU (liù, guì); còn lại đặt trên nguyên âm duy nhất. Dấu trên i thì bỏ chấm: nǐ.
+- **Dấu cách âm '**: khi âm tiết sau bắt đầu bằng a, o, e mà dễ đọc nhầm ranh giới: Xī'ān 西安 (2 âm tiết) ≠ xiān 先 (1 âm tiết); tiān'ānmén.
+- **Viết liền theo từ**, không theo chữ: xuéxí 学习, Zhōngguó 中国; tên riêng viết hoa chữ đầu.
+- Phần **Kiểm tra viết pinyin** bên dưới tự sinh câu hỏi từ 3.088 chữ của đại cương để luyện các quy tắc này.
+
+## 6. Biến điệu, thanh nhẹ, âm cuốn lưỡi 儿
+- **Hai thanh 3 liền nhau**: âm trước đọc thanh 2 (你好 nǐ hǎo → ní hǎo). Pinyin vẫn viết thanh 3.
+- **一**: đọc yī khi đứng riêng/cuối/số thứ tự; yí trước thanh 4 (一样 yíyàng); yì trước thanh 1, 2, 3 (一起 yìqǐ). Sách và đại cương thường ghi sẵn thanh đã biến.
+- **不**: bù; trước thanh 4 đọc bú (不是 búshì, 不要 búyào); giữa V不V đọc nhẹ (是不是).
+- **Thanh nhẹ**: trợ từ 的 了 吗 呢 吧, hậu tố 子 们, âm sau của từ lặp (妈妈 māma, 看看 kànkan) và nhiều từ hai chữ (东西 dōngxi = đồ vật, khác 东西 dōngxī = đông tây).
+- **儿化**: thêm 儿 vào cuối chữ, đọc uốn lưỡi liền với âm trước, KHÔNG thành âm tiết riêng: 一点儿 yìdiǎnr, 玩儿 wánr, 哪儿 nǎr (đọc ≈ "nả-r"). Hay gặp ở giọng Bắc Kinh.
+- Luyện các quy tắc này ở **Kiểm tra gõ chữ → Biến điệu**.
+
+## 7. Lỗi người Việt hay mắc và cách sửa
+| Lỗi | Ví dụ sai → đúng | Cách sửa |
+| Đọc theo âm Hán Việt | 学生 đọc "học sinh" kiểu Việt → xuéshēng | Học pinyin của từng từ, chỉ dùng Hán Việt để nhớ nghĩa |
+| Không bật hơi p t k q ch c | 怕 pà đọc như "ba" | Tập với tờ giấy, phải có luồng hơi mạnh |
+| Đọc h như "h" Việt | 好 hǎo nghe như "hảo" nhẹ | h tiếng Trung gần "kh" Việt, có tiếng cọ |
+| Lẫn zh/ch/sh với z/c/s và j/q/x | 是 shì đọc thành sì (四) | Nhớ 3 tư thế lưỡi: uốn lên / thẳng sau răng / mặt lưỡi phẳng miệng bè |
+| Đọc i sau zi ci si zhi chi shi ri thành "i" | 四 sì đọc "xi" | Ở 7 âm này i đọc như "ư" |
+| ü đọc thành u | 去 qù đọc "chu" | Chúm môi tròn như đọc "uy", lưỡi để như đọc "i" |
+| e đọc như "e" Việt | 饿 è đọc "e" | e đứng riêng gần "ơ" lùi sau |
+| Lẫn -n / -ng | 今天 jīntiān đọc jīngtiān | Kết thúc -n: đầu lưỡi chạm lợi trên |
+| Thanh 1 thấp, thanh 4 cụt | 他 tā đọc như "tha" giọng thường | Thanh 1 cao và giữ đều; thanh 4 rơi trọn từ cao xuống thấp |
+| r đọc rung lưỡi | 人 rén | Uốn lưỡi, không rung; gần "giân" uốn lưỡi |
+- Mẹo nhỏ: tự ghi âm giọng mình (điện thoại) rồi so với giọng mẫu – nghe lại bản thân là cách sửa lỗi nhanh nhất.

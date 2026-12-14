@@ -1,0 +1,7 @@
+_src/
+dist/
+data/_gen/
+__pycache__/
+# riêng ở máy: đáp án + công cụ tách đề của bộ đề scan (không công khai)
+data/dap-an-moni.txt
+build/tach_de_moni.py

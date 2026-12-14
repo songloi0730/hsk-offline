@@ -1,0 +1,95 @@
+# Cấu trúc đề HSK 3.0 (lấy từ đề mẫu CTI trong dist/de-thi-chinh-thuc/HSK3.0) + mẹo làm bài. '## HSKn · …' theo cấp, '## HSK0 · …' dùng chung mọi cấp.
+# Không ghi điểm đạt / lệ phí: thay đổi theo thông báo của trung tâm thi.
+## HSK0 · Mẹo chung cho mọi cấp
+- **Đọc câu hỏi và phương án trước khi nghe**: trong lúc máy đọc hướng dẫn hoặc ví dụ, liếc nhanh các phương án A B C D của mấy câu tới – biết trước phải nghe gì (giờ? nơi? ai? làm gì?).
+- **Phần Nghe chạy liên tục**, không dừng chờ bạn (số lần phát mỗi bài xem trong hướng dẫn đầu đề/file nghe). Lỡ một câu thì chọn tạm một phương án rồi **bỏ qua ngay**, đừng tiếc mà lỡ luôn câu sau.
+- **Không để trống**: trắc nghiệm không trừ điểm câu sai – hết giờ còn câu nào cũng chọn đại.
+- **Đáp án hay là "ý được nói lại bằng từ khác"**: bài nghe nói 不太远, đáp án ghi 很近; nghe 没赶上, đáp án ghi 迟到了. Phương án lặp y nguyên từ trong bài nhiều khi là bẫy.
+- **Chú ý từ chuyển ý**: 但是 / 不过 / 其实 / 没想到 / 原来 – ý chính thường nằm **sau** những từ này.
+- **Chia giờ phần Đọc**: Đọc không có ai đọc hộ – tính trước mỗi phần bao nhiêu phút, câu khó đánh dấu làm sau.
+- Luyện bằng tab **Đề chính thức** (đề mẫu 3.0 có file nghe trong bản có loa) và **Đề luyện đọc**; bấm giờ đúng như đề thật ít nhất một lần mỗi tuần trước kỳ thi.
+## HSK1 · Cấu trúc đề HSK1 (bản 3.0)
+**40 câu**: Nghe 20 câu (~12 phút) + Đọc 20 câu (20 phút). Không có phần Viết. Đề HSK1 **có in pinyin** trên chữ Hán.
+| Phần | Câu | Dạng
+| Nghe 1 | 1–5 | Nghe một câu, chọn **tranh** đúng trong A B C
+| Nghe 2 | 6–10 | Nghe câu hỏi, chọn câu trả lời đúng (A B C)
+| Nghe 3 | 11–15 | Nghe hội thoại ngắn, ghép với **tranh** A–F
+| Nghe 4 | 16–20 | Nghe một đoạn + câu hỏi, chọn đáp án
+| Đọc 1 | 21–25 | Ghép câu với **tranh** A–F
+| Đọc 2 | 26–30 | Ghép câu hỏi với câu trả lời
+| Đọc 3 | 31–35 | Chọn từ (A–F) điền vào chỗ trống
+| Đọc 4 | 36–40 | Đọc câu có ★, chọn đáp án
+- Câu ghép tranh: nhìn hết 6 tranh trước, gọi tên trong đầu (ăn, ngủ, gọi điện…), nghe/đọc xong chọn ngay.
+- Câu hỏi – trả lời: bám **từ để hỏi**: 几点 → giờ; 哪儿 → nơi; 谁 → người; 多少钱 → tiền; 怎么样 → nhận xét.
+- Từ vựng HSK1 chỉ ~300 từ – học chắc cả **pinyin + thanh điệu**, vì phần nghe phân biệt bằng âm.
+## HSK2 · Cấu trúc đề HSK2 (bản 3.0)
+**60 câu**: Nghe 25 câu (~17 phút) + Đọc 25 câu (25 phút) + Viết 10 câu (10 phút). Đề mẫu HSK2 **có in pinyin**.
+| Phần | Câu | Dạng
+| Nghe 1 | 1–5 | Nghe một câu, chọn **tranh** đúng (A B C)
+| Nghe 2 | 6–15 | Nghe hội thoại ngắn, ghép với **tranh**
+| Nghe 3 | 16–25 | Nghe hội thoại + câu hỏi, chọn đáp án
+| Đọc 1 | 26–30 | Ghép câu với **tranh** A–F
+| Đọc 2 | 31–35 | Chọn từ (A–F) điền vào chỗ trống
+| Đọc 3 | 36–45 | Ghép câu với câu đáp lại phù hợp
+| Đọc 4 | 46–50 | Đọc câu/đoạn ngắn có ★, chọn đáp án
+| Viết 1 | 51–55 | Chọn **bộ phận chữ** còn thiếu (vd 子, 氵…)
+| Viết 2 | 56–60 | Viết **chữ** theo pinyin cho sẵn
+- Hội thoại ngắn: câu hỏi thường hỏi **người nữ/nam muốn gì, đi đâu, làm gì** – nghe kỹ câu **thứ hai** (người đáp), vì đáp án hay nằm ở đó.
+- Điền từ: xác định chỗ trống cần **loại từ** gì trước (danh từ sau 一个 / động từ sau 想 / tính từ sau 很), loại bớt rồi mới đọc nghĩa.
+- Viết: xem cách làm trong tab **Viết HSK → HSK2**, luyện "Bộ thủ của chữ bị che" và "Điền chữ theo pinyin".
+- Từ HSK2 là ~200 từ mới (cộng dồn ~500): chú ý các cặp dễ nhầm 还是/或者, 再/又, 的/得/地 (tab Từ dễ nhầm).
+## HSK3 · Cấu trúc đề HSK3 (bản 3.0)
+**70 câu**: Nghe 30 câu (~23 phút) + Đọc 30 câu (30 phút) + Viết 10 câu (20 phút). Đề mẫu HSK3 **không in pinyin** – phải đọc được chữ Hán.
+| Phần | Câu | Dạng
+| Nghe 1 | 1–10 | Nghe hội thoại, ghép với **tranh** (hai nhóm A–F và A–E)
+| Nghe 2 | 11–20 | Hội thoại ngắn + câu hỏi, chọn A B C
+| Nghe 3 | 21–30 | Đoạn nói ngắn (một người nói) + câu hỏi, chọn A B C
+| Đọc 1 | 31–40 | Ghép câu với câu đáp lại phù hợp (A–F)
+| Đọc 2 | 41–50 | Chọn từ (A–F) điền vào chỗ trống (từ ở câu ví dụ đã dùng rồi)
+| Đọc 3 | 51–60 | Đọc đoạn ngắn có câu hỏi ★, chọn A B C
+| Viết 1 | 61–65 | Viết **chữ** theo pinyin
+| Viết 2 | 66–70 | Dùng từ cho sẵn đặt câu (theo tranh)
+- Từ HSK3 là bước nhảy lớn (~500 từ mới, cộng dồn ~1.000): ưu tiên học **từ theo cụm** (打扫房间, 参加会议) để nghe nhận ra ngay.
+- Nghe 3 (một người nói): câu hỏi hay là "关于……，可以知道什么？" – nghe ý chính, đáp án thường là ý được **diễn đạt lại**.
+- Đọc 1 (ghép câu đáp): tìm **từ nối logic** giữa hai câu: hỏi – đáp, đề nghị – đồng ý, cảm ơn – đáp lời; bắt đầu từ cặp chắc chắn nhất, loại dần.
+- Đọc 2: từ đã dùng ở câu ví dụ thì gạch đi; mỗi từ chỉ dùng một lần.
+- Đọc 3: đọc **câu ★ trước**, rồi tìm câu tương ứng trong đoạn – không cần hiểu hết đoạn.
+## HSK4 · Cấu trúc đề HSK4 (bản 3.0)
+**70 câu**: Nghe 32 câu (~20 phút) + Đọc 32 câu (30 phút) + Viết 6 câu (25 phút). Từ cấp 4 phương án có **4 lựa chọn A B C D**.
+| Phần | Câu | Dạng
+| Nghe 1 | 1–14 | Hội thoại/đoạn ngắn + câu hỏi, chọn A–D
+| Nghe 2 | 15–32 | Hội thoại/đoạn dài hơn, mỗi bài vài câu hỏi, chọn A–D
+| Đọc 1 | 33–42 | Chọn từ điền chỗ trống – **có 1 phương án nhiễu** phải loại
+| Đọc 2 | 43–57 | Đọc đoạn văn, chọn đáp án
+| Đọc 3 | 58–64 | **Chọn câu** điền vào chỗ trống trong bài (选句填空)
+| Viết 1 | 65–69 | Nhìn tranh, dùng từ cho sẵn đặt câu
+| Viết 2 | 70 | Viết đoạn văn ≥80 chữ
+- Nghe 2: một bài có 2–3 câu hỏi – đọc trước **tất cả** câu hỏi của bài đó; thứ tự câu hỏi thường theo thứ tự thông tin trong bài.
+- Chọn câu điền: nhìn **dấu câu và từ nối** quanh chỗ trống (trước chỗ trống là 但是 → câu điền mang ý ngược lại; sau là 。 → câu điền là câu hoàn chỉnh…).
+- 30 phút cho 32 câu Đọc là gấp: Đọc 1 ~6 phút, Đọc 2 ~14 phút, Đọc 3 ~8 phút, còn 2 phút soát.
+- Viết: xem tab **Viết HSK → HSK4**.
+## HSK5 · Cấu trúc đề HSK5 (bản 3.0)
+**72 câu**: Nghe 35 câu (~25 phút) + Đọc 35 câu (35 phút) + Viết 2 câu (40 phút).
+| Phần | Câu | Dạng
+| Nghe 1 | 1–19 | Hội thoại/đoạn + câu hỏi, chọn A–D
+| Nghe 2 | 20–35 | Bài nghe dài (phỏng vấn, chuyện kể…), mỗi bài nhiều câu hỏi
+| Đọc 1 | 36–45 | Đọc đoạn, chọn đáp án (mỗi đoạn vài câu)
+| Đọc 2 | 46–55 | **Sắp xếp đoạn** (段落排序): xếp các đoạn A–E thành bài đúng thứ tự
+| Đọc 3 | 56–70 | Đọc bài dài, chọn đáp án
+| Viết | 71–72 | Nhìn 4 tranh viết ≥100 chữ; viết theo chủ đề ≥200 chữ
+- Sắp xếp đoạn: tìm **đoạn mở** (giới thiệu chủ đề, không bắt đầu bằng 但是/所以/这/他) và **đoạn kết** (总之, 因此, lời kêu gọi…), rồi nối phần giữa bằng đại từ chỉ (这, 此, 该) và từ nối.
+- Bài nghe dài: ghi nhanh **từ khoá + số liệu** (năm, tuổi, số tiền) ra giấy nháp.
+- Tốc độ đọc cần khoảng 150 chữ/phút trở lên – luyện bằng bài dài HSK5 có bấm giờ ở tab Bài đọc.
+## HSK6 · Cấu trúc đề HSK6 (bản 3.0)
+**82 câu**: Nghe 40 câu (~30 phút) + Đọc 40 câu (40 phút) + Viết 2 câu (45 phút).
+| Phần | Câu | Dạng
+| Nghe 1 | 1–8 | Nghe một đoạn, chọn câu **khớp nội dung** nghe được
+| Nghe 2 | 9–28 | Hội thoại/phỏng vấn, chọn đáp án
+| Nghe 3 | 29–40 | Bài nói dài, chọn đáp án
+| Đọc 1 | 41–50 | Chọn từ điền vào đoạn văn
+| Đọc 2 | 51–60 | Chọn câu điền vào đoạn – **có 1 câu nhiễu** phải loại
+| Đọc 3 | 61–80 | Đọc bài dài, chọn đáp án
+| Viết | 81–82 | Văn bản ứng dụng ≥150 chữ; bài theo chủ đề ≥300 chữ
+- Nghe 1 "khớp nội dung": các phương án thường chỉ khác nhau một chi tiết (专用/不用, 更准确/不准确) – nghe kỹ phó từ và phủ định.
+- Đọc 1 chọn từ: nhiều cặp gần nghĩa (改善/改进, 发挥/发展) – học từ theo **kết hợp cố định** (改善条件, 发挥作用).
+- Viết: xem tab **Viết HSK → HSK6**.

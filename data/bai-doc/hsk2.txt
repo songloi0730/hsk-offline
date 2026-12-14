@@ -1,0 +1,191 @@
+@@ 我的爱好 | Sở thích của tôi
+我的爱好是运动。小时候我喜欢踢足球，现在我最喜欢游泳和跑步。
+每天早上六点，我起床后就出门跑步，跑三十分钟。星期六和星期天，我经常跟朋友一起去游泳。
+运动后，我觉得身体很舒服，工作也不累了。妻子说我这么爱运动，所以很少生病。
+==
+Sở thích của tôi là thể thao. Hồi nhỏ tôi thích đá bóng, bây giờ tôi thích bơi và chạy bộ hơn.
+Mỗi sáng sáu giờ, dậy xong tôi đi công viên chạy bộ, chạy ba mươi phút. Thứ Bảy và Chủ nhật, tôi thường cùng bạn bè đi bơi.
+Tập thể thao xong, tôi thấy cơ thể rất dễ chịu, làm việc cũng không mệt nữa. Vợ tôi bảo tôi mê thể thao như vậy nên rất ít khi ốm.
+?? 他小时候喜欢什么运动？ | 踢足球 | 游泳 | 跑步 | 打篮球
+?? 他每天早上跑多长时间？ | 三十分钟 | 一个小时 | 十分钟 | 两个小时
+?? 他为什么很少生病？ | 他很爱运动 | 他经常吃药 | 他不工作 | 他每天睡很长时间
+
+@@ 去机场 | Ra sân bay
+明天我要去上海旅游，飞机是上午十点的。妻子说：“机场离我们家很远，你要早一点儿出门。”
+我想坐地铁去，因为地铁比打车便宜，也不会在路上等很长时间。
+我准备早上七点出门，坐一个半小时的地铁，八点半就能到机场了。机票我已经在网上买好了。
+==
+Ngày mai tôi đi du lịch Thượng Hải, máy bay lúc mười giờ sáng. Vợ tôi nói: “Sân bay cách nhà mình rất xa, anh phải ra khỏi nhà sớm một chút.”
+Tôi định đi tàu điện ngầm, vì tàu điện ngầm rẻ hơn đi taxi, cũng không phải chờ trên đường lâu.
+Tôi định bảy giờ sáng ra khỏi nhà, đi tàu điện ngầm một tiếng rưỡi, tám rưỡi là đến sân bay rồi. Vé máy bay tôi đã mua trên mạng rồi.
+?? 他的飞机是几点的？ | 上午十点 | 早上七点 | 八点半 | 下午十点
+?? 他为什么想坐地铁？ | 地铁比打车便宜 | 地铁离家很近 | 他不会开车 | 妻子让他坐地铁
+?? 他怎么买的机票？ | 在网上买的 | 在机场买的 | 妻子给他买的 | 还没买
+
+@@ 生日快乐 | Chúc mừng sinh nhật
+今天是我妹妹十八岁的生日。爸爸妈妈准备了很多好吃的菜，我给她买了一块漂亮的手表。
+晚上，爷爷奶奶也来了。奶奶送给妹妹一本书，爷爷送给她一张画。
+大家一起唱生日歌，妹妹笑得非常高兴。她说：“这是我最快乐的生日！”
+==
+Hôm nay là sinh nhật mười tám tuổi của em gái tôi. Bố mẹ chuẩn bị rất nhiều món ngon, tôi mua cho em một chiếc đồng hồ đeo tay rất đẹp.
+Buổi tối, ông bà cũng đến. Bà tặng em một quyển sách, ông tặng em một bức tranh.
+Mọi người cùng hát bài chúc mừng sinh nhật, em gái cười rất vui. Em nói: “Đây là sinh nhật vui nhất của em!”
+?? 妹妹今年多大？ | 十八岁 | 十岁 | 八岁 | 二十八岁
+?? 他送给妹妹什么？ | 一块手表 | 一本书 | 一张画 | 一件衣服
+?? 爷爷送给妹妹什么？ | 一张画 | 一块手表 | 一本书 | 一个蛋糕
+
+@@ 问路 | Hỏi đường
+我是外国人，来中国还不到一个月。昨天我想去火车站，但是不知道怎么走。
+我问路上的一位先生：“请问，火车站离这儿远吗？”他说：“不太远，走路十分钟就到。你往前走，再往右走，火车站就在一个大商场旁边。”
+我说：“谢谢您！”他笑着说：“不客气！”
+==
+Tôi là người nước ngoài, đến Trung Quốc chưa được một tháng. Hôm qua tôi muốn đến ga tàu hỏa nhưng không biết đi thế nào.
+Tôi hỏi một ông trên đường: “Xin hỏi, ga tàu hỏa có xa đây không ạ?” Ông nói: “Không xa lắm, đi bộ mười phút là đến. Cậu đi thẳng, rồi rẽ phải, ga tàu ở ngay cạnh một trung tâm thương mại lớn.”
+Tôi nói: “Cảm ơn ông!” Ông cười nói: “Không có gì!”
+?? 他想去哪儿？ | 火车站 | 机场 | 商场 | 医院
+?? 走路去要多长时间？ | 十分钟 | 一个月 | 二十分钟 | 一个小时
+?? 火车站在哪儿？ | 商场旁边 | 医院后面 | 学校前面 | 酒店后边
+
+@@ 我的同学大卫 | Bạn học David của tôi
+我的同学叫大卫，是美国人。他个子很高，眼睛很大，非常爱笑。
+大卫的汉语说得很好，因为他每天都看中文电视，还经常跟中国朋友说话。他的爱好是画画儿，房间里有很多他画的画。
+虽然他是美国人，我是越南人，但是我们是很好的朋友。
+==
+Bạn học của tôi tên là David, người Mỹ. Cậu ấy rất cao, mắt rất to, rất hay cười.
+David nói tiếng Trung rất giỏi, vì ngày nào cậu ấy cũng xem ti vi tiếng Trung, còn thường nói chuyện với bạn Trung Quốc. Sở thích của cậu ấy là vẽ tranh, trong phòng có rất nhiều tranh cậu ấy vẽ.
+Tuy cậu ấy là người Mỹ, tôi là người Việt Nam, nhưng chúng tôi là bạn rất thân.
+?? 大卫是哪国人？ | 美国人 | 中国人 | 越南人 | 英国人
+?? 大卫的汉语为什么说得很好？ | 他每天看中文电视 | 他是中国人 | 他在中国上过高中 | 他的老师很好
+?? 大卫的爱好是什么？ | 画画儿 | 唱歌 | 踢足球 | 游泳
+
+@@ 买衣服 | Mua quần áo
+星期天，我和姐姐去商场买衣服。我看到一条黑色的裤子，很漂亮，就问：“这条裤子多少钱？”
+卖衣服的人说：“三百八十块。”我觉得有点儿贵。卖衣服的人说：“今天买两条可以便宜一点儿，两条六百块。”
+姐姐也喜欢这条裤子，所以我们一人买了一条。回家的路上，我们还去喝了奶茶。
+==
+Chủ nhật, tôi và chị gái đi trung tâm thương mại mua quần áo. Tôi thấy một chiếc quần màu đen rất đẹp, liền hỏi: “Chiếc quần này bao nhiêu tiền?”
+Người bán hàng nói: “Ba trăm tám mươi tệ.” Tôi thấy hơi đắt. Người bán hàng nói: “Hôm nay mua hai chiếc thì được rẻ hơn một chút, hai chiếc sáu trăm tệ.”
+Chị tôi cũng thích chiếc quần này, nên mỗi người mua một chiếc. Trên đường về nhà, chúng tôi còn đi uống trà sữa.
+?? 一条裤子多少钱？ | 三百八十块 | 六百块 | 三百块 | 八百块
+?? 买两条要多少钱？ | 六百块 | 七百六十块 | 三百八十块 | 五百块
+?? 回家的路上她们做什么了？ | 喝奶茶 | 吃饭 | 买鞋 | 看电影
+
+@@ 考试以前 | Trước kỳ thi
+下个星期我们有汉语考试，所以这几天我非常忙。每天下课后，我都去教室学习。
+我觉得听的题不难，但是汉字太难了，很多字我都写错了。老师告诉我：“没关系，每天写二十个字，慢慢就记得了。”
+我希望这次考试能考得好一点儿。考完后，我想和同学们一起去旅游。
+==
+Tuần sau chúng tôi có bài thi tiếng Trung, nên mấy hôm nay tôi rất bận. Ngày nào tan học tôi cũng đến lớp học bài.
+Tôi thấy phần nghe không khó, nhưng chữ Hán khó quá, nhiều chữ tôi đều viết sai. Thầy bảo tôi: “Không sao, mỗi ngày viết hai mươi chữ, dần dần sẽ nhớ.”
+Tôi hy vọng lần thi này có thể làm tốt hơn một chút. Thi xong, tôi muốn cùng các bạn đi du lịch.
+?? 他觉得什么最难？ | 汉字 | 听力题 | 说汉语 | 上课
+?? 老师让他每天写多少个字？ | 二十个 | 十个 | 两个 | 一百个
+?? 考完以后他想做什么？ | 和同学去旅游 | 回国 | 再考一次 | 在家睡觉
+
+@@ 一次不错的旅游 | Một chuyến du lịch khá vui
+去年十月，我和丈夫去北京旅游了七天。十月的北京天气很好，每天都是晴天，不冷也不热。
+我们去了很多好玩儿的地方，吃了很多好吃的东西。门票不太贵，但是酒店有点儿贵，一晚上八百块。
+最后一天，我们在商场给家里人买了很多东西。这次旅游真不错，我们明年还想去。
+==
+Tháng Mười năm ngoái, tôi và chồng đi du lịch Bắc Kinh bảy ngày. Tháng Mười Bắc Kinh thời tiết rất đẹp, ngày nào cũng nắng, không lạnh cũng không nóng.
+Chúng tôi đến rất nhiều nơi thú vị, ăn rất nhiều món ngon. Vé vào cửa không đắt lắm, nhưng khách sạn hơi đắt, một đêm tám trăm tệ.
+Ngày cuối, chúng tôi mua rất nhiều đồ ở trung tâm thương mại cho người nhà. Chuyến du lịch này thật vui, sang năm chúng tôi còn muốn đi nữa.
+?? 他们在北京旅游了几天？ | 七天 | 十天 | 八天 | 一个月
+?? 那时候北京的天气怎么样？ | 晴天，不冷也不热 | 每天下雨 | 非常冷 | 非常热
+?? 什么有点儿贵？ | 酒店 | 门票 | 吃的东西 | 机票
+
+@@ 我生病了 | Tôi bị ốm
+昨天晚上我觉得头很疼，身体也很不舒服，就早早地睡觉了。今天早上起床的时候，我还是很不舒服。
+丈夫让我去医院看看。医生说我没有大问题，是太累了。他给了我一些药，让我多喝水，多休息，两天不要去上班。
+吃了药后，我睡了一会儿，现在已经好多了。
+==
+Tối qua tôi thấy rất đau đầu, người cũng rất khó chịu, liền đi ngủ sớm. Sáng nay lúc dậy, tôi vẫn rất khó chịu.
+Chồng bảo tôi đi bệnh viện khám thử. Bác sĩ nói tôi không có vấn đề gì lớn, chỉ là quá mệt. Bác sĩ cho tôi ít thuốc, bảo tôi uống nhiều nước, nghỉ ngơi nhiều, hai ngày đừng đi làm.
+Uống thuốc xong, tôi ngủ một lúc, bây giờ đã đỡ nhiều rồi.
+?? 医生说她怎么了？ | 太累了 | 有大问题 | 吃错东西了 | 眼睛不好
+?? 医生让她几天不上班？ | 两天 | 一天 | 三天 | 七天
+?? 她现在怎么样？ | 好多了 | 还很疼 | 在医院 | 在上班
+
+@@ 我的一天 | Một ngày của tôi
+我在一家公司工作，每天早上七点半出门，坐公交车去公司，路上要四十分钟。
+上午我很忙，要打很多电话，还要写很多东西。中午，我经常和公司的朋友一起去公司旁边的饭馆吃饭。
+下午六点下班，我去超市买点儿菜，再回家做饭。晚上我喜欢在网上看电影，十一点睡觉。
+==
+Tôi làm ở một công ty, mỗi sáng bảy rưỡi ra khỏi nhà, đi xe buýt đến công ty, trên đường mất bốn mươi phút.
+Buổi sáng tôi rất bận, phải gọi nhiều cuộc điện thoại, còn phải viết rất nhiều thứ. Buổi trưa, tôi thường cùng bạn ở công ty đến quán cơm cạnh công ty ăn.
+Sáu giờ chiều tan làm, tôi đi siêu thị mua ít đồ ăn trước, rồi về nhà nấu cơm. Buổi tối tôi thích xem phim trên mạng, mười một giờ đi ngủ.
+?? 他怎么去公司？ | 坐公交车 | 坐地铁 | 打车 | 走路
+?? 中午他在哪儿吃饭？ | 公司旁边的饭馆 | 家里 | 公司里 | 超市
+?? 下班后他做什么？ | 去超市买菜 | 回家做饭 | 看电影 | 睡觉
+
+@@ 新同学 | Bạn học mới
+今天我们班来了一个新同学。她姓林，是从上海来的。她个子不高，眼睛很大，笑起来很好看。
+老师让她介绍一下自己。她说：“我叫林小雨，我的爱好是跳舞和唱歌。我希望大家都是我的好朋友。”
+下课后，很多同学都去跟她说话。我觉得她是一个很好的人。
+==
+Hôm nay lớp chúng tôi có một bạn mới. Bạn ấy họ Lâm, đến từ Thượng Hải. Bạn ấy không cao, mắt rất to, cười lên rất xinh.
+Cô giáo bảo bạn ấy giới thiệu bản thân. Bạn nói: “Mình tên là Lâm Tiểu Vũ, sở thích của mình là nhảy múa và ca hát. Mình mong mọi người đều là bạn tốt của mình.”
+Tan học, rất nhiều bạn đến nói chuyện với bạn ấy. Tôi thấy bạn ấy là một người rất tốt.
+?? 新同学姓什么？ | 林 | 王 | 李 | 张
+?? 新同学的爱好是什么？ | 跳舞和唱歌 | 画画儿 | 游泳 | 看书
+?? 她长得怎么样？ | 个子不高，眼睛很大 | 个子很高 | 眼睛很小 | 个子很高，眼睛很小
+
+@@ 坐火车回家 | Đi tàu về nhà
+我的家不在这儿，坐火车要五个小时。每个月我都坐火车回家一次。
+开始的时候我觉得坐火车很累，现在我很喜欢坐火车。在火车上，我可以看书、听歌，也可以跟旁边的人说话。
+上次回家的时候，我旁边坐着一位老奶奶，她给我吃了很多水果，还告诉我很多她小时候的事情。
+==
+Nhà tôi không ở đây, đi tàu hỏa mất năm tiếng. Tháng nào tôi cũng đi tàu về nhà một lần.
+Lúc đầu tôi thấy đi tàu rất mệt, bây giờ tôi rất thích đi tàu. Trên tàu, tôi có thể đọc sách, nghe nhạc, cũng có thể nói chuyện với người bên cạnh.
+Lần về nhà trước, bên cạnh tôi có một bà cụ ngồi, bà cho tôi ăn rất nhiều hoa quả, còn kể cho tôi nghe nhiều chuyện hồi nhỏ của bà.
+?? 坐火车回家要多长时间？ | 五个小时 | 两个小时 | 一天 | 十个小时
+?? 现在他觉得坐火车怎么样？ | 很喜欢 | 很累 | 很贵 | 没意思
+?? 老奶奶给他什么了？ | 很多水果 | 一本书 | 一张票 | 一杯茶
+
+@@ 下雪了 | Tuyết rơi
+我是越南人，在越南没有看见过雪。去年一月，我第一次来北京，那天下雪了。
+早上打开门，外边都是白色的，非常漂亮。我高兴得笑了起来，就给妈妈打电话，告诉她：“妈妈，北京下雪了！”
+虽然天气很冷，但是我在外边玩了两个小时。那是我最快乐的一天。
+==
+Tôi là người Việt Nam, ở Việt Nam chưa từng thấy tuyết. Tháng Một năm ngoái, lần đầu tôi đến Bắc Kinh, hôm đó tuyết rơi.
+Sáng mở cửa ra, bên ngoài toàn màu trắng, rất đẹp. Tôi vui đến bật cười, liền gọi điện cho mẹ, nói với mẹ: “Mẹ ơi, Bắc Kinh có tuyết rồi!”
+Tuy trời rất lạnh nhưng tôi ở ngoài chơi hai tiếng. Đó là ngày vui nhất của tôi.
+?? 他是哪国人？ | 越南人 | 中国人 | 美国人 | 北京人
+?? 他第一次看见雪的时候在哪儿？ | 北京 | 越南 | 上海 | 学校
+?? 他在外边玩了多长时间？ | 两个小时 | 半个小时 | 一天 | 一个小时
+
+@@ 找手机 | Tìm điện thoại
+今天下午，我想给朋友打电话，但是找不到我的手机了。书包里没有，桌子上也没有。
+我想：是不是忘在教室了？我就跑到教室，但是教室里已经没有人了。
+回到家，妈妈笑着说：“你的手机在你床上呢！”我早上起床的时候，手机就在床上，我忘了拿。
+==
+Chiều nay tôi muốn gọi điện cho bạn, nhưng không tìm thấy điện thoại đâu. Trong cặp không có, trên bàn cũng không có.
+Tôi nghĩ: có phải quên ở lớp rồi không? Tôi liền chạy đến lớp, nhưng trong lớp đã không còn ai.
+Về đến nhà, mẹ cười nói: “Điện thoại của con ở trên giường con đấy!” Sáng lúc dậy, điện thoại để ngay trên giường, tôi quên cầm theo.
+?? 他想用手机做什么？ | 给朋友打电话 | 上网 | 看电影 | 听歌
+?? 他到教室的时候，教室里怎么样？ | 已经没有人了 | 有很多人 | 老师在上课 | 门坏了
+?? 手机最后在哪儿？ | 他的床上 | 书包里 | 教室里 | 桌子上
+
+@@ 我的奶奶 | Bà nội tôi
+我的奶奶今年八十岁了，但是身体还很好。她每天早上六点起床，去外边跑步、跳舞。
+奶奶做的菜非常好吃，最好吃的是鱼。每个星期天，我们一家人都去奶奶家吃饭。
+奶奶还很喜欢学习新东西。去年，她开始学上网，现在她已经会在网上买东西了。
+==
+Bà nội tôi năm nay tám mươi tuổi, nhưng sức khỏe vẫn rất tốt. Mỗi sáng bà dậy lúc sáu giờ, ra ngoài chạy bộ, nhảy múa.
+Món bà nấu rất ngon, ngon nhất là cá. Chủ nhật nào cả nhà chúng tôi cũng đến nhà bà ăn cơm.
+Bà còn rất thích học cái mới. Năm ngoái bà bắt đầu học lên mạng, bây giờ bà đã biết mua đồ trên mạng rồi.
+?? 奶奶多大了？ | 八十岁 | 六十岁 | 七十岁 | 九十岁
+?? 奶奶做的什么菜最好吃？ | 鱼 | 饺子 | 面条儿 | 包子
+?? 奶奶去年开始做什么？ | 学上网 | 跳舞 | 跑步 | 做饭
+
+@@ 请朋友吃饭 | Mời bạn ăn cơm
+上个星期，我的好朋友小王帮我找到了一个新工作。我想谢谢他，就请他去一家很好的饭馆吃饭。
+那家饭馆的人很多，我们等了半个小时。我们点了鱼、肉和几个菜，还喝了一点儿绿茶。
+小王说那里的鱼是他吃过的最好吃的鱼。吃完饭，我要给钱，但是小王说他已经给了。
+==
+Tuần trước, bạn thân Tiểu Vương giúp tôi tìm được một công việc mới. Tôi muốn cảm ơn cậu ấy nên mời cậu ấy đến một quán ăn rất ngon.
+Quán đó rất đông người, chúng tôi đợi nửa tiếng. Chúng tôi gọi cá, thịt và mấy món rau, còn uống một chút trà xanh.
+Tiểu Vương nói cá ở đó là món cá ngon nhất cậu ấy từng ăn. Ăn xong, tôi định trả tiền, nhưng Tiểu Vương nói cậu ấy đã trả rồi.
+?? 他为什么请小王吃饭？ | 小王帮他找到了新工作 | 小王的生日 | 小王要去旅游 | 小王请过他
+?? 他们等了多长时间？ | 半个小时 | 一个小时 | 十分钟 | 两个小时
+?? 最后谁给的钱？ | 小王 | 他自己 | 他们一人一半 | 饭馆没要钱

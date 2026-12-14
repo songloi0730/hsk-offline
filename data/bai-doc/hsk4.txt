@@ -1,0 +1,354 @@
+@@ 安全生产 | Sản xuất an toàn
+在工厂里工作，安全永远是第一位的。每天上班以前，班长都会提醒大家检查自己的安全帽、手套和鞋子。
+很多事故的发生，并不是因为机器有问题，而是因为工人太马虎。比如，有的人觉得戴手套不方便，就把它脱下来；有的人为了节约时间，不按照规定的步骤操作。这些做法看起来只是小问题，可是一旦出了事故，后果往往非常严重。
+所以，公司每个月都会组织一次安全培训，让大家了解可能存在的危险，并学会遇到紧急情况时应该怎么做。只有每个人都重视安全，大家才能高高兴兴上班，平平安安回家。
+==
+Làm việc trong nhà máy, an toàn luôn đứng hàng đầu. Mỗi ngày trước khi vào ca, tổ trưởng đều nhắc mọi người kiểm tra mũ bảo hộ, găng tay và giày của mình.
+Nhiều tai nạn xảy ra không phải vì máy móc có vấn đề mà là vì công nhân quá cẩu thả. Ví dụ, có người thấy đeo găng tay bất tiện liền tháo ra; có người để tiết kiệm thời gian mà không thao tác theo các bước quy định. Những cách làm này trông chỉ là chuyện nhỏ, nhưng một khi xảy ra tai nạn thì hậu quả thường rất nghiêm trọng.
+Vì vậy, mỗi tháng công ty đều tổ chức một buổi đào tạo an toàn, giúp mọi người hiểu những nguy hiểm có thể tồn tại và học cách xử lý khi gặp tình huống khẩn cấp. Chỉ khi mỗi người đều coi trọng an toàn, mọi người mới có thể vui vẻ đi làm, bình an về nhà.
+
+@@ 网上购物 | Mua sắm trực tuyến
+现在，越来越多的人习惯在网上购物。在网上买东西不但节约时间，而且选择多，价格也往往比商店便宜。坐在家里，动动手指，几天以后东西就送到了门口。
+不过，网上购物也有一些缺点。因为看不到真正的商品，有时候收到的东西跟照片上的不一样，颜色或者大小不合适。另外，有些人一看到打折就忍不住买，结果买了很多根本用不上的东西。
+所以专家建议，网上购物前最好先看看别人的评价，并且想清楚自己是不是真的需要。这样既能省钱，又能买到满意的东西。
+==
+Ngày nay, ngày càng nhiều người quen mua sắm trên mạng. Mua đồ trên mạng không những tiết kiệm thời gian mà còn nhiều lựa chọn, giá cũng thường rẻ hơn cửa hàng. Ngồi ở nhà, động ngón tay vài cái, mấy hôm sau đồ đã được giao tới cửa.
+Tuy nhiên, mua sắm trực tuyến cũng có một số nhược điểm. Vì không nhìn thấy hàng thật, có lúc đồ nhận được không giống trong ảnh, màu sắc hoặc kích cỡ không phù hợp. Ngoài ra, có người hễ thấy giảm giá là không nhịn được mua, kết quả mua nhiều thứ hoàn toàn không dùng đến.
+Vì vậy chuyên gia khuyên, trước khi mua hàng trên mạng tốt nhất nên xem đánh giá của người khác, và nghĩ cho rõ mình có thật sự cần không. Như vậy vừa tiết kiệm tiền, vừa mua được đồ ưng ý.
+
+@@ 准时的重要性 | Tầm quan trọng của đúng giờ
+准时是一个人最基本的礼貌。不管是上班、开会还是和朋友见面，按时到达都说明你尊重别人的时间。
+我以前有一个同事，能力很强，但是总是迟到。刚开始大家还能理解他，时间长了，经理就不太放心把重要的工作交给他了。后来，公司选部门负责人的时候，大家都没有选他。
+其实，要做到准时并不难。只要提前准备好需要的东西，出门时给自己多留十分钟，就能减少很多麻烦。一个准时的人，往往更容易得到别人的信任。
+==
+Đúng giờ là phép lịch sự cơ bản nhất của một người. Dù là đi làm, họp hay gặp bạn bè, đến đúng giờ đều cho thấy bạn tôn trọng thời gian của người khác.
+Trước đây tôi có một đồng nghiệp, năng lực rất giỏi nhưng lúc nào cũng đi muộn. Lúc đầu mọi người còn thông cảm, lâu dần quản lý không yên tâm giao việc quan trọng cho anh ấy nữa. Về sau, khi công ty chọn người phụ trách bộ phận, mọi người đều không chọn anh ấy.
+Thật ra, đúng giờ không hề khó. Chỉ cần chuẩn bị sẵn đồ cần thiết, ra khỏi nhà để dư cho mình mười phút là có thể giảm rất nhiều phiền phức. Người đúng giờ thường dễ nhận được sự tin tưởng của người khác hơn.
+
+@@ 熊猫 | Gấu trúc
+大熊猫是中国特有的动物，它们主要生活在四川、陕西等地的高山上。大熊猫身体胖胖的，有黑白两种颜色，眼睛周围是黑色的，看起来就像戴着一副墨镜，所以很受人们的欢迎。
+大熊猫最爱吃竹子，一只成年熊猫每天要花十几个小时吃东西，吃掉的竹子能有十几公斤。吃饱以后，它们最喜欢做的事情就是睡觉。
+由于数量很少，大熊猫曾经面临很大的危险。经过多年的保护，现在野生大熊猫的数量已经有了明显的增加。
+==
+Gấu trúc lớn là loài động vật chỉ có ở Trung Quốc, chủ yếu sống trên vùng núi cao ở Tứ Xuyên, Thiểm Tây… Gấu trúc mập mạp, có hai màu đen trắng, quanh mắt màu đen, trông như đang đeo một cặp kính râm, nên rất được mọi người yêu thích.
+Gấu trúc thích ăn tre nhất, một con gấu trúc trưởng thành mỗi ngày dành hơn mười tiếng để ăn, lượng tre ăn có thể tới hơn mười cân. Ăn no xong, việc chúng thích làm nhất là ngủ.
+Do số lượng rất ít, gấu trúc từng đối mặt với nguy cơ lớn. Sau nhiều năm bảo vệ, hiện nay số lượng gấu trúc hoang dã đã tăng lên rõ rệt.
+
+@@ 我的第一份工作 | Công việc đầu tiên của tôi
+我的第一份工作是在一家电子工厂当操作员。刚去的时候，我对什么都很好奇，也很紧张，怕自己做错。
+带我的师傅是一位四十多岁的大姐，她工作非常仔细。她告诉我，做产品检查时不能只看速度，更要保证质量。每检查完一个，都要认真记录结果。
+有一次，我发现一批产品的颜色有点儿不对，就马上告诉了她。她检查以后，表扬我观察得很仔细，及时避免了一次大问题。那件事以后，我对自己的工作更有信心了。
+==
+Công việc đầu tiên của tôi là làm công nhân vận hành ở một nhà máy điện tử. Lúc mới đến, cái gì tôi cũng thấy tò mò, cũng rất căng thẳng, sợ mình làm sai.
+Người kèm tôi là một chị hơn bốn mươi tuổi, làm việc vô cùng tỉ mỉ. Chị bảo tôi khi kiểm tra sản phẩm không được chỉ nhìn tốc độ, càng phải đảm bảo chất lượng. Kiểm tra xong mỗi cái đều phải ghi chép kết quả cẩn thận.
+Có lần, tôi phát hiện màu sắc của một lô sản phẩm hơi không đúng, liền báo ngay cho chị. Chị kiểm tra xong khen tôi quan sát rất kỹ, đã kịp thời tránh được một sự cố lớn. Sau chuyện đó, tôi tự tin hơn vào công việc của mình.
+
+@@ 睡眠与健康 | Giấc ngủ và sức khỏe
+很多年轻人有晚睡的习惯，晚上十二点以后还在玩手机。他们觉得少睡一两个小时没什么关系，第二天多喝杯咖啡就行了。
+其实，长期睡眠不足对身体的影响很大。它不仅会让人白天没精神，工作时容易出错，还可能引起头疼、发胖等问题。研究发现，成年人每天最好睡七到八个小时。
+想要睡个好觉，睡前一个小时最好不要看手机，可以洗个热水澡或者听听轻音乐。另外，每天按时睡觉、按时起床，也能帮助我们养成良好的睡眠习惯。
+==
+Nhiều người trẻ có thói quen ngủ muộn, 12 giờ đêm vẫn còn chơi điện thoại. Họ nghĩ ngủ ít đi một hai tiếng chẳng sao, hôm sau uống thêm cốc cà phê là được.
+Thực ra, thiếu ngủ trong thời gian dài ảnh hưởng rất lớn đến cơ thể. Nó không chỉ khiến ban ngày uể oải, làm việc dễ sai sót mà còn có thể gây ra đau đầu, tăng cân… Nghiên cứu phát hiện người trưởng thành mỗi ngày tốt nhất nên ngủ từ bảy đến tám tiếng.
+Muốn ngủ ngon, một tiếng trước khi ngủ tốt nhất đừng xem điện thoại, có thể tắm nước nóng hoặc nghe nhạc nhẹ. Ngoài ra, ngày nào cũng đi ngủ đúng giờ, dậy đúng giờ cũng giúp chúng ta hình thành thói quen ngủ tốt.
+
+@@ 学外语的方法 | Phương pháp học ngoại ngữ
+学习外语的方法有很多，但是最重要的是坚持。有的人刚开始学的时候很有热情，可是过了一两个月就放弃了。
+我学汉语的时候，给自己定了一个简单的计划：每天记十个生词，听半个小时录音，再找机会跟中国同事聊几句。刚开始我说得不好，常常说错，但是同事们都很耐心，还会帮我改正。
+慢慢地，我发现自己能听懂的内容越来越多了。我觉得学语言就像跑步，速度慢一点儿没关系，重要的是不要停下来。
+==
+Có rất nhiều phương pháp học ngoại ngữ, nhưng quan trọng nhất là kiên trì. Có người lúc mới học rất nhiệt tình, nhưng một hai tháng sau là bỏ cuộc.
+Khi học tiếng Trung, tôi đặt cho mình một kế hoạch đơn giản: mỗi ngày nhớ mười từ mới, nghe nửa tiếng file ghi âm, rồi tìm cơ hội nói chuyện vài câu với đồng nghiệp Trung Quốc. Lúc đầu tôi nói không tốt, thường nói sai, nhưng đồng nghiệp đều rất kiên nhẫn, còn giúp tôi sửa.
+Dần dần, tôi phát hiện nội dung mình nghe hiểu được ngày càng nhiều. Tôi thấy học ngôn ngữ giống như chạy bộ, chậm một chút không sao, quan trọng là đừng dừng lại.
+
+@@ 共享单车 | Xe đạp công cộng
+这几年，在中国的很多城市，街上到处都能看到共享单车。人们只要用手机扫一下，就可以把车骑走，到了目的地再把车停好、锁上就可以了。
+共享单车给人们的生活带来了很大的方便。比如从地铁站到公司有一两公里，走路太远，坐出租车又太贵，骑共享单车就正合适。而且骑车既环保，又能锻炼身体。
+但是，也有一些人不遵守规定，把车随便停在路中间，影响了交通。所以，城市管理部门划出了专门的停车区域，希望大家共同保护这种方便的交通工具。
+==
+Mấy năm nay, ở nhiều thành phố Trung Quốc, trên phố đâu đâu cũng thấy xe đạp công cộng. Người ta chỉ cần quét mã bằng điện thoại là có thể đạp xe đi, đến nơi thì dựng xe gọn, khóa lại là xong.
+Xe đạp công cộng mang lại sự tiện lợi rất lớn cho đời sống. Ví dụ từ ga tàu điện ngầm đến công ty khoảng một hai cây số, đi bộ thì xa, đi taxi lại đắt, đạp xe công cộng là vừa hợp. Hơn nữa đạp xe vừa bảo vệ môi trường, vừa rèn luyện sức khỏe.
+Nhưng cũng có người không tuân thủ quy định, để xe tùy tiện giữa đường, ảnh hưởng giao thông. Vì vậy cơ quan quản lý thành phố đã vạch ra khu vực đỗ xe riêng, mong mọi người cùng bảo vệ phương tiện giao thông tiện lợi này.
+
+@@ 一封感谢信 | Một bức thư cảm ơn
+上个星期，我们部门收到了一封感谢信。信是一位客户写来的，他说上个月他们的机器突然出了故障，生产线停了下来，情况非常着急。
+接到电话以后，我们的技术员小刘马上带着工具赶了过去。他从下午一直修到晚上十点，终于找到了问题的原因，让机器重新运转起来。客户在信里说，小刘不仅技术好，而且态度特别认真，给他们留下了很深的印象。
+经理在会上读了这封信，并表扬了小刘。他说，客户的满意就是对我们工作最好的肯定。
+==
+Tuần trước, bộ phận chúng tôi nhận được một bức thư cảm ơn. Thư do một khách hàng gửi, ông ấy nói tháng trước máy của họ đột nhiên bị hỏng, dây chuyền sản xuất phải dừng lại, tình hình rất gấp.
+Nhận được điện thoại, kỹ thuật viên Tiểu Lưu của chúng tôi lập tức mang dụng cụ chạy tới. Cậu ấy sửa từ chiều đến tận 10 giờ tối, cuối cùng tìm ra nguyên nhân sự cố, giúp máy chạy trở lại. Khách hàng viết trong thư rằng Tiểu Lưu không những giỏi kỹ thuật mà thái độ còn đặc biệt nghiêm túc, để lại cho họ ấn tượng rất sâu sắc.
+Quản lý đọc bức thư này trong cuộc họp và khen ngợi Tiểu Lưu. Ông nói sự hài lòng của khách hàng chính là sự khẳng định tốt nhất cho công việc của chúng ta.
+
+@@ 节约用水 | Tiết kiệm nước
+水是生命之源，没有水，人和动物都不能生存。虽然地球表面大部分都是水，但是人们能直接使用的淡水其实非常少。
+在生活中，我们常常会不注意浪费水。比如，刷牙的时候一直开着水龙头，洗澡的时间太长，或者发现水管漏水也不及时修理。这些看起来都是小事，可是一年下来，浪费的水数量是非常惊人的。
+其实，节约用水很简单：刷牙时关上水龙头，用洗菜的水来浇花，洗衣服时等衣服多了再一起洗。只要每个人都做一点儿，就能节约大量的水。
+==
+Nước là nguồn sống, không có nước thì con người và động vật đều không thể tồn tại. Tuy phần lớn bề mặt Trái Đất là nước nhưng lượng nước ngọt con người có thể dùng trực tiếp thật ra rất ít.
+Trong cuộc sống, chúng ta thường vô ý lãng phí nước. Ví dụ, lúc đánh răng cứ mở vòi nước, tắm quá lâu, hoặc phát hiện ống nước rò rỉ cũng không sửa kịp thời. Những việc này trông đều nhỏ, nhưng tính cả năm, lượng nước lãng phí rất đáng kinh ngạc.
+Thật ra tiết kiệm nước rất đơn giản: đánh răng thì khóa vòi, dùng nước rửa rau để tưới hoa, giặt quần áo thì đợi nhiều đồ rồi giặt một lần. Chỉ cần mỗi người làm một chút là có thể tiết kiệm được rất nhiều nước.
+
+@@ 爷爷的收音机 | Chiếc đài của ông nội
+爷爷有一台旧收音机，已经用了三十多年了。虽然现在家里有电视、有电脑，手机上也能听新闻，但是爷爷每天早上还是习惯打开这台收音机。
+有一次，收音机坏了，没有声音。我说给他买一台新的，他却怎么也不同意。后来，我只好拿着它跑了好几家修理店，终于找到了一位老师傅把它修好了。
+爷爷拿到收音机的时候，高兴得像个孩子。他告诉我，这台收音机是奶奶当年送给他的礼物。那一刻我才明白，对爷爷来说，它不只是一台收音机，更是一段珍贵的回忆。
+==
+Ông nội có một chiếc đài cũ, đã dùng hơn ba mươi năm. Tuy giờ nhà có tivi, có máy tính, trên điện thoại cũng nghe được tin tức, nhưng sáng nào ông vẫn quen bật chiếc đài này.
+Có lần đài bị hỏng, không có tiếng. Tôi bảo mua cho ông cái mới, ông lại nhất quyết không đồng ý. Sau đó tôi đành mang nó chạy mấy tiệm sửa chữa, cuối cùng tìm được một bác thợ già sửa xong.
+Lúc cầm lại chiếc đài, ông vui như một đứa trẻ. Ông kể với tôi chiếc đài này là món quà bà nội tặng ông năm đó. Khoảnh khắc ấy tôi mới hiểu, với ông, nó không chỉ là một chiếc đài, mà còn là một kỷ niệm quý giá.
+
+@@ 怎样开好一个会 | Làm thế nào để họp hiệu quả
+很多人觉得开会浪费时间，因为有的会议开了两三个小时，最后什么问题也没解决。那么，怎样才能开好一个会呢？
+首先，开会以前要明确会议的目的，并提前把材料发给参加的人，让大家有时间准备。其次，会议中要控制时间，每个人发言要简单、清楚，不要说跟主题无关的话。最后，会议结束前一定要总结一下：决定了什么事，由谁负责，什么时候完成。
+如果每次开会都能做到这几点，会议的效率一定会大大提高。
+==
+Nhiều người cho rằng họp là lãng phí thời gian, vì có cuộc họp kéo dài hai ba tiếng mà cuối cùng chẳng giải quyết được vấn đề gì. Vậy làm thế nào để họp hiệu quả?
+Đầu tiên, trước khi họp phải xác định rõ mục đích cuộc họp, và gửi trước tài liệu cho người tham dự để mọi người có thời gian chuẩn bị. Tiếp theo, trong cuộc họp phải kiểm soát thời gian, mỗi người phát biểu ngắn gọn, rõ ràng, đừng nói những điều không liên quan đến chủ đề. Cuối cùng, trước khi kết thúc nhất định phải tổng kết: đã quyết định việc gì, ai phụ trách, khi nào hoàn thành.
+Nếu cuộc họp nào cũng làm được những điểm này, hiệu quả họp chắc chắn sẽ nâng cao rất nhiều.
+
+@@ 环境保护从我做起 | Bảo vệ môi trường bắt đầu từ tôi
+随着经济的发展，环境污染的问题越来越严重。空气质量下降，河水变脏，很多城市的垃圾也越来越多。
+保护环境不只是政府的责任，也和我们每个人的生活习惯有关系。比如，出门尽量坐公共汽车或者骑自行车；购物时自己带购物袋，少用塑料袋；把垃圾按照规定分类后再扔。
+这些事情看起来很小，但如果每个人都能坚持去做，我们的环境就会变得越来越好。保护环境，应该从我做起，从现在做起。
+==
+Cùng với sự phát triển kinh tế, vấn đề ô nhiễm môi trường ngày càng nghiêm trọng. Chất lượng không khí giảm sút, nước sông bẩn đi, rác ở nhiều thành phố cũng ngày càng nhiều.
+Bảo vệ môi trường không chỉ là trách nhiệm của chính phủ mà còn liên quan đến thói quen sống của mỗi chúng ta. Ví dụ, ra ngoài cố gắng đi xe buýt hoặc đạp xe; mua sắm tự mang túi, dùng ít túi nilon; phân loại rác theo quy định rồi mới vứt.
+Những việc này trông rất nhỏ, nhưng nếu mỗi người đều kiên trì làm thì môi trường của chúng ta sẽ ngày càng tốt đẹp. Bảo vệ môi trường nên bắt đầu từ bản thân, bắt đầu từ bây giờ.
+
+@@ 一次误会 | Một lần hiểu lầm
+有一天，我在食堂吃饭的时候，听见两个同事在说"老板要换人了"。我心里一下子紧张起来，以为自己要被换掉了，因为那个星期我刚做错了一件事。
+那天下午，我工作的时候一直心不在焉。下班前，我终于忍不住去问了组长。组长听了以后哈哈大笑，说："不是要换你，是食堂要换一个新厨师，因为大家都说饭菜太咸了。"
+原来是一场误会！这件事让我明白了，听到什么消息以前，最好先弄清楚，不要自己吓自己。
+==
+Một hôm, lúc ăn cơm ở nhà ăn, tôi nghe thấy hai đồng nghiệp nói "ông chủ sắp thay người". Trong lòng tôi lập tức căng thẳng, tưởng mình sắp bị thay, vì tuần đó tôi vừa làm sai một việc.
+Chiều hôm đó, lúc làm việc tôi cứ để tâm đi đâu. Trước giờ tan ca, cuối cùng tôi không nhịn được đi hỏi tổ trưởng. Tổ trưởng nghe xong cười ha hả: "Không phải thay cậu, là nhà ăn sắp đổi đầu bếp mới, vì ai cũng chê thức ăn mặn quá."
+Hóa ra là một sự hiểu lầm! Chuyện này giúp tôi hiểu rằng, nghe được tin gì thì tốt nhất nên làm rõ trước, đừng tự mình dọa mình.
+
+@@ 中国的高铁 | Tàu cao tốc Trung Quốc
+这些年，中国的高速铁路发展得非常快，现在高铁已经连接了大部分大城市。高铁的速度一般在每小时三百公里左右，从北京到上海一千多公里，只需要四个多小时。
+跟坐飞机相比，坐高铁有很多好处：火车站一般在城市里，交通比较方便；上车前检查的时间短；而且很少因为天气原因推迟。车上的座位也很舒服，乘客可以看书、上网，或者欣赏窗外的风景。
+高铁改变了很多人的生活方式。现在，有不少人周末坐高铁去另一个城市旅游，当天就能回来。
+==
+Mấy năm nay, đường sắt cao tốc của Trung Quốc phát triển rất nhanh, hiện tàu cao tốc đã kết nối phần lớn các thành phố lớn. Tốc độ tàu cao tốc thường khoảng 300 km/h, từ Bắc Kinh đến Thượng Hải hơn 1.000 km chỉ mất hơn bốn tiếng.
+So với đi máy bay, đi tàu cao tốc có nhiều điểm lợi: ga tàu thường ở trong thành phố, đi lại khá tiện; thời gian kiểm tra trước khi lên tàu ngắn; hơn nữa hiếm khi bị hoãn vì thời tiết. Ghế trên tàu cũng rất thoải mái, hành khách có thể đọc sách, lên mạng hoặc ngắm phong cảnh ngoài cửa sổ.
+Tàu cao tốc đã thay đổi cách sống của nhiều người. Bây giờ, không ít người cuối tuần đi tàu cao tốc đến thành phố khác du lịch, trong ngày là về được.
+
+@@ 积极的态度 | Thái độ tích cực
+两个人同时看到桌子上有半杯水。一个人说："真可惜，只剩下半杯了。"另一个人却说："太好了，还有半杯呢！"同样的事情，不同的态度，会带来完全不同的心情。
+在工作和生活中，我们难免会遇到各种困难。有的人一遇到困难就抱怨，觉得自己运气不好；而有的人会把困难看成是一次学习的机会，积极地想办法解决。
+心理学家发现，态度积极的人一般压力更小，身体更健康，和别人的关系也更好。所以，当你遇到问题的时候，不妨换个角度想一想。
+==
+Hai người cùng nhìn thấy trên bàn có nửa cốc nước. Một người nói: "Tiếc thật, chỉ còn nửa cốc." Người kia lại nói: "Tuyệt quá, vẫn còn nửa cốc!" Cùng một sự việc, thái độ khác nhau sẽ mang lại tâm trạng hoàn toàn khác nhau.
+Trong công việc và cuộc sống, chúng ta khó tránh khỏi gặp đủ loại khó khăn. Có người hễ gặp khó khăn là than phiền, cho rằng mình xui xẻo; còn có người lại coi khó khăn là một cơ hội học hỏi, tích cực tìm cách giải quyết.
+Các nhà tâm lý học phát hiện người có thái độ tích cực thường ít áp lực hơn, khỏe mạnh hơn, quan hệ với người khác cũng tốt hơn. Vì vậy khi gặp vấn đề, bạn không ngại thử đổi góc nhìn mà nghĩ xem.
+
+@@ 越南的咖啡 | Cà phê Việt Nam
+越南是世界上重要的咖啡生产国之一。在越南，喝咖啡不仅是一种习惯，更是一种生活方式。早上，街边的小咖啡馆里总是坐满了人，大家一边喝咖啡，一边聊天、看报纸。
+越南咖啡的味道比较浓，人们常常在里面加上甜甜的炼乳，做成"奶咖啡"。夏天，很多人喜欢喝加冰的咖啡。近几年，"鸡蛋咖啡"和"椰子咖啡"也很受外国游客的欢迎。
+很多中国朋友来越南旅游以后，都会买几包越南咖啡带回去送给家人和朋友。
+==
+Việt Nam là một trong những nước sản xuất cà phê quan trọng trên thế giới. Ở Việt Nam, uống cà phê không chỉ là một thói quen mà còn là một lối sống. Buổi sáng, các quán cà phê nhỏ bên đường lúc nào cũng kín người, mọi người vừa uống cà phê vừa trò chuyện, đọc báo.
+Cà phê Việt Nam có vị khá đậm, người ta thường cho thêm sữa đặc ngọt vào, làm thành "cà phê sữa". Mùa hè, nhiều người thích uống cà phê đá. Mấy năm gần đây, "cà phê trứng" và "cà phê dừa" cũng rất được du khách nước ngoài yêu thích.
+Nhiều bạn Trung Quốc sau khi du lịch Việt Nam đều mua vài gói cà phê Việt Nam mang về tặng gia đình và bạn bè.
+
+@@ 加班 | Tăng ca
+最近订单多，我们车间每天都要加班两个小时。刚开始的时候，大家都很愿意加班，因为可以多挣一些钱。
+可是连续加班了一个月以后，很多人都觉得累了。有的人上班的时候没有精神，有的人还因为太累出了小错误。班长发现了这个问题，就向经理反映了情况。
+经理听了以后，决定重新安排工作时间：每个人每周最多加班三天，其他时间按时下班休息。这样一来，大家的精神好多了，生产效率反而提高了。
+==
+Dạo này đơn hàng nhiều, phân xưởng chúng tôi ngày nào cũng phải tăng ca hai tiếng. Lúc đầu mọi người đều rất sẵn lòng tăng ca vì có thể kiếm thêm tiền.
+Nhưng sau một tháng tăng ca liên tục, nhiều người thấy mệt. Có người lúc làm việc uể oải, có người còn vì quá mệt mà mắc lỗi nhỏ. Tổ trưởng phát hiện ra vấn đề này liền báo cáo tình hình với quản lý.
+Quản lý nghe xong quyết định sắp xếp lại thời gian làm việc: mỗi người mỗi tuần tăng ca tối đa ba ngày, thời gian còn lại tan ca đúng giờ để nghỉ ngơi. Như vậy, tinh thần mọi người tốt hơn nhiều, năng suất sản xuất ngược lại còn tăng lên.
+
+@@ 小狗回家 | Chú chó về nhà
+邻居家养了一只小狗，叫"豆豆"。有一天，豆豆跟着主人去公园散步，因为人太多，它不小心跟主人走散了。
+邻居一家人非常着急，找了一个晚上也没有找到。第二天，他们在附近贴了很多寻狗启事，还在网上发了豆豆的照片。
+没想到，第三天早上，邻居一开门，就看见豆豆坐在门口，身上很脏，但是不停地摇着尾巴。原来它自己找到了回家的路！大家都说，狗真是一种聪明又忠诚的动物。
+==
+Nhà hàng xóm nuôi một chú chó nhỏ tên là "Đậu Đậu". Một hôm, Đậu Đậu theo chủ đi dạo công viên, vì quá đông người nên nó vô ý lạc mất chủ.
+Cả nhà hàng xóm vô cùng sốt ruột, tìm cả một buổi tối mà không thấy. Hôm sau, họ dán rất nhiều tờ thông báo tìm chó ở gần đó, còn đăng ảnh Đậu Đậu lên mạng.
+Không ngờ, sáng ngày thứ ba, hàng xóm vừa mở cửa đã thấy Đậu Đậu ngồi trước cửa, người bẩn thỉu nhưng không ngừng vẫy đuôi. Hóa ra nó tự tìm được đường về nhà! Mọi người đều nói chó đúng là loài động vật vừa thông minh vừa trung thành.
+
+@@ 手机改变了生活 | Điện thoại thay đổi cuộc sống
+二十年前，手机只能用来打电话和发短信。可是现在，手机几乎可以做所有的事情：看新闻、买东西、付钱、叫出租车、上课，甚至还能看病。
+手机确实给我们带来了很多方便，但是也带来了一些问题。很多人一有时间就低头看手机，和家人、朋友面对面交流的时间越来越少了。还有不少孩子因为长时间玩手机，眼睛近视了。
+所以，我们应该学会合理地使用手机。比如，吃饭的时候把手机放在一边，睡觉前一个小时不看手机，多花点儿时间陪陪家人。
+==
+Hai mươi năm trước, điện thoại chỉ dùng để gọi điện và nhắn tin. Nhưng bây giờ, điện thoại gần như làm được mọi việc: đọc tin tức, mua đồ, trả tiền, gọi taxi, học trực tuyến, thậm chí còn khám bệnh được.
+Điện thoại đúng là mang lại cho chúng ta nhiều tiện lợi, nhưng cũng kéo theo một số vấn đề. Nhiều người hễ có thời gian là cúi đầu xem điện thoại, thời gian trò chuyện trực tiếp với gia đình, bạn bè ngày càng ít đi. Còn không ít trẻ em vì chơi điện thoại quá lâu mà bị cận thị.
+Vì vậy, chúng ta nên học cách dùng điện thoại hợp lý. Ví dụ, lúc ăn cơm để điện thoại sang một bên, một tiếng trước khi ngủ không xem điện thoại, dành nhiều thời gian hơn ở bên gia đình.
+
+@@ 京剧 | Kinh kịch
+京剧是中国最有名的传统艺术之一，已经有两百多年的历史了。京剧把唱歌、表演、武术等结合在一起，内容大多是历史故事。
+京剧演员的脸上常常画着不同颜色的图案，这叫"脸谱"。不同的颜色代表不同的性格：比如红色表示忠诚勇敢，白色往往表示这个人比较狡猾。观众一看脸谱，就能大概知道这个角色是好人还是坏人。
+虽然现在很多年轻人更喜欢流行音乐，但是京剧仍然被看作中国文化的代表，很多外国人也对它很感兴趣。
+==
+Kinh kịch là một trong những loại hình nghệ thuật truyền thống nổi tiếng nhất của Trung Quốc, đã có lịch sử hơn hai trăm năm. Kinh kịch kết hợp ca hát, biểu diễn, võ thuật… với nhau, nội dung phần lớn là các câu chuyện lịch sử.
+Trên mặt diễn viên kinh kịch thường vẽ các hoa văn với màu sắc khác nhau, gọi là "mặt nạ vẽ". Màu khác nhau đại diện cho tính cách khác nhau: ví dụ màu đỏ thể hiện trung thành dũng cảm, màu trắng thường cho thấy người đó khá xảo quyệt. Khán giả nhìn mặt nạ vẽ là có thể biết sơ bộ nhân vật là người tốt hay kẻ xấu.
+Tuy bây giờ nhiều người trẻ thích nhạc pop hơn, nhưng kinh kịch vẫn được coi là đại diện của văn hóa Trung Quốc, nhiều người nước ngoài cũng rất hứng thú với nó.
+
+@@ 申请休假 | Xin nghỉ phép
+按照公司规定，员工每年有十天带薪年假。如果想休假，需要至少提前一个星期在系统里提交申请，并说明休假的时间和原因。
+申请提交以后，先由组长审批，然后再交给部门经理。经理会根据生产安排决定是否同意。如果那段时间订单特别多，经理可能会建议员工换一个时间。
+另外，休假前，员工还要把手上的工作交给同事，并告诉他们需要注意的问题，这样才不会影响正常的工作。
+==
+Theo quy định của công ty, nhân viên mỗi năm có mười ngày phép năm có lương. Nếu muốn nghỉ phép, cần nộp đơn trên hệ thống trước ít nhất một tuần, ghi rõ thời gian và lý do nghỉ.
+Sau khi nộp đơn, tổ trưởng duyệt trước, rồi chuyển lên quản lý bộ phận. Quản lý sẽ căn cứ vào kế hoạch sản xuất để quyết định có đồng ý hay không. Nếu thời gian đó đơn hàng đặc biệt nhiều, quản lý có thể đề nghị nhân viên đổi thời gian khác.
+Ngoài ra, trước khi nghỉ, nhân viên còn phải bàn giao công việc đang làm cho đồng nghiệp và dặn họ những điều cần chú ý, như vậy mới không ảnh hưởng đến công việc bình thường.
+
+@@ 失败是成功之母 | Thất bại là mẹ thành công
+爱迪生是世界上有名的发明家。为了发明电灯，他试验了一千多种材料，失败了很多很多次。
+有人问他："你失败了这么多次，难道不觉得失望吗？"爱迪生回答："我并没有失败，我只是发现了一千多种不能用来做灯丝的材料。"正是因为有这样的态度，他最后终于成功了。
+在生活中，每个人都会遇到失败。失败并不可怕，可怕的是失败以后就放弃。只要我们能从失败中总结经验，继续努力，就一定会离成功越来越近。
+==
+Edison là nhà phát minh nổi tiếng thế giới. Để phát minh ra bóng đèn điện, ông đã thử nghiệm hơn một nghìn loại vật liệu, thất bại rất rất nhiều lần.
+Có người hỏi ông: "Ông thất bại nhiều lần như vậy, lẽ nào không thấy thất vọng sao?" Edison trả lời: "Tôi không hề thất bại, tôi chỉ phát hiện ra hơn một nghìn loại vật liệu không thể dùng làm dây tóc bóng đèn." Chính nhờ thái độ như vậy mà cuối cùng ông đã thành công.
+Trong cuộc sống, ai cũng sẽ gặp thất bại. Thất bại không đáng sợ, đáng sợ là thất bại rồi bỏ cuộc. Chỉ cần chúng ta biết rút kinh nghiệm từ thất bại, tiếp tục cố gắng thì nhất định sẽ ngày càng gần thành công hơn.
+
+@@ 租房子 | Thuê nhà
+来到新的城市工作，第一件事就是找房子。租房子的时候，要考虑的问题很多：房租贵不贵，离公司远不远，周围交通方不方便，附近有没有超市和医院。
+我第一次租房子的时候没有经验，只看了一次就交了押金。搬进去以后才发现，房子的窗户关不严，晚上外面的声音很吵，而且热水器也经常出问题。
+后来，我总结了几条经验：看房最好白天、晚上各看一次；签合同前要把家具、电器都检查一遍；有问题要写在合同里。这样就能少走很多弯路。
+==
+Đến thành phố mới làm việc, việc đầu tiên là tìm nhà. Khi thuê nhà, có nhiều vấn đề cần cân nhắc: tiền thuê có đắt không, cách công ty có xa không, giao thông xung quanh có tiện không, gần đó có siêu thị và bệnh viện không.
+Lần đầu thuê nhà tôi không có kinh nghiệm, chỉ xem một lần đã đóng tiền cọc. Dọn vào rồi mới phát hiện cửa sổ đóng không kín, buổi tối bên ngoài rất ồn, mà máy nước nóng cũng hay trục trặc.
+Sau đó, tôi rút ra mấy kinh nghiệm: xem nhà tốt nhất là xem cả ban ngày lẫn buổi tối; trước khi ký hợp đồng phải kiểm tra hết đồ đạc, đồ điện; có vấn đề thì phải ghi vào hợp đồng. Như vậy sẽ tránh được nhiều đường vòng.
+
+@@ 运动的好处 | Lợi ích của vận động
+现代人的工作压力越来越大，很多人每天坐在办公室里，一坐就是八九个小时，几乎没有时间运动。
+运动对身体的好处是大家都知道的：它能增强抵抗力，减少生病的机会，还能帮助控制体重。其实，运动对心理健康也有很大的帮助。研究表明，人在运动的时候，大脑会让人产生愉快的感觉，所以运动后心情往往会变好。
+运动不一定要去健身房，也不一定要花很多钱。每天快走半个小时、爬楼梯，或者下班后跟朋友打打球，都是很好的选择。重要的是找到自己喜欢的运动，并坚持下去。
+==
+Áp lực công việc của người hiện đại ngày càng lớn, nhiều người mỗi ngày ngồi trong văn phòng, ngồi một mạch tám chín tiếng, gần như không có thời gian vận động.
+Lợi ích của vận động với cơ thể thì ai cũng biết: nó giúp tăng sức đề kháng, giảm nguy cơ ốm bệnh, còn giúp kiểm soát cân nặng. Thật ra vận động cũng giúp ích rất nhiều cho sức khỏe tinh thần. Nghiên cứu cho thấy khi vận động, não bộ khiến con người có cảm giác vui vẻ, nên sau khi vận động tâm trạng thường tốt lên.
+Vận động không nhất thiết phải đến phòng gym, cũng không nhất thiết phải tốn nhiều tiền. Mỗi ngày đi bộ nhanh nửa tiếng, leo cầu thang, hoặc tan làm chơi bóng với bạn bè đều là lựa chọn rất tốt. Quan trọng là tìm được môn mình thích và kiên trì theo đuổi.
+
+@@ 排队 | Xếp hàng
+在食堂吃饭、在车站买票、在医院看病，我们几乎每天都要排队。排队看起来是一件小事，却能反映出一个人的素质。
+我刚到工厂的时候，发现食堂打饭的时候很乱。有的人插队，有的人帮朋友占位置，排在后面的人常常要等很长时间，大家心里都不舒服，有时候还会因此吵架。
+后来，食堂在地上画了线，还安排了一名工作人员维持秩序。开始的时候还有人不习惯，可是过了一段时间，大家都自觉地按顺序排队了。让人没想到的是，打饭的速度反而比以前快了。
+这件事让我明白了一个道理：规则不是为了限制我们，而是为了让每个人都能得到公平的对待。如果每个人都只想着自己方便，最后谁都不方便。
+其实，工作中也有很多"排队"的规则，比如设备按顺序检修、产品按顺序检验。只有大家都遵守规则，工作才能有条不紊地进行。
+==
+Ăn cơm ở nhà ăn, mua vé ở bến xe, khám bệnh ở bệnh viện, gần như ngày nào chúng ta cũng phải xếp hàng. Xếp hàng trông có vẻ là chuyện nhỏ, nhưng lại phản ánh được tố chất của một người.
+Hồi tôi mới đến nhà máy, tôi thấy lúc lấy cơm ở nhà ăn rất lộn xộn. Có người chen ngang, có người giữ chỗ cho bạn, người xếp phía sau thường phải đợi rất lâu, trong lòng ai cũng khó chịu, có khi còn vì thế mà cãi nhau.
+Sau đó, nhà ăn kẻ vạch trên sàn, còn bố trí một nhân viên giữ trật tự. Ban đầu vẫn có người không quen, nhưng qua một thời gian, mọi người đều tự giác xếp hàng theo thứ tự. Điều không ngờ là tốc độ lấy cơm lại nhanh hơn trước.
+Việc này giúp tôi hiểu ra một đạo lý: quy tắc không phải để hạn chế chúng ta, mà là để mỗi người đều được đối xử công bằng. Nếu ai cũng chỉ nghĩ cho mình tiện, cuối cùng chẳng ai tiện cả.
+Thật ra trong công việc cũng có nhiều quy tắc "xếp hàng", như thiết bị được kiểm tu theo thứ tự, sản phẩm được kiểm nghiệm theo thứ tự. Chỉ khi mọi người đều tuân thủ quy tắc, công việc mới diễn ra ngăn nắp, trôi chảy.
+
+@@ 一次消防演习 | Một buổi diễn tập phòng cháy
+上个星期三下午，我们正在车间里工作，突然听到了一阵响亮的警报声。班长马上大声说："大家不要慌，按照平时说的路线走！"
+原来，这是公司组织的一次消防演习。我们放下手里的工作，关掉机器，用湿毛巾捂住鼻子和嘴，弯着腰，沿着地上绿色的箭头，很快走到了楼外的空地上。
+到了集合地点以后，每个班长都开始点名。安全部的经理拿着表，记录下了每个车间用的时间。我们车间只用了三分钟，是全厂最快的。
+接下来，消防员给我们表演了怎样使用灭火器。他说，使用灭火器要记住四个字："提、拔、握、压"。然后，他还请几个员工上去亲自试了一试。
+演习结束的时候，经理说："火灾发生的时候，最重要的是保持冷静。平时多练习，真遇到危险的时候才不会乱。"我觉得这次演习非常有用，以后我还要多注意身边的安全出口在哪儿。
+==
+Chiều thứ Tư tuần trước, chúng tôi đang làm việc trong phân xưởng thì bỗng nghe thấy một hồi chuông báo động vang dội. Tổ trưởng lập tức nói to: "Mọi người đừng hoảng, đi theo lộ trình như đã dặn ngày thường!"
+Hóa ra đây là buổi diễn tập phòng cháy chữa cháy do công ty tổ chức. Chúng tôi bỏ việc đang làm, tắt máy, dùng khăn ướt bịt mũi và miệng, khom lưng, men theo mũi tên màu xanh trên sàn, nhanh chóng đi ra bãi đất trống bên ngoài tòa nhà.
+Đến điểm tập trung, các tổ trưởng bắt đầu điểm danh. Trưởng phòng an toàn cầm bảng, ghi lại thời gian của từng phân xưởng. Phân xưởng chúng tôi chỉ mất ba phút, nhanh nhất toàn nhà máy.
+Tiếp theo, lính cứu hỏa biểu diễn cho chúng tôi cách sử dụng bình chữa cháy. Anh nói dùng bình chữa cháy phải nhớ bốn chữ: "xách, rút, cầm, ấn". Sau đó anh còn mời vài công nhân lên tự tay thử.
+Kết thúc diễn tập, trưởng phòng nói: "Khi hỏa hoạn xảy ra, quan trọng nhất là giữ bình tĩnh. Ngày thường tập nhiều thì khi gặp nguy hiểm thật mới không rối." Tôi thấy buổi diễn tập này rất có ích, sau này tôi sẽ chú ý hơn xem lối thoát hiểm quanh mình ở đâu.
+
+@@ 早餐的重要性 | Tầm quan trọng của bữa sáng
+很多年轻人早上起得晚，为了不迟到，常常不吃早饭就去上班。有的人觉得，少吃一顿饭没什么关系，还能减肥。可是医生说，这种习惯对身体的伤害很大。
+经过一个晚上，人体内的能量已经用得差不多了。如果不吃早饭，上午工作的时候就容易觉得累，注意力也不集中。对于在生产线上工作的人来说，这不仅会影响效率，还可能带来安全问题。
+另外，长期不吃早饭还容易引起胃病。而且到了中午，人会因为太饿而吃得太多，这样反而更容易长胖。
+那么，怎样的早饭才算健康呢？专家建议，早饭最好有主食、有蛋白质，还要有一些水果或者蔬菜，比如一个鸡蛋、一杯牛奶、一个包子再加一个苹果。
+其实，吃早饭并不需要花很多时间。只要每天早起十五分钟，就能吃上一顿简单又有营养的早餐。为了自己的健康，从明天开始，好好吃早饭吧！
+==
+Nhiều người trẻ buổi sáng dậy muộn, để không đi trễ thường không ăn sáng mà đi làm luôn. Có người cho rằng bỏ một bữa cũng chẳng sao, còn giảm cân được. Nhưng bác sĩ nói thói quen này gây hại rất lớn cho cơ thể.
+Sau một đêm, năng lượng trong cơ thể đã dùng gần hết. Nếu không ăn sáng, buổi sáng làm việc sẽ dễ thấy mệt, sự chú ý cũng không tập trung. Với người làm việc trên dây chuyền sản xuất, điều này không chỉ ảnh hưởng đến hiệu suất mà còn có thể gây ra vấn đề an toàn.
+Ngoài ra, nhịn ăn sáng lâu ngày còn dễ gây bệnh dạ dày. Hơn nữa đến trưa, người ta vì quá đói mà ăn quá nhiều, như vậy lại càng dễ béo.
+Vậy bữa sáng thế nào mới được coi là lành mạnh? Chuyên gia khuyên bữa sáng tốt nhất nên có tinh bột, có chất đạm, còn cần thêm chút hoa quả hoặc rau, chẳng hạn một quả trứng, một cốc sữa, một cái bánh bao thêm một quả táo.
+Thật ra ăn sáng không cần tốn nhiều thời gian. Chỉ cần mỗi ngày dậy sớm mười lăm phút là có thể ăn một bữa sáng đơn giản mà đủ chất. Vì sức khỏe của chính mình, từ ngày mai hãy ăn sáng đàng hoàng nhé!
+
+@@ 迷路 | Lạc đường
+来到这个城市的第二个月，我决定一个人去市中心逛一逛。出发前，我在手机上查好了路线，觉得一定没问题。
+没想到下了地铁以后，手机突然没电了。周围的街道看起来都差不多，我走了半个小时，不但没找到要去的商场，反而离地铁站越来越远了。
+我只好鼓起勇气问路。第一个人说话太快，我没听懂。第二个是一位老奶奶，她不但耐心地给我指了方向，还担心我走错，干脆陪我走到了下一个路口。
+那天我终于到了商场，还在那儿给手机充了电。回家的路上，我一直在想那位老奶奶。她让我觉得，这个陌生的城市其实很温暖。
+从那以后，我出门前总会检查手机的电量，还会记下几个重要的地名。更重要的是，我不再害怕开口说汉语了，因为我知道，只要礼貌地问，大多数人都愿意帮忙。
+==
+Tháng thứ hai đến thành phố này, tôi quyết định một mình đi dạo trung tâm thành phố. Trước khi đi, tôi đã tra sẵn lộ trình trên điện thoại, nghĩ chắc chắn không có vấn đề gì.
+Không ngờ xuống tàu điện ngầm xong thì điện thoại bỗng hết pin. Đường phố xung quanh trông đều na ná nhau, tôi đi nửa tiếng, không những không tìm được trung tâm thương mại muốn đến mà ngược lại còn càng lúc càng xa ga tàu điện.
+Tôi đành lấy hết can đảm hỏi đường. Người thứ nhất nói nhanh quá, tôi nghe không hiểu. Người thứ hai là một cụ bà, cụ không những kiên nhẫn chỉ hướng cho tôi mà còn sợ tôi đi nhầm, bèn đi cùng tôi đến tận ngã tư tiếp theo.
+Hôm đó cuối cùng tôi cũng đến được trung tâm thương mại, còn sạc pin điện thoại ở đó. Trên đường về, tôi cứ nghĩ mãi về cụ bà ấy. Cụ khiến tôi cảm thấy thành phố xa lạ này thật ra rất ấm áp.
+Từ đó, trước khi ra ngoài tôi luôn kiểm tra pin điện thoại, còn ghi nhớ vài địa danh quan trọng. Quan trọng hơn là tôi không còn sợ mở miệng nói tiếng Trung nữa, vì tôi biết chỉ cần hỏi lịch sự, đa số mọi người đều sẵn lòng giúp đỡ.
+
+@@ 父亲的手 | Đôi bàn tay của cha
+我的父亲是一个木匠。从我记事的时候起，他的手就总是粗粗的，上面有很多小伤口，冬天的时候还会裂开。
+小时候，我不太喜欢父亲的手。他摸我的脸的时候，我总觉得有点儿疼。我更喜欢母亲的手，又软又暖。
+上中学以后，家里的经济很困难。为了让我和妹妹能继续上学，父亲每天天不亮就出门干活，晚上很晚才回来。有一次，他的手被工具划了一个很深的口子，可是他只简单地包了一下，第二天又去上班了。
+那天晚上，我看着父亲那双受伤的手，突然明白了：这双粗糙的手，撑起了我们整个家。我的书包、课本，还有我吃的每一顿饭，都是这双手换来的。
+现在我也开始工作了，每当我觉得累的时候，就会想起父亲的手。去年回家，我给他买了一副好手套。他笑着说："用不着。"可是我看见，他每天出门都会戴上。
+==
+Cha tôi là một người thợ mộc. Từ khi tôi bắt đầu biết nhớ, tay cha lúc nào cũng thô ráp, trên đó có nhiều vết thương nhỏ, mùa đông còn nứt nẻ.
+Hồi nhỏ, tôi không thích tay cha lắm. Mỗi lần cha xoa mặt tôi, tôi luôn thấy hơi đau. Tôi thích tay mẹ hơn, vừa mềm vừa ấm.
+Lên cấp hai, kinh tế gia đình rất khó khăn. Để tôi và em gái được tiếp tục đi học, ngày nào cha cũng ra khỏi nhà khi trời chưa sáng để làm việc, tối rất muộn mới về. Có lần tay cha bị dụng cụ cứa một vết rất sâu, nhưng cha chỉ băng qua loa, hôm sau lại đi làm.
+Tối hôm ấy, nhìn đôi tay bị thương của cha, tôi chợt hiểu ra: chính đôi tay thô ráp này đã gánh cả gia đình chúng tôi. Chiếc cặp sách, quyển sách giáo khoa, và mỗi bữa cơm tôi ăn đều do đôi tay này đổi lấy.
+Giờ tôi cũng bắt đầu đi làm, mỗi khi thấy mệt, tôi lại nhớ đến đôi tay của cha. Năm ngoái về nhà, tôi mua cho cha một đôi găng tay tốt. Cha cười bảo: "Không cần đâu." Nhưng tôi thấy ngày nào ra khỏi nhà cha cũng đeo vào.
+
+@@ 植树节 | Tết trồng cây
+每年的三月十二日是中国的植树节。今年植树节那天，我们公司组织员工去城外的一座小山上种树，我也报名参加了。
+那天早上，天气很好。我们坐了一个小时的车，到了山脚下。工作人员已经准备好了树苗、铁锹和水桶。他们先给我们讲了种树的方法：挖坑要够深，放好树苗以后要把土踩实，最后还要浇足水。
+我和两个同事一组。看起来很简单的事情，做起来却不容易。山上的土很硬，挖一个坑就要花十几分钟。不到一个小时，我们就累得满头大汗了。
+到了中午，我们一共种了二十多棵树。看着一排排小树站在山坡上，大家虽然很累，心里却很有成就感。
+经理说，这片山以前光秃秃的，一刮风就到处是沙子。现在，公司每年都来这里种树，山已经慢慢变绿了。我想，过几年我们再来的时候，这些小树一定已经长得很高了。
+==
+Ngày 12 tháng 3 hằng năm là Tết trồng cây của Trung Quốc. Hôm Tết trồng cây năm nay, công ty tổ chức cho nhân viên lên một ngọn đồi nhỏ ngoài thành phố trồng cây, tôi cũng đăng ký tham gia.
+Sáng hôm đó trời rất đẹp. Chúng tôi đi xe một tiếng thì đến chân đồi. Nhân viên đã chuẩn bị sẵn cây giống, xẻng và thùng nước. Họ hướng dẫn cách trồng cây trước: đào hố phải đủ sâu, đặt cây giống xong phải giẫm chặt đất, cuối cùng còn phải tưới đủ nước.
+Tôi cùng hai đồng nghiệp một nhóm. Việc trông thì đơn giản nhưng làm lại không dễ. Đất trên đồi rất cứng, đào một cái hố mất mười mấy phút. Chưa đến một tiếng, chúng tôi đã mệt đến mồ hôi nhễ nhại.
+Đến trưa, chúng tôi trồng được tổng cộng hơn hai mươi cây. Nhìn những hàng cây non đứng trên sườn đồi, mọi người tuy mệt nhưng trong lòng rất có cảm giác thành tựu.
+Trưởng phòng nói, ngọn đồi này trước kia trọc lốc, hễ gió thổi là đâu đâu cũng cát. Giờ năm nào công ty cũng đến đây trồng cây, đồi đã dần dần xanh trở lại. Tôi nghĩ, vài năm nữa chúng tôi quay lại, những cây non này nhất định đã cao lớn lắm rồi.
+
+@@ 交接班 | Giao ca
+我们工厂实行两班倒，白班从早上八点到晚上八点，夜班从晚上八点到第二天早上八点。两个班交换的时候，就叫"交接班"。
+刚开始工作的时候，我觉得交接班很简单，跟下一个班的人说一声"我走了"就可以了。可是有一次，前一个班的同事忘了告诉我，有一台机器的温度有点儿高。结果到了半夜，那台机器突然停了，我们花了两个多小时才修好。
+从那以后，班长要求大家必须认真做好交接班。每个班结束前，都要在交接记录本上写清楚：生产了多少产品，设备有没有问题，哪些材料快用完了，还有什么事情没有做完。
+交接的时候，两个班的人还要一起到现场看一看，有问题当面说清楚，下一个班的人确认以后才能签字。
+虽然这样做要多花十几分钟，但是问题少了很多。班长常说："交接班就像接力赛跑，棒子交得好，大家才能跑得快。"
+==
+Nhà máy chúng tôi làm hai ca luân phiên, ca ngày từ tám giờ sáng đến tám giờ tối, ca đêm từ tám giờ tối đến tám giờ sáng hôm sau. Lúc hai ca đổi cho nhau gọi là "giao ca".
+Mới đi làm, tôi nghĩ giao ca rất đơn giản, chỉ cần nói với người ca sau một câu "tôi về đây" là được. Nhưng có một lần, đồng nghiệp ca trước quên báo với tôi rằng một cái máy hơi bị nóng. Kết quả đến nửa đêm, cái máy đó đột nhiên dừng, chúng tôi mất hơn hai tiếng mới sửa xong.
+Từ đó, tổ trưởng yêu cầu mọi người phải giao ca thật cẩn thận. Trước khi hết ca, ai cũng phải ghi rõ vào sổ giao ca: sản xuất được bao nhiêu sản phẩm, thiết bị có vấn đề gì không, vật liệu nào sắp hết, còn việc gì chưa làm xong.
+Lúc giao ca, người của hai ca còn phải cùng ra hiện trường xem, có vấn đề thì nói rõ trực tiếp, người ca sau xác nhận xong mới được ký.
+Tuy làm vậy phải mất thêm mười mấy phút nhưng sự cố giảm đi rất nhiều. Tổ trưởng hay nói: "Giao ca giống như chạy tiếp sức, gậy trao tốt thì cả đội mới chạy nhanh được."
+
+@@ 在网上学习 | Học trên mạng
+以前，想学习新知识就得去学校或者培训班，既花时间又花钱。现在有了网络，情况就完全不一样了。
+我的同事小刘就是一个例子。他高中毕业以后就开始工作，一直想学电脑编程，可是没有时间去上课。去年，他在网上找到了一门免费的课程，每天下班以后学习一个小时。
+网上学习最大的好处是方便。不管在宿舍还是在车上，只要有手机就能学。遇到不懂的地方，可以把视频重新看一遍，还可以在网上向老师和其他同学提问。
+不过，网上学习也有缺点。因为没有人管，很多人开始的时候很积极，可是过了几个星期就坚持不下去了。小刘说，他的办法是给自己定一个计划，还找了一个朋友一起学，互相检查。
+一年过去了，小刘不但学会了编程，还用学到的知识帮车间做了一个记录产量的小软件，受到了经理的表扬。他说："只要愿意学，什么时候开始都不晚。"
+==
+Trước đây, muốn học kiến thức mới thì phải đến trường hoặc lớp đào tạo, vừa tốn thời gian vừa tốn tiền. Bây giờ có mạng Internet, tình hình đã hoàn toàn khác.
+Đồng nghiệp Tiểu Lưu của tôi là một ví dụ. Tốt nghiệp cấp ba xong anh ấy đi làm luôn, luôn muốn học lập trình máy tính nhưng không có thời gian đi học. Năm ngoái, anh tìm được một khóa học miễn phí trên mạng, ngày nào tan ca cũng học một tiếng.
+Lợi ích lớn nhất của học trên mạng là tiện lợi. Dù ở ký túc xá hay trên xe, chỉ cần có điện thoại là học được. Gặp chỗ không hiểu có thể xem lại video, còn có thể đặt câu hỏi với thầy cô và các bạn học khác trên mạng.
+Tuy nhiên học trên mạng cũng có nhược điểm. Vì không có ai quản, nhiều người lúc đầu rất hăng hái nhưng vài tuần sau là không kiên trì nổi. Tiểu Lưu nói cách của anh là tự đặt kế hoạch cho mình, còn rủ một người bạn cùng học, kiểm tra lẫn nhau.
+Một năm trôi qua, Tiểu Lưu không những học được lập trình mà còn dùng kiến thức đã học làm cho phân xưởng một phần mềm nhỏ ghi sản lượng, được trưởng phòng khen ngợi. Anh nói: "Chỉ cần muốn học thì bắt đầu lúc nào cũng không muộn."
+
+@@ 城市的变化 | Sự thay đổi của thành phố
+十年前，我第一次来到这个城市。那时候，这里还是一个不太大的小城，街上的高楼不多，晚上八点以后，大部分商店都关门了。
+现在，这个城市的变化非常大。马路变宽了，到处都是高楼大厦，还开通了两条地铁。以前从城东到城西要坐一个多小时的公共汽车，现在坐地铁只要二十分钟。
+城市变大的原因之一，是这里建了很多工厂。越来越多的人从农村和其他国家来到这里工作，城市的人口比十年前多了一倍。
+当然，城市发展也带来了一些问题。比如，上下班的时候，路上经常堵车；房子的价格越来越贵；空气也没有以前那么好了。为了解决这些问题，政府修了很多公园，还鼓励大家坐公共交通工具出门。
+我很喜欢这个城市现在的样子，也很怀念它以前安静的样子。我希望它在发展的同时，能一直保持干净、安全，让每一个在这里生活的人都感到幸福。
+==
+Mười năm trước, lần đầu tiên tôi đến thành phố này. Khi đó nơi đây vẫn là một thành phố nhỏ không lớn lắm, nhà cao tầng trên phố không nhiều, sau tám giờ tối phần lớn cửa hàng đã đóng cửa.
+Bây giờ thành phố đã thay đổi rất nhiều. Đường sá rộng ra, đâu đâu cũng là nhà cao tầng, còn khai trương hai tuyến tàu điện ngầm. Trước kia từ phía đông sang phía tây thành phố phải đi xe buýt hơn một tiếng, giờ đi tàu điện ngầm chỉ mất hai mươi phút.
+Một trong những lý do thành phố lớn lên là ở đây xây nhiều nhà máy. Ngày càng nhiều người từ nông thôn và các nước khác đến đây làm việc, dân số thành phố tăng gấp đôi so với mười năm trước.
+Tất nhiên, phát triển đô thị cũng kéo theo một số vấn đề. Chẳng hạn giờ đi làm và tan ca, đường thường xuyên tắc; giá nhà ngày càng đắt; không khí cũng không còn tốt như trước. Để giải quyết những vấn đề này, chính quyền đã xây nhiều công viên, còn khuyến khích mọi người đi lại bằng phương tiện công cộng.
+Tôi rất thích dáng vẻ hiện tại của thành phố này, cũng rất nhớ dáng vẻ yên bình ngày trước của nó. Tôi mong nó vừa phát triển vừa luôn giữ được sạch sẽ, an toàn, để mỗi người sống ở đây đều cảm thấy hạnh phúc.
+
+@@ 送礼物 | Tặng quà
+在中国，逢年过节、拜访朋友或者参加婚礼的时候，人们常常会送礼物。不过，送礼物也有不少讲究，送错了可能会让人不高兴。
+比如，中国人一般不送钟表，因为"送钟"和"送终"的发音一样，让人想到不好的事情。也不能把梨切开和别人分着吃，因为"分梨"听起来像"分离"。另外，送礼物的时候最好不要送四个，因为"四"和"死"的发音很像。
+相反，有些数字和东西很受欢迎。"八"听起来像"发"，表示发财；"六"表示顺利；苹果代表平安，所以很多人圣诞节的时候会互相送苹果。
+收礼物的习惯也和一些国家不一样。在中国，很多人收到礼物以后不会马上当着客人的面打开，而是等客人走了再看，这样做是为了表示礼貌。
+我刚来的时候不知道这些，有一次差点儿给中国朋友的爷爷送了一个漂亮的挂钟。幸亏同事及时提醒了我。所以我觉得，学习一门语言，也要了解它背后的文化。
+==
+Ở Trung Quốc, vào dịp lễ Tết, đến thăm bạn bè hay dự đám cưới, mọi người thường tặng quà. Tuy nhiên tặng quà cũng có không ít điều cần chú ý, tặng sai có thể khiến người ta không vui.
+Chẳng hạn, người Trung Quốc thường không tặng đồng hồ, vì "tặng đồng hồ" (sòng zhōng) đọc giống "đưa tang" (sòng zhōng), khiến người ta nghĩ đến chuyện không hay. Cũng không được bổ quả lê ra chia nhau ăn, vì "chia lê" (fēn lí) nghe giống "chia lìa" (fēnlí). Ngoài ra, khi tặng quà tốt nhất đừng tặng bốn cái, vì "bốn" (sì) phát âm rất giống "chết" (sǐ).
+Ngược lại, có những con số và đồ vật rất được ưa chuộng. "Tám" (bā) nghe giống "phát" (fā), biểu thị phát tài; "sáu" biểu thị thuận lợi; quả táo (píngguǒ) tượng trưng cho bình an (píng'ān), vì vậy nhiều người tặng táo cho nhau vào dịp Giáng sinh.
+Thói quen nhận quà cũng khác một số nước. Ở Trung Quốc, nhiều người nhận quà xong sẽ không mở ngay trước mặt khách, mà đợi khách về rồi mới xem, làm vậy là để tỏ ra lịch sự.
+Hồi mới đến tôi không biết những điều này, có lần suýt nữa tặng ông của một người bạn Trung Quốc một chiếc đồng hồ treo tường rất đẹp. May mà đồng nghiệp nhắc tôi kịp thời. Vì thế tôi thấy học một ngôn ngữ cũng phải hiểu nền văn hóa đằng sau nó.

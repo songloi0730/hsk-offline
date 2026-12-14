@@ -1,0 +1,324 @@
+# Từ dễ nhầm – tự soạn.
+# @@ loại | tiêu đề | cấp       loại: Nghĩa (cách dùng gần nhau) / Chữ (đồng âm, gần âm, gần hình – dễ viết nhầm)
+# * giải thích     = câu ví dụ | dịch     - câu luyện có ___ | ĐÁP ÁN ĐÚNG | phương án sai | ...
+# Mỗi câu luyện chỉ được có MỘT phương án đúng.
+
+@@ Nghĩa | 二 / 两 | 1
+* 二 là chữ số: đọc số, số thứ tự, ngày tháng, số điện thoại, số có hàng chục (十二, 二十, 第二, 二月, 二楼).
+* 两 là "hai cái": đứng trực tiếp trước lượng từ (两个人, 两本书, 两次) và thường đứng trước 千/万 (两千).
+= 我有两个哥哥。 | Tôi có hai anh trai.
+= 今天是二月十二号。 | Hôm nay là ngày 12 tháng 2.
+- 我买了___本书。 | 两 | 二
+- 他住在___楼。 | 二 | 两
+- 这次考试他得了第___名。 | 二 | 两
+- 我在北京住了___年。 | 两 | 二
+
+@@ Nghĩa | 不 / 没 | 1
+* 不 phủ định ý muốn, thói quen, hiện tại – tương lai, và tính từ (不去, 不喜欢, 不贵). Với 是, 知道, 认识… chỉ dùng 不.
+* 没(有) phủ định việc đã xảy ra hoặc sự tồn tại (没去, 没吃, 没有钱). Câu có 没 thì không dùng 了 ở cuối.
+= 我昨天没去上班。 | Hôm qua tôi không đi làm.
+= 我明天不去。 | Ngày mai tôi không đi.
+- 他是中国人，___是日本人。 | 不 | 没
+- 我昨天___看见他。 | 没 | 不
+- 我___有时间。 | 没 | 不
+- 这件衣服___贵。 | 不 | 没
+
+@@ Nghĩa | 会 / 能 / 可以 | 2
+* 会: biết làm nhờ học mà có (会说汉语, 会开车); hoặc dự đoán "sẽ" (明天会下雨).
+* 能: có khả năng, điều kiện làm được (我能吃三碗饭; 他病了，不能来).
+* 可以: được phép (这里可以抽烟吗?). Hỏi xin phép thường dùng 可以; câu trả lời phủ định thường là 不能/不行 hơn là 不可以 cứng nhắc.
+= 我会游泳，可是今天感冒了，不能游。 | Tôi biết bơi, nhưng hôm nay bị cảm nên không bơi được.
+= 这里可以拍照吗？ | Ở đây được chụp ảnh không?
+- 请问，这里___拍照吗？ | 可以 | 会
+- 天气预报说，明天___下雨。 | 会 | 可以
+- 他腿受伤了，现在还不___走路。 | 能 | 会
+
+@@ Nghĩa | 再 / 又 / 还 | 3
+* 再: lặp lại trong TƯƠNG LAI, chưa xảy ra (明天再来; 再说一遍).
+* 又: lặp lại ĐÃ xảy ra (他昨天又迟到了).
+* 还: vẫn còn, tiếp tục; trong câu hỏi về việc sẽ lặp lại (你明天还来吗?).
+= 他上个星期来过，今天又来了。 | Tuần trước anh ấy đã đến, hôm nay lại đến nữa.
+= 我没听清楚，请你再说一遍。 | Tôi nghe chưa rõ, xin anh nói lại một lần nữa.
+- 我没听清楚，请你___说一遍。 | 再 | 又
+- 他昨天迟到了，今天___迟到了。 | 又 | 再
+- 已经十二点了，他___在工作。 | 还 | 再
+
+@@ Nghĩa | 的 / 地 / 得 | 3
+* 的: đứng sau định ngữ, trước DANH TỪ (我的书, 漂亮的衣服).
+* 地: đứng sau trạng ngữ, trước ĐỘNG TỪ (认真地学习, 慢慢地走).
+* 得: đứng sau động từ/tính từ, trước BỔ NGỮ mức độ, kết quả (说得很好, 跑得很快).
+= 他高兴地说：“我考得很好！” | Anh ấy vui vẻ nói: "Tôi thi rất tốt!"
+- 这是我___手机。 | 的 | 地 | 得
+- 他认真___学习汉语。 | 地 | 的 | 得
+- 她唱___非常好听。 | 得 | 的 | 地
+- 孩子们高兴___跑了出去。 | 地 | 的 | 得
+
+@@ Nghĩa | 刚 / 刚才 | 3
+* 刚 là phó từ "vừa mới", đứng sau chủ ngữ, ngay trước động từ; có thể chỉ khoảng thời gian dài (我刚来一年).
+* 刚才 là danh từ thời gian "lúc nãy", có thể đứng đầu câu, đi được với 不/没 (刚才你去哪儿了?).
+= 刚才有人给你打电话。 | Lúc nãy có người gọi điện cho anh.
+= 我刚到公司。 | Tôi vừa mới đến công ty.
+- ___你去哪儿了？ | 刚才 | 刚
+- 我___来中国一个月。 | 刚 | 刚才
+- ___的事情，你别告诉别人。 | 刚才 | 刚
+
+@@ Nghĩa | 以后 / 后来 | 3
+* 以后: "sau này, sau khi" – dùng được cho cả quá khứ và tương lai; đi sau một mốc (下班以后, 三天以后).
+* 后来: "về sau" – chỉ dùng kể chuyện QUÁ KHỨ, đứng một mình, không đi sau mốc thời gian.
+= 他开始不喜欢这个工作，后来慢慢习惯了。 | Lúc đầu anh ấy không thích công việc này, về sau dần quen.
+- 下班___，我们一起去吃饭吧。 | 以后 | 后来
+- 我们以前是同事，___成了好朋友。 | 后来 | 以后
+- ___你有什么问题，可以随时找我。 | 以后 | 后来
+
+@@ Nghĩa | 常常 / 往往 | 4
+* 常常: "thường hay", nói về tần suất; dùng được cho tương lai, mệnh lệnh (以后要常常来玩儿).
+* 往往: "thường thường là (theo quy luật)", tổng kết từ thực tế đã có, thường kèm điều kiện; không dùng cho tương lai/mệnh lệnh.
+= 周末他往往在家看书。 | Cuối tuần anh ấy thường ở nhà đọc sách.
+- 欢迎你以后___来我家玩儿。 | 常常 | 往往
+- 第一次做的事情，___会觉得很难。 | 往往 | 常常
+
+@@ Nghĩa | 有点儿 / 一点儿 | 2
+* 有点儿 + tính từ/động từ: "hơi…", thường mang ý không vừa ý (有点儿贵, 有点儿累).
+* Tính từ + 一点儿: "…hơn một chút", dùng khi so sánh hoặc yêu cầu (便宜一点儿, 快一点儿). 一点儿 cũng đứng trước danh từ (喝一点儿水).
+= 这件衣服有点儿贵，能便宜一点儿吗？ | Cái áo này hơi đắt, rẻ hơn một chút được không?
+- 今天___冷，多穿件衣服吧。 | 有点儿 | 一点儿
+- 请你说慢___。 | 一点儿 | 有点儿
+- 我想喝___水。 | 一点儿 | 有点儿
+
+@@ Nghĩa | 还是 / 或者 | 3
+* 还是: "hay là" trong câu HỎI lựa chọn (你喝茶还是咖啡?).
+* 或者: "hoặc" trong câu TRẦN THUẬT (星期六或者星期天都可以).
+= 我们坐地铁去还是打车去？ | Chúng ta đi tàu điện ngầm hay đi taxi?
+- 你想吃米饭___面条？ | 还是 | 或者
+- 你明天___后天来都可以。 | 或者 | 还是
+
+@@ Nghĩa | 知道 / 认识 | 1
+* 知道: biết một THÔNG TIN, sự việc (我知道他的电话).
+* 认识: quen biết NGƯỜI, nhận ra được chữ, đường (我认识他; 认识这个字).
+= 我认识他，但是不知道他住在哪儿。 | Tôi quen anh ấy, nhưng không biết anh ấy sống ở đâu.
+- 你___这个字吗？ | 认识 | 知道
+- 你___明天几点开会吗？ | 知道 | 认识
+- 很高兴___你。 | 认识 | 知道
+
+@@ Nghĩa | 帮助 / 帮忙 | 3
+* 帮助: động từ mang tân ngữ trực tiếp (帮助我), cũng là danh từ (你的帮助).
+* 帮忙: động từ + tân ngữ đã gộp, KHÔNG mang tân ngữ sau; muốn chen thì tách: 帮我一个忙, 帮个忙.
+= 谢谢你的帮助！ | Cảm ơn sự giúp đỡ của bạn!
+- 他经常___同事解决问题。 | 帮助 | 帮忙
+- 你能帮我一个___吗？ | 忙 | 助
+
+@@ Nghĩa | 见 / 见面 | 2
+* 见 + người (见朋友, 见客户).
+* 见面 không mang tân ngữ: 跟/和 + người + 见面; chen vào giữa: 见过一次面.
+= 我明天要跟客户见面。 | Ngày mai tôi phải gặp khách hàng.
+- 我想跟你___谈一谈。 | 见面 | 见
+- 我想___你们的经理。 | 见 | 见面
+
+@@ Nghĩa | 次 / 遍 | 3
+* 次: số lần xảy ra một việc (去过两次).
+* 遍: số lần làm TRỌN VẸN từ đầu đến cuối (这本书我看了三遍; 再说一遍).
+= 这个电影我看了两遍，每遍都哭。 | Bộ phim này tôi xem hai lượt, lượt nào cũng khóc.
+- 我去过三___北京。 | 次 | 遍
+- 请你把课文从头到尾读一___。 | 遍 | 次
+
+@@ Nghĩa | 怎么 / 怎么样 | 1
+* 怎么 + động từ: hỏi CÁCH làm (怎么走?); hoặc hỏi lý do với vẻ ngạc nhiên (你怎么没来?).
+* 怎么样: hỏi TÌNH HÌNH, ý kiến, đứng cuối câu (这个菜怎么样?) hoặc đề nghị (我们去吃饭，怎么样?).
+= 去火车站怎么走？ | Đến ga tàu đi thế nào?
+- 你昨天___没来上班？ | 怎么 | 怎么样
+- 你最近身体___？ | 怎么样 | 怎么
+- 我们明天去爬山，___？ | 怎么样 | 怎么
+
+@@ Nghĩa | 就 / 才 | 3
+* 就: sớm, nhanh, dễ hơn mong đợi (他六点就起床了).
+* 才: muộn, chậm, khó hơn mong đợi (他十点才起床). Câu có 才 không dùng 了 ở cuối.
+= 会议九点开始，他八点就到了，我九点半才到。 | Họp bắt đầu 9 giờ, anh ấy 8 giờ đã đến, 9 rưỡi tôi mới đến.
+- 他学了一个月___会开车了，真快！ | 就 | 才
+- 电影八点开始，他九点___来。 | 才 | 就
+
+@@ Nghĩa | 参加 / 参观 | 3
+* 参加: tham gia HOẠT ĐỘNG, tổ chức (参加会议, 参加比赛).
+* 参观: đi tham quan NƠI CHỐN (参观工厂, 参观博物馆).
+= 明天我们去参观工厂，下午参加一个会议。 | Mai chúng ta đi tham quan nhà máy, buổi chiều dự một cuộc họp.
+- 你周末去___他的生日晚会吗？ | 参加 | 参观
+- 很多客人来我们公司___。 | 参观 | 参加
+
+@@ Nghĩa | 从 / 离 | 2
+* 从: điểm XUẤT PHÁT về nơi chốn, thời gian (从北京来, 从八点开始).
+* 离: KHOẢNG CÁCH giữa hai điểm (我家离公司很远; 离下班还有十分钟).
+= 我家离公司不远，从家到公司走路十分钟。 | Nhà tôi cách công ty không xa, từ nhà đến công ty đi bộ mười phút.
+- 学校___这儿有多远？ | 离 | 从
+- 我们___早上八点开始工作。 | 从 | 离
+- ___春节还有一个月。 | 离 | 从
+
+@@ Nghĩa | 了 / 过 | 2
+* 了: việc đã HOÀN THÀNH (我买了一件衣服).
+* 过: đã từng TRẢI QUA, nhấn mạnh kinh nghiệm (我去过上海; 你吃过北京烤鸭吗?).
+= 我去过中国，去年又去了一次。 | Tôi đã từng đến Trung Quốc, năm ngoái lại đi thêm một lần.
+- 你以前学___汉语吗？ | 过 | 了
+- 他已经走___，你明天再来吧。 | 了 | 过
+- 我从来没去___日本。 | 过 | 了
+
+@@ Nghĩa | 已经 / 曾经 | 5
+* 已经: việc ĐÃ xong, thường kéo dài đến hiện tại hoặc có kết quả bây giờ (他已经走了), hay kèm 了.
+* 曾经: TỪNG có một thời như vậy, nay không còn, hay kèm 过 (他曾经当过老师).
+= 他曾经是一名医生，现在已经退休了。 | Ông ấy từng là bác sĩ, giờ đã nghỉ hưu rồi.
+- 电影___开始了，快进去吧！ | 已经 | 曾经
+- 他___在农村生活过几年，现在住在城市。 | 曾经 | 已经
+
+@@ Nghĩa | 半 / 一半 | 2
+* 半: "nửa" đứng trước lượng từ (半个小时, 半年) hoặc sau số + lượng từ (一个半小时, 两点半).
+* 一半: "một nửa" của tổng thể, đứng như danh từ (吃了一半; 一半的人).
+= 这个西瓜我们一人一半。 | Quả dưa hấu này mỗi người một nửa.
+- 我等了你一个___小时！ | 半 | 一半
+- 公司里___的员工是女的。 | 一半 | 半
+
+@@ Nghĩa | 意思 / 意见 | 3
+* 意思: NGHĨA của từ, câu; ý định (这个词是什么意思?).
+* 意见: Ý KIẾN, góp ý; còn có nghĩa "không bằng lòng" (他对我有意见).
+= 你的意思我明白了，我没有意见。 | Ý anh tôi hiểu rồi, tôi không có ý kiến gì.
+- 这个词是什么___？ | 意思 | 意见
+- 大家对这个计划有什么___？ | 意见 | 意思
+
+@@ Nghĩa | 变化 / 改变 | 4
+* 变化: chủ yếu là DANH TỪ "sự thay đổi" (有很大的变化); làm động từ thì không mang tân ngữ.
+* 改变: ĐỘNG TỪ mang tân ngữ "làm cho thay đổi" (改变主意, 改变计划).
+= 这几年城市的变化很大。 | Mấy năm nay thành phố thay đổi rất nhiều.
+- 十年没回来，这里的___真大！ | 变化 | 改变
+- 他突然___了主意，不去了。 | 改变 | 变化
+
+@@ Nghĩa | 适合 / 合适 | 4
+* 适合: ĐỘNG TỪ, mang tân ngữ (这个工作适合你).
+* 合适: TÍNH TỪ, đi với 很, 不 (这件衣服很合适); không mang tân ngữ.
+= 这双鞋大小很合适。 | Đôi giày này cỡ vừa vặn.
+- 这件衣服你穿很___。 | 合适 | 适合
+- 这个工作很___年轻人。 | 适合 | 合适
+
+@@ Nghĩa | 满意 / 满足 | 4
+* 满意: hài lòng (đối với ai/cái gì): 对……很满意.
+* 满足: thoả mãn, đáp ứng; mang tân ngữ: 满足要求, 满足需要.
+= 客户对我们的产品很满意。 | Khách hàng rất hài lòng với sản phẩm của chúng ta.
+- 这个产品不能___客户的要求。 | 满足 | 满意
+- 老板对他的工作非常___。 | 满意 | 满足
+
+@@ Nghĩa | 提高 / 增加 | 4
+* 提高: NÂNG CAO mức độ, chất lượng: 提高水平, 提高效率, 提高质量.
+* 增加: TĂNG số lượng: 增加人数, 增加收入.
+= 我们要提高质量，也要增加产量。 | Chúng ta phải nâng cao chất lượng, cũng phải tăng sản lượng.
+- 多练习可以___口语水平。 | 提高 | 增加
+- 今年公司又___了五十个员工。 | 增加 | 提高
+
+@@ Nghĩa | 准时 / 及时 | 4
+* 准时: ĐÚNG GIỜ đã định (准时上班, 火车准时到达).
+* 及时: KỊP THỜI, đúng lúc cần (及时通知, 及时处理).
+= 发现问题要及时报告。 | Phát hiện vấn đề phải báo cáo kịp thời.
+- 会议九点开始，请大家___参加。 | 准时 | 及时
+- 机器坏了，幸亏发现得很___。 | 及时 | 准时
+
+@@ Nghĩa | 安静 / 平静 | 4
+* 安静: YÊN TĨNH, không ồn (图书馆很安静; 请安静).
+* 平静: BÌNH THẢN, lặng (tâm trạng, mặt nước, cuộc sống): 心情很平静.
+= 听到这个消息，他的心情很难平静下来。 | Nghe tin này, tâm trạng anh ấy khó bình tĩnh lại.
+- 图书馆里很___，大家都在看书。 | 安静 | 平静
+- 过了很久，她的心情才___下来。 | 平静 | 安静
+
+@@ Nghĩa | 保护 / 保持 | 4
+* 保护: BẢO VỆ khỏi bị hại (保护环境, 保护眼睛).
+* 保持: GIỮ NGUYÊN trạng thái (保持安静, 保持联系, 保持干净).
+= 我们要保护环境，保持城市干净。 | Chúng ta phải bảo vệ môi trường, giữ thành phố sạch sẽ.
+- 毕业以后我们也要___联系。 | 保持 | 保护
+- 每个人都应该___环境。 | 保护 | 保持
+
+@@ Nghĩa | 发现 / 发明 | 4
+* 发现: PHÁT HIỆN cái vốn đã có (发现问题, 发现钱包不见了).
+* 发明: PHÁT MINH ra cái trước đây chưa có (发明电话).
+= 他发现了一个问题，后来发明了一种新工具。 | Anh ấy phát hiện ra một vấn đề, sau đó phát minh một loại dụng cụ mới.
+- 我回到家才___钥匙丢了。 | 发现 | 发明
+- 纸是中国人___的。 | 发明 | 发现
+
+@@ Nghĩa | 突然 / 忽然 | 4
+* Cả hai đều là "bỗng nhiên" khi đứng trước động từ.
+* 突然 còn là TÍNH TỪ: đi với 很, 太, làm định ngữ (很突然, 突然的消息); 忽然 chỉ là phó từ, không dùng như vậy.
+= 这个消息太突然了。 | Tin này đột ngột quá.
+- 这件事发生得太___了，大家都没准备。 | 突然 | 忽然
+- 一个___的变化让大家很担心。 | 突然 | 忽然
+
+@@ Chữ | 在 / 再 (zài) | 1
+* 在 (tại): ở, đang (在家, 在工作).
+* 再 (tái): lại, nữa – việc sẽ lặp lại (再见, 再来).
+= 他在家，你明天再来吧。 | Anh ấy ở nhà, mai bạn hãy đến lại nhé.
+- 我___公司等你。 | 在 | 再
+- 明天___见！ | 再 | 在
+- 他正___开会。 | 在 | 再
+
+@@ Chữ | 做 / 作 (zuò) | 2
+* 做: làm việc cụ thể, chế tạo đồ vật (做饭, 做作业, 做衣服, 做生意).
+* 作: hay nằm trong từ ghép trừu tượng (工作, 作业, 作家, 作用, 作为).
+= 我在工厂工作，晚上回家做饭。 | Tôi làm ở nhà máy, tối về nhà nấu cơm.
+- 妈妈在厨房___饭。 | 做 | 作
+- 他是一位有名的___家。 | 作 | 做
+
+@@ Chữ | 带 / 戴 (dài) | 3
+* 带 (đới): mang theo, dẫn (带伞, 带孩子去公园).
+* 戴 (đái): đeo, đội lên người (戴眼镜, 戴帽子, 戴手表, 戴口罩).
+= 进车间要戴安全帽，别忘了带工作证。 | Vào xưởng phải đội mũ bảo hộ, đừng quên mang thẻ nhân viên.
+- 外面下雨了，你___伞了吗？ | 带 | 戴
+- 他眼睛不好，一直___眼镜。 | 戴 | 带
+- 进车间要___安全帽。 | 戴 | 带
+
+@@ Chữ | 坐 / 座 (zuò) | 2
+* 坐 (tọa): động từ ngồi, đi xe (坐下, 坐飞机).
+* 座 (tọa): chỗ ngồi; lượng từ cho núi, nhà, cầu (座位, 一座山).
+= 请坐，这个座位没有人。 | Mời ngồi, chỗ này không có ai.
+- 我们___地铁去吧。 | 坐 | 座
+- 前面有一___大桥。 | 座 | 坐
+
+@@ Chữ | 买 / 卖 (mǎi / mài) | 1
+* 买 (mãi, thanh 3): MUA. 卖 (mại, thanh 4): BÁN – có thêm nét 十 ở trên.
+* Mẹo: 卖 có "十" ở trên – đem đồ ra (bán), 买 không có.
+= 我在网上买了一本书，这家店卖得很便宜。 | Tôi mua một quyển sách trên mạng, cửa hàng này bán rất rẻ.
+- 这个商店___水果吗？我想___一点儿苹果。 | 卖 / 买 | 买 / 卖
+- 我去超市___东西。 | 买 | 卖
+
+@@ Chữ | 教 / 交 (jiāo) | 2
+* 教 (giáo): dạy (教汉语, 教我开车).
+* 交 (giao): nộp, giao, kết (交作业, 交朋友, 交钱).
+= 老师教我们写字，明天要交作业。 | Thầy dạy chúng tôi viết chữ, mai phải nộp bài tập.
+- 王老师___我们汉语。 | 教 | 交
+- 请把报告___给经理。 | 交 | 教
+- 我在中国___了很多朋友。 | 交 | 教
+
+@@ Chữ | 那 / 哪 (nà / nǎ) | 1
+* 那 (nà): "kia, đó" – chỉ định. 哪 (nǎ): "nào" – hỏi; có thêm bộ 口.
+= 那是你的书吗？你是哪国人？ | Đó là sách của bạn à? Bạn là người nước nào?
+- 你是___国人？ | 哪 | 那
+- ___个人是我的老师。 | 那 | 哪
+
+@@ Chữ | 像 / 象 (xiàng) | 4
+* 像 (tượng, có bộ 亻): giống, như (好像, 像他爸爸, 图像).
+* 象 (tượng): con voi và các từ "hình tượng, hiện tượng" (大象, 现象, 印象, 对象).
+= 他长得很像他爸爸，给我的印象很好。 | Anh ấy trông rất giống bố, để lại ấn tượng rất tốt cho tôi.
+- 天好___要下雨了。 | 像 | 象
+- 这是一个很普遍的社会现___。 | 象 | 像
+- 动物园里有两头大___。 | 象 | 像
+
+@@ Chữ | 已 / 己 (yǐ / jǐ) | 3
+* 已 (dĩ): nét cuối gập lên nửa chừng – 已经 (đã).
+* 己 (kỷ): nét cuối không gập lên – 自己 (tự mình).
+= 我已经自己做完了。 | Tôi đã tự mình làm xong rồi.
+- 这件事你要自___决定。 | 己 | 已
+- 他___经回家了。 | 已 | 己
+
+@@ Chữ | 休 / 体 | 3
+* 休 (hưu): người 亻 tựa vào cây 木 – nghỉ (休息).
+* 体 (thể): 亻 + 本 – thân thể (身体, 体育).
+= 你身体不好，要多休息。 | Sức khoẻ anh không tốt, phải nghỉ ngơi nhiều.
+- 累了就___息一下。 | 休 | 体
+- 祝你身___健康！ | 体 | 休
+
+@@ Chữ | 未 / 末 | 4
+* 未 (vị): nét ngang trên NGẮN hơn – chưa (未来, 未必).
+* 末 (mạt): nét ngang trên DÀI hơn – cuối (周末, 末尾).
+= 周末我们讨论未来的计划。 | Cuối tuần chúng ta bàn kế hoạch tương lai.
+- 这个___我们去爬山吧。 | 周末 | 周未
+- 年轻人是国家的___来。 | 未 | 末

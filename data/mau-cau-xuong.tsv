@@ -1,0 +1,90 @@
+nhom	zh	vi
+Chào hỏi & giới thiệu	早上好，我是二号线的操作员。	Chào buổi sáng, tôi là công nhân vận hành chuyền số 2.
+Chào hỏi & giới thiệu	你好，请问你是哪个部门的？	Chào anh, xin hỏi anh ở bộ phận nào?
+Chào hỏi & giới thiệu	这位是新来的工程师，负责组装线。	Đây là kỹ sư mới đến, phụ trách chuyền lắp ráp.
+Chào hỏi & giới thiệu	我在这里工作三年了，主要做品质检验。	Tôi làm ở đây ba năm rồi, chủ yếu làm kiểm tra chất lượng.
+Chào hỏi & giới thiệu	我带你去车间看一下。	Tôi dẫn anh đi xem xưởng một chút.
+Chào hỏi & giới thiệu	有什么不懂的，可以随时问我。	Có gì không hiểu thì cứ hỏi tôi bất cứ lúc nào.
+Hỏi & nhờ giúp	麻烦你帮我看一下这台机器。	Phiền anh xem giúp tôi cái máy này.
+Hỏi & nhờ giúp	不好意思，请你说慢一点。	Xin lỗi, anh nói chậm một chút.
+Hỏi & nhờ giúp	这个用中文怎么说？	Cái này tiếng Trung nói thế nào?
+Hỏi & nhờ giúp	你能再说一遍吗？我没听清楚。	Anh nói lại một lần được không? Tôi nghe chưa rõ.
+Hỏi & nhờ giúp	这个问题我要问一下组长。	Vấn đề này tôi phải hỏi tổ trưởng một chút.
+Hỏi & nhờ giúp	请问工具在哪里拿？	Xin hỏi lấy dụng cụ ở đâu?
+Hỏi & nhờ giúp	你能教我怎么换料吗？	Anh dạy tôi cách thay vật liệu được không?
+Giao ca	我们八点交接班。	Chúng ta giao ca lúc tám giờ.
+Giao ca	上一班一共做了一千二百个，不良八个。	Ca trước làm tổng cộng 1.200 cái, hàng lỗi 8 cái.
+Giao ca	三号机下午停过一次，已经修好了。	Máy số 3 buổi chiều dừng một lần, đã sửa xong rồi.
+Giao ca	螺丝快用完了，下一班要先领料。	Ốc vít sắp hết rồi, ca sau phải lĩnh vật liệu trước.
+Giao ca	交接记录写在这个本子上。	Biên bản giao ca ghi vào cuốn sổ này.
+Giao ca	今天要加班两个小时。	Hôm nay phải tăng ca hai tiếng.
+Giao ca	明天换型号，早上先做首件确认。	Ngày mai đổi mã hàng, buổi sáng làm xác nhận hàng đầu tiên trước.
+Vận hành máy	开机前先检查气压和电源。	Trước khi bật máy, kiểm tra áp suất khí và nguồn điện trước.
+Vận hành máy	先回原点，再按启动。	Về gốc trước, rồi mới nhấn khởi động.
+Vận hành máy	机器现在是手动模式，要切换到自动。	Máy đang ở chế độ tay, phải chuyển sang tự động.
+Vận hành máy	按一下复位，报警就会清除。	Nhấn reset một cái, cảnh báo sẽ được xóa.
+Vận hành máy	换料的时候要先暂停机器。	Khi thay vật liệu phải tạm dừng máy trước.
+Vận hành máy	这个参数不要随便改。	Thông số này đừng tự ý sửa.
+Vận hành máy	改参数要找工程师确认。	Sửa thông số phải tìm kỹ sư xác nhận.
+Vận hành máy	产品放好以后，双手按启动按钮。	Đặt sản phẩm xong thì nhấn nút khởi động bằng hai tay.
+Vận hành máy	下班前要把机器关好，把台面清理干净。	Trước khi tan ca phải tắt máy cẩn thận và dọn sạch mặt bàn.
+Báo lỗi & sự cố	机器报警了，屏幕上显示气压不足。	Máy báo lỗi rồi, màn hình hiển thị áp suất khí không đủ.
+Báo lỗi & sự cố	二号轴回原点失败。	Trục số 2 về gốc thất bại.
+Báo lỗi & sự cố	相机拍照不清楚，可能是光源坏了。	Camera chụp không rõ, có thể đèn chiếu sáng bị hỏng.
+Báo lỗi & sự cố	传感器一直没有信号。	Cảm biến mãi không có tín hiệu.
+Báo lỗi & sự cố	吸嘴吸不起产品。	Đầu hút không hút được sản phẩm.
+Báo lỗi & sự cố	螺丝打不紧，扭力不够。	Vít bắt không chặt, lực xiết không đủ.
+Báo lỗi & sự cố	机器有异响，我先停下来了。	Máy có tiếng kêu lạ, tôi đã dừng lại trước rồi.
+Báo lỗi & sự cố	流水线卡料了，产品过不去。	Chuyền bị kẹt hàng, sản phẩm không đi qua được.
+Báo lỗi & sự cố	电脑死机了，软件打不开。	Máy tính bị treo, phần mềm không mở được.
+Báo lỗi & sự cố	扫码枪读不到条码。	Súng quét không đọc được mã vạch.
+Báo lỗi & sự cố	这个报警第一次见，我不知道怎么处理。	Cảnh báo này lần đầu thấy, tôi không biết xử lý thế nào.
+Báo lỗi & sự cố	已经停机二十分钟了，请尽快来看一下。	Đã dừng máy hai mươi phút rồi, xin đến xem sớm nhất có thể.
+Chất lượng & kiểm tra	这批产品有划伤，先不要出货。	Lô hàng này có vết xước, tạm thời đừng xuất hàng.
+Chất lượng & kiểm tra	不良品放到红色的箱子里。	Hàng lỗi để vào thùng màu đỏ.
+Chất lượng & kiểm tra	尺寸超出公差，要全部重新检查。	Kích thước vượt dung sai, phải kiểm tra lại toàn bộ.
+Chất lượng & kiểm tra	首件要拿给品质确认。	Hàng đầu tiên phải đưa cho bộ phận chất lượng xác nhận.
+Chất lượng & kiểm tra	今天的良率是百分之九十八。	Tỷ lệ hàng đạt hôm nay là 98%.
+Chất lượng & kiểm tra	这个缺陷是哪个工站造成的？	Khuyết tật này do trạm nào gây ra?
+Chất lượng & kiểm tra	请把不良原因写清楚。	Hãy ghi rõ nguyên nhân lỗi.
+Chất lượng & kiểm tra	客户投诉了，我们要找出原因。	Khách hàng khiếu nại rồi, chúng ta phải tìm ra nguyên nhân.
+Chất lượng & kiểm tra	用卡尺量一下这个孔的直径。	Dùng thước cặp đo đường kính lỗ này một chút.
+Bảo trì & sửa chữa	这个气缸漏气，要换一个新的。	Xi lanh này rò khí, phải thay cái mới.
+Bảo trì & sửa chữa	导轨要定期加油。	Ray dẫn hướng phải tra dầu định kỳ.
+Bảo trì & sửa chữa	皮带松了，需要调紧一点。	Dây đai lỏng rồi, cần chỉnh căng lên một chút.
+Bảo trì & sửa chữa	这个零件没有备件，要先申请采购。	Linh kiện này không có hàng dự phòng, phải xin mua trước.
+Bảo trì & sửa chữa	维修完要试运行十分钟。	Sửa xong phải chạy thử mười phút.
+Bảo trì & sửa chữa	每周五下午做设备保养。	Chiều thứ sáu hằng tuần bảo dưỡng thiết bị.
+Bảo trì & sửa chữa	保养记录要签名。	Biên bản bảo dưỡng phải ký tên.
+Bảo trì & sửa chữa	螺丝松了，用扳手拧紧。	Ốc bị lỏng rồi, dùng cờ lê vặn chặt lại.
+An toàn	进车间要穿工作服，戴安全帽。	Vào xưởng phải mặc đồng phục, đội mũ bảo hộ.
+An toàn	机器运行的时候，不要把手伸进去。	Khi máy đang chạy, không được thò tay vào.
+An toàn	开门之前一定要先停机。	Trước khi mở cửa nhất định phải dừng máy.
+An toàn	有危险马上按急停按钮。	Có nguy hiểm thì nhấn ngay nút dừng khẩn cấp.
+An toàn	维修的时候要挂牌上锁。	Khi sửa chữa phải treo biển và khóa nguồn.
+An toàn	地上有油，小心滑倒。	Dưới đất có dầu, cẩn thận trượt ngã.
+An toàn	灭火器放在门口旁边。	Bình chữa cháy để cạnh cửa ra vào.
+An toàn	不要站在叉车后面。	Đừng đứng phía sau xe nâng.
+An toàn	安全门的开关不能屏蔽。	Công tắc cửa an toàn không được vô hiệu hóa.
+Vật tư & kho	我去仓库领一箱螺丝。	Tôi đi kho lĩnh một thùng ốc vít.
+Vật tư & kho	这个料号的库存还有多少？	Mã vật liệu này tồn kho còn bao nhiêu?
+Vật tư & kho	胶水开封以后要在七天内用完。	Keo sau khi mở phải dùng hết trong bảy ngày.
+Vật tư & kho	领料单要主管签字。	Phiếu lĩnh vật liệu phải có quản lý ký.
+Vật tư & kho	来料有问题，先放在待检区。	Vật liệu nhập về có vấn đề, tạm để ở khu chờ kiểm.
+Vật tư & kho	成品打包好以后贴上标签。	Thành phẩm đóng gói xong thì dán nhãn.
+Họp & báo cáo	下午三点钟开生产会议。	Ba giờ chiều họp sản xuất.
+Họp & báo cáo	昨天的产量没有达到目标。	Sản lượng hôm qua không đạt mục tiêu.
+Họp & báo cáo	主要原因是换型时间太长。	Nguyên nhân chính là thời gian đổi mã hàng quá dài.
+Họp & báo cáo	我们下周想改一下作业流程。	Tuần sau chúng tôi muốn sửa lại quy trình thao tác.
+Họp & báo cáo	请大家按时提交日报。	Mọi người nộp báo cáo ngày đúng giờ.
+Họp & báo cáo	这个问题由谁负责跟进？	Vấn đề này ai phụ trách theo dõi?
+Họp & báo cáo	我同意这个方案，但是成本有点高。	Tôi đồng ý phương án này, nhưng chi phí hơi cao.
+Họp & báo cáo	有结果了我马上通知你。	Có kết quả tôi sẽ báo anh ngay.
+Số & đơn vị	公差是正负零点零五毫米。	Dung sai là cộng trừ 0,05 mi-li-mét.
+Số & đơn vị	气压要保持在零点五兆帕以上。	Áp suất khí phải giữ trên 0,5 MPa.
+Số & đơn vị	扭力设定为一点二牛米。	Lực xiết đặt là 1,2 N·m.
+Số & đơn vị	温度不能超过八十度。	Nhiệt độ không được vượt quá 80 độ.
+Số & đơn vị	这条线一个小时能做六百个。	Chuyền này một giờ làm được 600 cái.
+Số & đơn vị	周期时间是十二秒。	Thời gian chu kỳ là 12 giây.
+Số & đơn vị	这台机器的电压是二百二十伏。	Điện áp của máy này là 220 vôn.
+Số & đơn vị	速度先调到百分之五十试一下。	Tốc độ chỉnh xuống 50% trước để thử.

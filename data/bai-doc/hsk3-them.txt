@@ -1,0 +1,187 @@
+@@ 我的一天
+#truoc-cuoi
+中午十二点，我和同事们一起去公司的食堂吃饭。食堂的饭菜很便宜，一个人只要十五块钱，有米饭、两个菜和一碗汤。吃完饭以后，有的人在办公室里睡一会儿，有的人出去走走。我一般会给家里打个电话，问问妈妈和妹妹最近怎么样。
+下午的工作比上午忙，因为很多东西要在下班以前做完。我的工作是检查产品，每个产品都要认真看，不能有一点儿问题。有时候我觉得眼睛很累，就站起来休息几分钟，喝一杯水。
+==
+12 giờ trưa, tôi cùng đồng nghiệp đến nhà ăn công ty ăn cơm. Cơm ở nhà ăn rất rẻ, mỗi người chỉ 15 tệ, có cơm, hai món và một bát canh. Ăn xong, có người ngủ một lát trong văn phòng, có người ra ngoài đi dạo. Tôi thường gọi điện về nhà, hỏi xem dạo này mẹ và em gái thế nào.
+Công việc buổi chiều bận hơn buổi sáng, vì nhiều việc phải làm xong trước giờ tan ca. Công việc của tôi là kiểm tra sản phẩm, sản phẩm nào cũng phải xem kỹ, không được có chút vấn đề nào. Có lúc thấy mắt mỏi, tôi đứng dậy nghỉ vài phút, uống một cốc nước.
+
+@@ 去超市买东西
+#truoc-cuoi
+买完东西，我们去结账。结账的地方也排着很长的队，我们等了差不多二十分钟。服务员告诉我们，今天买东西超过两百块，可以送一个购物袋。妻子很高兴，因为家里的袋子正好用完了。
+回家以前，我们又去超市旁边的小店买了一些面包。那家店的面包又新鲜又便宜，我们每次来都会买一点儿。
+==
+Mua xong, chúng tôi đi thanh toán. Chỗ thanh toán cũng xếp hàng rất dài, chúng tôi đợi gần hai mươi phút. Nhân viên nói hôm nay mua trên hai trăm tệ được tặng một chiếc túi mua hàng. Vợ tôi rất vui vì túi ở nhà vừa dùng hết.
+Trước khi về, chúng tôi còn ghé tiệm nhỏ cạnh siêu thị mua ít bánh mì. Bánh mì ở tiệm đó vừa tươi vừa rẻ, lần nào đến chúng tôi cũng mua một ít.
+
+@@ 我的同事小王
+#truoc-cuoi
+记得有一次，我要给客人写一封中文邮件，可是我写了半天也写不好。小王看到了，就坐在我旁边，一句一句地帮我改。他告诉我，写邮件的时候句子要简单，意思要清楚。从那以后，我每次写完邮件，都会先请他看一下。
+小王不但工作认真，而且很会照顾别人。下班的时候如果下雨，他常常开车把同事们送到地铁站。周末他还会约我们一起去打球、吃饭。大家都说，有小王在，办公室里总是很热闹。
+==
+Còn nhớ có lần tôi phải viết một email tiếng Trung cho khách, nhưng viết mãi không xong. Tiểu Vương thấy vậy liền ngồi cạnh tôi, sửa giúp từng câu một. Cậu ấy bảo khi viết email câu phải đơn giản, ý phải rõ ràng. Từ đó trở đi, mỗi lần viết xong email, tôi đều nhờ cậu ấy xem qua trước.
+Tiểu Vương không những làm việc nghiêm túc mà còn rất biết quan tâm người khác. Lúc tan ca nếu trời mưa, cậu ấy thường lái xe đưa đồng nghiệp ra ga tàu điện ngầm. Cuối tuần cậu ấy còn rủ chúng tôi đi chơi bóng, ăn cơm. Mọi người đều nói có Tiểu Vương thì văn phòng lúc nào cũng vui vẻ.
+
+@@ 一次难忘的旅行
+#truoc-cuoi
+第三天早上，我们想去一个很有名的老街，可是走了很长时间也没找到，原来我们走错了方向。这时候，一位老奶奶看我们很着急，就过来问我们去哪儿。她不但告诉了我们怎么走，还带我们走了一段路。我们非常感谢她。
+老街上有很多小商店，卖衣服的、卖茶的、卖小吃的都有。我给家人买了一些茶和点心，还给自己买了一把漂亮的小伞。中午我们在一家小饭馆吃了饺子，又便宜又好吃。
+==
+Sáng ngày thứ ba, chúng tôi muốn đến một con phố cổ rất nổi tiếng, nhưng đi mãi không thấy, hóa ra là đi nhầm hướng. Lúc đó, một bà cụ thấy chúng tôi sốt ruột liền đến hỏi chúng tôi đi đâu. Bà không những chỉ đường mà còn dẫn chúng tôi đi một đoạn. Chúng tôi vô cùng cảm ơn bà.
+Trên phố cổ có rất nhiều cửa hàng nhỏ, bán quần áo, bán trà, bán đồ ăn vặt đều có. Tôi mua cho gia đình ít trà và bánh, còn mua cho mình một chiếc ô nhỏ rất đẹp. Buổi trưa chúng tôi ăn sủi cảo ở một quán nhỏ, vừa rẻ vừa ngon.
+
+@@ 感冒了
+#truoc-cuoi
+医院里看病的人很多，我先在机器上挂了号，然后坐在外面等。等了差不多一个小时，才轮到我。医生先问我哪儿不舒服，又让我张开嘴，看了看我的嗓子，还给我量了体温：三十八度二。
+医生说："你这是感冒了，不太严重，不用打针。这几天别吃太辣的东西，晚上早点儿睡觉。如果三天以后还发烧，就再来医院看看。"我拿了药，又在医院旁边的超市买了一些水果。
+==
+Bệnh viện rất đông người khám, tôi lấy số trên máy trước rồi ngồi chờ bên ngoài. Đợi gần một tiếng mới đến lượt. Bác sĩ hỏi tôi khó chịu ở đâu, bảo tôi há miệng, xem họng, còn đo nhiệt độ cho tôi: 38,2 độ.
+Bác sĩ nói: "Anh bị cảm, không nặng lắm, không cần tiêm. Mấy hôm nay đừng ăn đồ cay quá, buổi tối ngủ sớm. Nếu ba ngày sau vẫn sốt thì quay lại bệnh viện khám." Tôi lấy thuốc, rồi mua thêm ít hoa quả ở siêu thị cạnh bệnh viện.
+
+@@ 我的房间
+我打算下个月在房间里放几盆花。朋友告诉我，有一种绿色的小花很容易养，一个星期只需要浇一次水。我觉得房间里有了花，一定会更漂亮。
+另外，我还想买一个小书架。现在我的书都放在桌子上和床旁边，有点儿乱，找书的时候很不方便。有了书架，我就可以把书都放在一起了。我希望我的小房间越来越舒服，越来越像一个真正的家。
+==
+Tôi định tháng sau đặt vài chậu hoa trong phòng. Bạn tôi bảo có một loại hoa nhỏ màu xanh rất dễ trồng, mỗi tuần chỉ cần tưới một lần. Tôi nghĩ phòng có hoa chắc chắn sẽ đẹp hơn.
+Ngoài ra, tôi còn muốn mua một giá sách nhỏ. Bây giờ sách của tôi để hết trên bàn và cạnh giường, hơi lộn xộn, lúc tìm sách rất bất tiện. Có giá sách rồi, tôi có thể để sách chung một chỗ. Tôi mong căn phòng nhỏ của mình ngày càng dễ chịu, ngày càng giống một mái nhà thật sự.
+
+@@ 学做中国菜
+学会了这个菜以后，我对做中国菜越来越感兴趣。上个周末，小李又教我包饺子。包饺子比炒菜难多了，我包的饺子有的太大，有的太小，还有几个煮的时候破了。小李笑着说："没关系，第一次都是这样。"
+现在，我每个星期都会做两三次中国菜。我还在手机上找了很多做菜的视频，一边看一边学。我的下一个目标是学会做红烧肉，因为这是我最喜欢吃的中国菜。等我学会了，我要请朋友们来我家吃饭。
+==
+Học được món này rồi, tôi càng ngày càng hứng thú với việc nấu món Trung Quốc. Cuối tuần trước, Tiểu Lý lại dạy tôi gói sủi cảo. Gói sủi cảo khó hơn xào nhiều, sủi cảo tôi gói cái thì to quá, cái thì nhỏ quá, còn vài cái bị vỡ khi luộc. Tiểu Lý cười nói: "Không sao, lần đầu ai cũng thế."
+Bây giờ mỗi tuần tôi nấu món Trung Quốc hai ba lần. Tôi còn tìm nhiều video nấu ăn trên điện thoại, vừa xem vừa học. Mục tiêu tiếp theo của tôi là học nấu thịt kho tàu, vì đây là món Trung Quốc tôi thích ăn nhất. Học được rồi, tôi sẽ mời bạn bè đến nhà ăn cơm.
+
+@@ 坐地铁
+#truoc-cuoi
+坐地铁也要注意一些事情。比如，在地铁里不能吃东西，说话的声音要小一点儿，上车的时候要先让里面的人下来。还有，自己的东西一定要拿好。有一次，我在车上看手机看得太认真，下车的时候把包忘在了座位上。
+我马上找到了地铁站的工作人员，他们帮我打电话问了一下。一个小时以后，我在终点站拿回了我的包，里面的东西一样都没少。从那以后，我下车以前都会看一看座位上有没有自己的东西。
+==
+Đi tàu điện ngầm cũng phải chú ý một số điều. Ví dụ trong tàu không được ăn uống, nói chuyện phải nhỏ tiếng một chút, lúc lên tàu phải để người bên trong xuống trước. Còn nữa, đồ của mình nhất định phải giữ cẩn thận. Có lần tôi mải xem điện thoại trên tàu, lúc xuống để quên túi trên ghế.
+Tôi lập tức tìm nhân viên ga tàu, họ gọi điện hỏi giúp tôi. Một tiếng sau, tôi nhận lại túi ở ga cuối, đồ bên trong không thiếu thứ gì. Từ đó trở đi, trước khi xuống tàu tôi đều nhìn xem trên ghế còn đồ của mình không.
+
+@@ 生日礼物
+妈妈生日那天晚上，我们一家人去了一家很有名的饭馆吃饭。姐姐还准备了一个大蛋糕，上面写着"妈妈生日快乐"。吃蛋糕以前，我们让妈妈许一个愿望。妈妈笑着说，她的愿望就是我们都身体健康，工作顺利。
+吃完饭，爸爸也拿出了他的礼物：一条红色的围巾。妈妈说，这是她过得最开心的一个生日。看到妈妈那么高兴，我觉得这次的生日礼物真是选对了。
+==
+Tối hôm sinh nhật mẹ, cả nhà chúng tôi đến một nhà hàng rất nổi tiếng ăn tối. Chị tôi còn chuẩn bị một chiếc bánh kem lớn, trên đó viết "Chúc mẹ sinh nhật vui vẻ". Trước khi ăn bánh, chúng tôi bảo mẹ ước một điều. Mẹ cười nói điều ước của mẹ là các con đều khỏe mạnh, công việc thuận lợi.
+Ăn xong, bố cũng lấy ra món quà của mình: một chiếc khăn quàng màu đỏ. Mẹ nói đây là sinh nhật vui nhất của mẹ. Thấy mẹ vui như vậy, tôi thấy món quà sinh nhật lần này đúng là chọn đúng rồi.
+
+@@ 我的爱好
+#truoc-cuoi
+有一次爬山的时候，天气突然变了，开始下大雨。我没有带伞，只好在山上的一个小房子里等雨停。在那里我认识了几个也喜欢爬山的朋友，我们一边等一边聊天，聊得非常开心。从那以后，我们常常一起去爬山。
+现在我们有一个小组，一共有八个人，大家年龄不一样，工作也不一样，但是都很喜欢运动。每次爬到山上，我们都会拍一张照片，看看谁最累，谁最快。
+==
+Có lần đang leo núi thì trời đột nhiên thay đổi, mưa to. Tôi không mang ô, đành đợi tạnh mưa trong một căn nhà nhỏ trên núi. Ở đó tôi quen mấy người bạn cũng thích leo núi, chúng tôi vừa đợi vừa trò chuyện, nói chuyện rất vui. Từ đó, chúng tôi thường cùng nhau đi leo núi.
+Bây giờ chúng tôi có một nhóm nhỏ, tổng cộng tám người, tuổi tác mỗi người một khác, công việc cũng khác nhau, nhưng đều thích vận động. Lần nào leo lên đỉnh, chúng tôi cũng chụp một tấm ảnh, xem ai mệt nhất, ai nhanh nhất.
+
+@@ 搬家
+新家附近的环境也很好。楼下有一个小超市，买东西很方便；对面有一家面馆，早上可以去那儿吃一碗热热的面条。晚上吃完饭，我常常去旁边的公园散散步，那里有很多带着孩子的人，非常热闹。
+住在这里，我每天早上可以多睡半个小时，下班以后也有更多的时间做自己喜欢的事情。虽然搬家很累，但是我觉得很值得。
+==
+Môi trường quanh nhà mới cũng rất tốt. Dưới tầng có một siêu thị nhỏ, mua đồ rất tiện; đối diện có một quán mì, buổi sáng có thể ăn một bát mì nóng hổi. Tối ăn xong, tôi thường đi dạo ở công viên bên cạnh, ở đó có nhiều người dắt con nhỏ, rất nhộn nhịp.
+Sống ở đây, sáng nào tôi cũng được ngủ thêm nửa tiếng, tan làm cũng có nhiều thời gian hơn để làm việc mình thích. Tuy chuyển nhà rất mệt nhưng tôi thấy rất đáng.
+
+@@ 春节
+今年春节，我打算请几个中国同事来我家，给他们做一顿越南菜，让他们尝一尝我们的春节食物。我还想告诉他们，在越南，春节的时候人们喜欢在家里放桃花或者金橘，希望新的一年一切顺利。
+春节不只是一个节日，更是家人在一起的时间。不管在哪个国家，人们都希望在这个时候回到家里，和自己的家人一起迎接新的一年。
+==
+Tết năm nay, tôi định mời vài đồng nghiệp Trung Quốc đến nhà, nấu cho họ một bữa món Việt, để họ nếm thử đồ ăn Tết của chúng tôi. Tôi còn muốn kể cho họ nghe ở Việt Nam, ngày Tết mọi người thích bày hoa đào hoặc cây quất trong nhà, mong năm mới mọi việc suôn sẻ.
+Tết không chỉ là một ngày lễ mà còn là thời gian gia đình sum họp. Dù ở nước nào, mọi người đều mong vào lúc này được trở về nhà, cùng gia đình đón chào năm mới.
+
+@@ 第一次面试
+上班的第一天，经理带我认识了办公室里的每一位同事，又告诉我公司的一些规定。我的工作是帮助经理准备会议的材料，还要给客户回邮件。刚开始我做得很慢，常常要问别人。
+但是同事们都很热情，有不懂的地方，他们都会耐心地告诉我。一个月以后，我已经能自己完成大部分工作了。现在想起那次面试，我还觉得很紧张，但是也很高兴，因为它让我找到了一份喜欢的工作。
+==
+Ngày đầu đi làm, quản lý dẫn tôi làm quen với từng đồng nghiệp trong văn phòng, rồi nói cho tôi một số quy định của công ty. Công việc của tôi là giúp quản lý chuẩn bị tài liệu họp, còn phải trả lời email khách hàng. Lúc đầu tôi làm rất chậm, thường phải hỏi người khác.
+Nhưng đồng nghiệp đều rất nhiệt tình, chỗ nào không hiểu, họ đều kiên nhẫn chỉ cho tôi. Một tháng sau, tôi đã tự hoàn thành được phần lớn công việc. Giờ nghĩ lại lần phỏng vấn đó tôi vẫn thấy hồi hộp, nhưng cũng rất vui, vì nó giúp tôi tìm được một công việc mình thích.
+
+@@ 天气预报
+现在，爷爷也学会了用手机看天气。他发现手机上的天气预报比电视上的更详细，可以看到每个小时的天气，还能看到一个星期以后的天气。每天早上起床以后，他第一件事就是打开手机看一看。
+爷爷常常说："天气变化快，出门前多看一眼，就能少很多麻烦。"现在我也有了这个习惯，每天出门以前都会先看看天气预报，再决定穿什么、带什么。
+==
+Bây giờ ông nội cũng đã biết xem thời tiết trên điện thoại. Ông thấy dự báo trên điện thoại chi tiết hơn trên tivi, xem được thời tiết từng giờ, còn xem được thời tiết một tuần sau. Mỗi sáng ngủ dậy, việc đầu tiên ông làm là mở điện thoại ra xem.
+Ông hay nói: "Thời tiết thay đổi nhanh, trước khi ra ngoài nhìn thêm một cái là bớt được bao nhiêu phiền phức." Giờ tôi cũng có thói quen này, sáng nào trước khi ra khỏi nhà cũng xem dự báo thời tiết rồi mới quyết định mặc gì, mang gì.
+
+@@ 借书
+#truoc-cuoi
+这半年，我在图书馆借了十几本书。有关于电脑的，有关于历史的，也有一些简单的中文小说。看中文小说对我学汉语帮助很大，开始的时候我一页要看半个小时，现在快多了。遇到不认识的字，我就用手机查一查，再写在本子上。
+图书馆的老师看我常常来借中文书，就给我介绍了几本适合我的书。她说，看书最重要的是找到自己感兴趣的内容，这样才能一直看下去。
+==
+Nửa năm nay, tôi đã mượn hơn chục quyển sách ở thư viện. Có sách về máy tính, có sách về lịch sử, cũng có vài cuốn tiểu thuyết tiếng Trung đơn giản. Đọc tiểu thuyết tiếng Trung giúp tôi học tiếng Trung rất nhiều, lúc đầu một trang phải đọc mất nửa tiếng, giờ nhanh hơn nhiều rồi. Gặp chữ không biết, tôi tra bằng điện thoại rồi chép vào sổ.
+Cô ở thư viện thấy tôi hay đến mượn sách tiếng Trung liền giới thiệu cho tôi mấy cuốn hợp với tôi. Cô nói đọc sách quan trọng nhất là tìm được nội dung mình hứng thú, như vậy mới đọc tiếp được mãi.
+
+@@ 去医院看朋友
+一个月以后，小张终于出院了。他给我打电话说，医生让他再在家休息两个星期，然后慢慢开始运动。他还说，他在医院里看完了我留给他的书，现在也喜欢上看书了。
+上个周末，我又去他家看了他。他已经能自己慢慢走路了，看起来精神很好。我们约好，等他的腿完全好了，就一起去踢足球。不过这次，我们都要先做好准备活动，不能再受伤了。
+==
+Một tháng sau, Tiểu Trương cuối cùng cũng ra viện. Cậu ấy gọi điện cho tôi nói bác sĩ bảo nghỉ ở nhà thêm hai tuần rồi từ từ bắt đầu vận động. Cậu ấy còn nói đã đọc hết sách tôi để lại trong bệnh viện, giờ cũng thích đọc sách rồi.
+Cuối tuần trước, tôi lại đến nhà thăm cậu ấy. Cậu ấy đã tự đi lại chậm rãi được, trông tinh thần rất tốt. Chúng tôi hẹn nhau, đợi chân cậu ấy khỏi hẳn sẽ cùng đi đá bóng. Nhưng lần này, cả hai đều phải khởi động kỹ trước, không được bị thương nữa.
+
+@@ 公园里的早上
+#truoc-cuoi
+在打太极拳的人中间，有一位七十多岁的爷爷，他每天都会来教大家。他打得非常好，动作又慢又漂亮。有一天我跑完步，站在旁边看了一会儿，他笑着问我想不想学。从那以后，我每个星期六都跟他学半个小时。
+爷爷说，太极拳看起来很简单，其实要学好很不容易，最重要的是每天坚持。他已经打了四十多年了，所以身体比很多年轻人还好。
+==
+Trong số những người tập thái cực quyền có một ông cụ hơn bảy mươi tuổi, ngày nào ông cũng đến dạy mọi người. Ông tập rất đẹp, động tác vừa chậm vừa uyển chuyển. Một hôm tôi chạy xong, đứng bên cạnh xem một lúc, ông cười hỏi tôi có muốn học không. Từ đó, thứ Bảy nào tôi cũng học ông nửa tiếng.
+Ông nói thái cực quyền trông đơn giản, thật ra muốn học giỏi rất không dễ, quan trọng nhất là kiên trì mỗi ngày. Ông đã tập hơn bốn mươi năm nên sức khỏe còn tốt hơn nhiều người trẻ.
+
+@@ 我的老师
+#truoc-cuoi
+陈老师给我们留的作业也很有意思。她常常让我们去超市、饭馆或者公园，用汉语跟中国人聊几句，然后回来告诉大家我们说了什么。刚开始大家都很害怕，怕说错了别人听不懂。可是做了几次以后，大家都发现，说汉语其实没有那么难。
+有一次我生病了，一个星期没去上课。陈老师给我打电话，问我身体怎么样，还把上课的内容发给了我。我心里非常感动。
+==
+Bài tập cô Trần giao cũng rất thú vị. Cô hay bảo chúng tôi đến siêu thị, nhà hàng hoặc công viên, nói vài câu tiếng Trung với người Trung Quốc, rồi về kể cho cả lớp nghe đã nói gì. Lúc đầu ai cũng sợ, sợ nói sai người ta nghe không hiểu. Nhưng làm vài lần, mọi người đều thấy nói tiếng Trung thật ra không khó đến thế.
+Có lần tôi bị ốm, nghỉ học một tuần. Cô Trần gọi điện hỏi thăm sức khỏe, còn gửi cho tôi nội dung bài học. Trong lòng tôi vô cùng cảm động.
+
+@@ 迟到了
+后来我还想了一个办法：除了手机，我又买了一个小闹钟放在床旁边，每天晚上把两个闹钟都打开。这样就算手机没电了，我也不会起不来。
+另外，我现在每天都比以前早出门十五分钟。就算路上堵车，我也能按时到公司。早一点儿到，还可以先喝杯咖啡，看看今天要做的事情，一天的工作也会更顺利。
+==
+Sau đó tôi nghĩ thêm một cách: ngoài điện thoại, tôi mua một chiếc đồng hồ báo thức nhỏ đặt cạnh giường, tối nào cũng bật cả hai chuông. Như vậy dù điện thoại hết pin tôi cũng không ngủ quên.
+Ngoài ra, bây giờ ngày nào tôi cũng ra khỏi nhà sớm hơn trước mười lăm phút. Dù trên đường tắc xe tôi vẫn đến công ty đúng giờ. Đến sớm một chút còn có thể uống cốc cà phê, xem hôm nay cần làm những việc gì, công việc cả ngày cũng suôn sẻ hơn.
+
+@@ 中国的茶
+#truoc-cuoi
+泡茶也有很多讲究。比如泡绿茶的时候，水不能太热，不然茶的味道会变苦；泡红茶的时候，水就要热一点儿。给客人倒茶的时候，一般不要倒得太满，倒七八分就可以了。客人喝完了，主人会马上再给他倒上。
+在中国的很多城市，都有专门喝茶的茶馆。人们在茶馆里一边喝茶，一边聊天、下棋，一坐就是一个下午。
+==
+Pha trà cũng có nhiều điều cần chú ý. Ví dụ pha trà xanh thì nước không được quá nóng, nếu không vị trà sẽ đắng; pha hồng trà thì nước phải nóng hơn một chút. Khi rót trà cho khách thường không rót quá đầy, rót khoảng bảy tám phần là được. Khách uống hết, chủ nhà sẽ rót thêm ngay.
+Ở nhiều thành phố Trung Quốc đều có quán trà chuyên để uống trà. Người ta ngồi trong quán trà vừa uống trà vừa trò chuyện, chơi cờ, ngồi một mạch hết cả buổi chiều.
+
+@@ 骑自行车上班
+#truoc-cuoi
+当然，骑自行车也有不方便的时候。下雨天骑车很危险，衣服也容易湿，所以下雨的时候我还是开车。夏天天气太热，骑到公司常常一身汗，我就在包里多带一件衬衫。
+为了安全，我买了一个头盔，骑车的时候一定会戴上。晚上骑车回家的时候，我还会打开车灯，让路上的车和行人能看见我。
+==
+Tất nhiên đạp xe cũng có lúc bất tiện. Ngày mưa đạp xe rất nguy hiểm, quần áo cũng dễ ướt, nên trời mưa tôi vẫn lái ô tô. Mùa hè trời quá nóng, đạp đến công ty thường ướt đẫm mồ hôi, tôi mang thêm một chiếc áo sơ mi trong túi.
+Để an toàn, tôi mua một chiếc mũ bảo hiểm, lúc đạp xe nhất định đội vào. Buổi tối đạp xe về nhà, tôi còn bật đèn xe để ô tô và người đi đường nhìn thấy tôi.
+
+@@ 打电话订饭
+现在订饭比以前更方便了，大家都用手机订。打开手机，就能看到附近所有的饭馆，每个菜的价格和照片都很清楚，还能看到别人的评价。选好以后，用手机付钱，饭就会送到公司门口。
+不过，经理常常提醒我们，不要每天都吃外面的饭，因为外面的菜一般比较油、比较咸。所以现在我一个星期订两三次饭，其他时候就自己带饭。
+==
+Bây giờ đặt cơm còn tiện hơn trước, mọi người đều đặt bằng điện thoại. Mở điện thoại ra là thấy tất cả nhà hàng gần đó, giá và ảnh từng món đều rất rõ, còn xem được đánh giá của người khác. Chọn xong, trả tiền bằng điện thoại, cơm sẽ được giao đến cổng công ty.
+Nhưng quản lý hay nhắc chúng tôi đừng ngày nào cũng ăn cơm ngoài, vì món ăn bên ngoài thường khá nhiều dầu, khá mặn. Nên bây giờ mỗi tuần tôi đặt cơm hai ba lần, còn lại thì tự mang cơm.
+
+@@ 找钥匙
+我非常感谢阿姨，第二天买了一些水果送给她。阿姨笑着说："邻居之间互相帮助是应该的。"从那以后，我们两家的关系越来越好，有时候她做了好吃的，也会给我们送一点儿。
+这件事以后，我把家里的一把钥匙放在了妻子的包里，又在门口装了一个可以用密码开的门锁。现在就算忘了带钥匙，我也不用担心进不了门了。
+==
+Tôi vô cùng cảm ơn cô, hôm sau mua ít hoa quả biếu cô. Cô cười nói: "Hàng xóm giúp đỡ nhau là chuyện nên làm." Từ đó quan hệ hai nhà ngày càng tốt, có lúc cô nấu món ngon cũng mang sang cho chúng tôi một ít.
+Sau chuyện này, tôi để một chiếc chìa khóa nhà trong túi của vợ, rồi lắp ở cửa một ổ khóa mở bằng mật mã. Bây giờ dù quên mang chìa khóa, tôi cũng không phải lo không vào được nhà nữa.
+
+@@ 学开车
+考试那天我很紧张，可是我想起师傅的话："别着急，慢慢开，看清楚再走。"考试的时候，我按照练习的样子，一步一步地做完了。最后，我通过了考试！
+拿到驾驶证以后，我第一个给师傅打了电话。师傅说："拿到驾驶证只是开始，以后开车一定要注意安全。"我会一直记住他的话。
+==
+Hôm thi tôi rất hồi hộp, nhưng tôi nhớ lời thầy: "Đừng vội, lái từ từ, nhìn rõ rồi hãy đi." Lúc thi, tôi làm từng bước y như lúc luyện tập. Cuối cùng tôi đã thi đỗ!
+Lấy được bằng lái xong, người đầu tiên tôi gọi điện là thầy. Thầy nói: "Có bằng lái chỉ là bắt đầu, sau này lái xe nhất định phải chú ý an toàn." Tôi sẽ luôn ghi nhớ lời thầy.
+
+@@ 周末的计划
+#truoc-cuoi
+为了这次出去玩，大家都在准备东西。小王说他会带水果和饮料，小李会做一些面包，我准备带一个大的西瓜。另外，我们还要带上帽子和水，因为河边的太阳很大。
+我们打算下午四点左右回家。如果大家玩得很高兴，以后我们每个月都可以这样出去玩一次。
+==
+Để chuẩn bị cho chuyến đi chơi này, mọi người đều đang chuẩn bị đồ. Tiểu Vương nói sẽ mang hoa quả và đồ uống, Tiểu Lý sẽ làm ít bánh mì, tôi chuẩn bị mang một quả dưa hấu to. Ngoài ra, chúng tôi còn phải mang mũ và nước, vì nắng ở bờ sông rất gắt.
+Chúng tôi định khoảng 4 giờ chiều về nhà. Nếu mọi người chơi vui, sau này mỗi tháng chúng tôi có thể đi chơi như vậy một lần.

@@ -1,0 +1,238 @@
+cap	nhom	cau_truc	y_nghia	vi_du	dich
+1	Câu cơ bản	A 是 B	A là B (xác định, phân loại)	我是越南人。	Tôi là người Việt Nam.
+1	Câu cơ bản	A 不是 B	A không phải là B	他不是老师，是医生。	Anh ấy không phải giáo viên, là bác sĩ.
+1	Câu cơ bản	主语 + 很 + 形容词	Câu vị ngữ tính từ, thường thêm 很 (không dịch là "rất")	今天很热。	Hôm nay nóng.
+1	Câu cơ bản	A 有 B	A có B (sở hữu)	我有两个哥哥。	Tôi có hai anh trai.
+1	Câu cơ bản	A 没有 B	A không có B	我没有车。	Tôi không có xe.
+1	Câu cơ bản	地方 + 有 + 数量 + 名词	Ở đâu đó có cái gì (tồn tại)	桌子上有一本书。	Trên bàn có một quyển sách.
+1	Câu cơ bản	地方 + 是 + 名词	Ở đâu đó là cái gì	学校前面是一个商店。	Phía trước trường là một cửa hàng.
+1	Câu hỏi	……吗？	Câu hỏi có/không	你是学生吗？	Bạn là học sinh phải không?
+1	Câu hỏi	……呢？	Hỏi lại "còn … thì sao?"	我很好，你呢？	Tôi khỏe, còn bạn?
+1	Câu hỏi	动词 + 不 + 动词	Câu hỏi chính phản (có … không)	你去不去？	Bạn có đi không?
+1	Câu hỏi	什么 / 谁 / 哪儿 / 几 / 多少	Đại từ nghi vấn: gì / ai / đâu / mấy / bao nhiêu	你叫什么名字？	Bạn tên là gì?
+1	Câu hỏi	怎么 + 动词	Làm thế nào; sao lại	去火车站怎么走？	Đến ga tàu đi thế nào?
+1	Câu hỏi	……怎么样？	… thế nào? (hỏi ý kiến)	我们明天去公园，怎么样？	Mai chúng ta đi công viên, thế nào?
+1	Câu hỏi	为什么……？	Tại sao …?	你为什么不吃饭？	Sao bạn không ăn cơm?
+1	Phó từ	都 + 动词	Đều, tất cả	我们都是中国人。	Chúng tôi đều là người Trung Quốc.
+1	Phó từ	也 + 动词	Cũng	我也喜欢喝茶。	Tôi cũng thích uống trà.
+1	Phó từ	太 + 形容词 + 了	Quá …	这件衣服太贵了！	Cái áo này đắt quá!
+1	Phó từ	有点儿 + 形容词	Hơi … (thường ý không hài lòng)	今天有点儿冷。	Hôm nay hơi lạnh.
+1	Phó từ	(正)在 + 动词 + (呢)	Đang làm gì	妈妈在做饭呢。	Mẹ đang nấu cơm.
+1	Trợ từ	动词 + 了 (+ 宾语)	Hành động đã hoàn thành	我买了一个手机。	Tôi đã mua một cái điện thoại.
+1	Trợ từ	……了。(cuối câu)	Tình huống đã thay đổi	下雨了。	Trời mưa rồi.
+1	Trợ từ	……吧。	Đề nghị, rủ rê; phỏng đoán	我们走吧。	Chúng ta đi thôi.
+1	Trợ từ	A 的 B	B của A; định ngữ bổ nghĩa cho B	这是我的书。	Đây là sách của tôi.
+1	Câu liên động	去/来 + 地方 + 动词	Đi/đến đâu để làm gì	我去超市买东西。	Tôi đi siêu thị mua đồ.
+1	Câu liên động	坐/骑 + 交通工具 + 去 + 地方	Đi đâu bằng phương tiện gì	他每天坐地铁去公司。	Anh ấy ngày nào cũng đi tàu điện ngầm đến công ty.
+1	Câu hai tân ngữ	动词 + 人 + 东西	Cho/hỏi/dạy ai cái gì	老师教我们汉语。	Thầy giáo dạy chúng tôi tiếng Trung.
+1	Thời gian	时间 + 主语 + 动词	Từ chỉ thời gian đứng trước động từ	我明天上午八点上班。	Tôi đi làm lúc 8 giờ sáng mai.
+1	Thời gian	动词 + 次数	Làm bao nhiêu lần (bổ ngữ động lượng)	这个电影我看了两次。	Bộ phim này tôi đã xem hai lần.
+1	Mệnh lệnh	请 + 动词	Mời, xin hãy …	请坐。请喝茶。	Mời ngồi. Mời uống trà.
+1	Mệnh lệnh	不要 + 动词	Đừng …	上课的时候不要说话。	Trong giờ học đừng nói chuyện.
+2	Phó từ	已经 + 动词 + 了	Đã … rồi	我已经吃饭了。	Tôi đã ăn cơm rồi.
+2	Phó từ	(快)要 / 就要 + 动词 + 了	Sắp … rồi	火车快要开了。	Tàu sắp chạy rồi.
+2	Phó từ	别 + 动词	Đừng …	别着急，慢慢说。	Đừng vội, nói từ từ.
+2	Phó từ	还 + 动词/形容词	Vẫn còn; còn (thêm)	他还在睡觉。	Anh ấy vẫn đang ngủ.
+2	Phó từ	再 + 动词	Lại (lần nữa, chưa xảy ra); rồi mới	请你再说一遍。	Bạn nói lại lần nữa nhé.
+2	Phó từ	最 + 形容词	Nhất	我最喜欢吃苹果。	Tôi thích ăn táo nhất.
+2	Phó từ	一起 + 动词	Cùng nhau	我们一起去吧。	Chúng ta cùng đi nhé.
+2	Trợ từ	动词 + 过	Đã từng	我去过北京。	Tôi đã từng đến Bắc Kinh.
+2	Trợ từ	动词 + 着	Trạng thái đang tiếp diễn	门开着，里面没有人。	Cửa đang mở, bên trong không có ai.
+2	Trợ từ	形容词 + 地 + 动词	Trạng ngữ chỉ cách thức	他高兴地说："我考上了！"	Anh ấy vui vẻ nói: "Tôi đỗ rồi!"
+2	Bổ ngữ	动词 + 得 + 形容词	Bổ ngữ trạng thái: làm … như thế nào	她说汉语说得很好。	Cô ấy nói tiếng Trung rất giỏi.
+2	Bổ ngữ	动词 + 完/好/懂/错/会	Bổ ngữ kết quả: xong / tốt / hiểu / sai / biết	作业我做完了。	Bài tập tôi làm xong rồi.
+2	Bổ ngữ	动词 + 来/去	Bổ ngữ xu hướng đơn: lại gần / ra xa người nói	他从楼上下来了。	Anh ấy từ trên lầu đi xuống rồi.
+2	Bổ ngữ	动词 + 出来/进去/回来/过去…	Bổ ngữ xu hướng kép	他跑出去了。	Anh ấy chạy ra ngoài rồi.
+2	Bổ ngữ	动词 + 了 + 时间段	Làm trong bao lâu	我学了三年汉语。	Tôi đã học tiếng Trung ba năm.
+2	So sánh	A 比 B + 形容词	A … hơn B	哥哥比我高。	Anh trai cao hơn tôi.
+2	So sánh	A 比 B + 形容词 + 一点儿/多了/数量	A hơn B một chút / nhiều / bao nhiêu	他比我大三岁。	Anh ấy lớn hơn tôi ba tuổi.
+2	Câu hỏi	A 还是 B？	A hay B? (câu hỏi lựa chọn)	你喝茶还是喝咖啡？	Bạn uống trà hay cà phê?
+2	Câu phức	因为……，所以……	Vì … nên …	因为下雨，所以我没去。	Vì trời mưa nên tôi không đi.
+2	Câu phức	虽然……，但是……	Tuy … nhưng …	虽然很累，但是我很高兴。	Tuy rất mệt nhưng tôi rất vui.
+2	Câu phức	一……就……	Hễ … là …; vừa … đã …	我一到家就给你打电话。	Tôi vừa về đến nhà là gọi cho bạn ngay.
+2	Cố định	还是……吧	Thôi thì … đi (khuyên chọn)	太晚了，你还是明天再去吧。	Muộn quá rồi, thôi mai bạn hãy đi.
+2	Cố định	都……了	Đã … rồi (nhấn mạnh muộn/nhiều)	都十二点了，快睡吧。	Đã 12 giờ rồi, mau ngủ đi.
+2	Câu vị ngữ chủ vị	主语 + (主语2 + 谓语)	Câu vị ngữ chủ vị: "ai đó thì … thế nào"	他身体很好。	Sức khỏe anh ấy rất tốt.
+3	Câu chữ 把	主语 + 把 + 宾语 + 动词 + 结果/趋向补语	Xử lý tân ngữ, nhấn mạnh kết quả tác động	我把作业写完了。	Tôi đã làm xong bài tập.
+3	Câu chữ 把	主语 + 把 + 宾语 + 动词 + 在/到 + 地方	Đặt/đưa cái gì đến đâu	请把书放在桌子上。	Hãy đặt sách lên bàn.
+3	Câu chữ 把	主语 + 把 + 宾语1 + 动词 + (给) + 宾语2	Đưa/trả cái gì cho ai	我把钱还给他了。	Tôi đã trả tiền cho anh ấy rồi.
+3	Câu bị động	主语 + 被 + (人) + 动词 + 其他	Bị / được (bị động)	我的自行车被朋友骑走了。	Xe đạp của tôi bị bạn đạp đi mất rồi.
+3	So sánh	A 比 B + 更/还 + 形容词	A còn … hơn B	今天比昨天更冷。	Hôm nay còn lạnh hơn hôm qua.
+3	So sánh	A 跟 B 一样 (+ 形容词)	A giống B; A … như B	我的手机跟你的一样。	Điện thoại của tôi giống của bạn.
+3	So sánh	A 没有 B (这么/那么) + 形容词	A không … bằng B	这个房间没有那个房间大。	Phòng này không rộng bằng phòng kia.
+3	So sánh	A 不比 B + 形容词	A không hơn B (gần bằng nhau)	他不比我高多少。	Anh ấy không cao hơn tôi bao nhiêu.
+3	So sánh	越来越 + 形容词	Càng ngày càng …	天气越来越暖和了。	Thời tiết càng ngày càng ấm.
+3	So sánh	越……越……	Càng … càng …	这本书我越看越喜欢。	Cuốn sách này tôi càng đọc càng thích.
+3	Câu phức	不但……，而且……	Không những … mà còn …	他不但会说英语，而且会说汉语。	Anh ấy không những biết nói tiếng Anh mà còn biết nói tiếng Trung.
+3	Câu phức	如果……，就……	Nếu … thì …	如果明天下雨，我们就不去了。	Nếu mai mưa thì chúng ta không đi nữa.
+3	Câu phức	……的话，就……	Nếu … thì … (khẩu ngữ)	你累的话，就休息一会儿吧。	Nếu mệt thì bạn nghỉ một lát đi.
+3	Câu phức	只要……，就……	Chỉ cần … là …	只要你努力，就一定能学好。	Chỉ cần bạn cố gắng là nhất định học tốt.
+3	Câu phức	只有……，才……	Chỉ có … mới …	只有多练习，才能说得好。	Chỉ có luyện nhiều mới nói giỏi được.
+3	Câu phức	先……，再/然后……	Trước … sau đó …	我们先吃饭，然后去看电影。	Chúng ta ăn cơm trước, sau đó đi xem phim.
+3	Câu phức	一边……，一边……	Vừa … vừa … (hai hành động cùng lúc)	他一边听音乐，一边做作业。	Cậu ấy vừa nghe nhạc vừa làm bài tập.
+3	Câu phức	又……，又……	Vừa … vừa … (hai tính chất)	这个苹果又大又甜。	Quả táo này vừa to vừa ngọt.
+3	Câu phức	或者……，或者……	Hoặc … hoặc …	周末我或者在家看书，或者去打球。	Cuối tuần tôi hoặc ở nhà đọc sách, hoặc đi chơi bóng.
+3	Câu phức	为了……，……	Để …, vì mục đích …	为了学好汉语，他每天听广播。	Để học giỏi tiếng Trung, ngày nào anh ấy cũng nghe đài.
+3	Câu phức	虽然……，可是……	Tuy … nhưng …	虽然他很忙，可是每天都锻炼。	Tuy anh ấy rất bận nhưng ngày nào cũng tập thể dục.
+3	Cố định	除了……(以外)，……还/也……	Ngoài … ra, còn/cũng …	除了汉语以外，我还学日语。	Ngoài tiếng Trung, tôi còn học tiếng Nhật.
+3	Cố định	除了……(以外)，……都……	Trừ … ra, đều …	除了小王，大家都来了。	Trừ Tiểu Vương ra, mọi người đều đến rồi.
+3	Cố định	对……来说	Đối với … mà nói	对我来说，这个问题很难。	Đối với tôi, vấn đề này rất khó.
+3	Cố định	一点儿也不/没……	Một chút cũng không …	这个菜一点儿也不辣。	Món này không cay chút nào.
+3	Cố định	一 + 量词 + 也/都 + 不/没……	Một … cũng không	我一个人也不认识。	Tôi không quen một ai cả.
+3	Cố định	从……起	Bắt đầu từ …	从明天起，我要早点儿起床。	Từ mai, tôi phải dậy sớm hơn.
+3	Cố định	该……了	Đến lúc phải … rồi	十一点了，你该睡觉了。	11 giờ rồi, bạn nên đi ngủ rồi.
+3	Cố định	在……上/中/下	Về mặt …; trong …	在学习上，他给了我很多帮助。	Về mặt học tập, anh ấy đã giúp tôi rất nhiều.
+3	Cố định	看起来 / 看上去	Trông có vẻ …	他看起来很累。	Trông anh ấy có vẻ rất mệt.
+3	Cố định	一般来说	Nói chung	一般来说，南方比北方暖和。	Nói chung miền Nam ấm hơn miền Bắc.
+3	Bổ ngữ	动词 + 得/不 + 补语	Bổ ngữ khả năng: có thể / không thể …	黑板上的字你看得见吗？	Chữ trên bảng bạn có nhìn thấy không?
+3	Bổ ngữ	形容词 + 极了	… cực kỳ	今天的天气好极了。	Thời tiết hôm nay đẹp cực kỳ.
+3	Bổ ngữ	动词 + 起来	Bắt đầu …	听了这个消息，大家都笑起来了。	Nghe tin này, mọi người đều bật cười.
+3	Bổ ngữ	动词 + 下去	Tiếp tục …	不管多难，我都要学下去。	Dù khó đến mấy tôi cũng phải học tiếp.
+3	Bổ ngữ	动词 + 到/住/走/上	Bổ ngữ kết quả mở rộng: đạt được / giữ chặt / đi mất / lên	我终于买到票了。	Cuối cùng tôi cũng mua được vé rồi.
+3	Nhấn mạnh	是……的	Nhấn mạnh thời gian, địa điểm, cách thức của việc đã xảy ra	我是坐飞机来的。	Tôi đến bằng máy bay.
+3	Lặp động từ	主语 + 动词 + 宾语 + 动词 + 得…	Câu lặp động từ khi có cả tân ngữ và bổ ngữ	他打球打得很好。	Anh ấy chơi bóng rất giỏi.
+3	Đại từ nghi vấn	疑问词 + 都/也……	Bất cứ … đều …	这件事谁都知道。	Việc này ai cũng biết.
+3	Đại từ nghi vấn	疑问词 …… 疑问词 ……	Muốn … gì thì … nấy	你想吃什么就点什么。	Bạn muốn ăn gì thì gọi món nấy.
+4	Câu phức	不仅/不光……，还/而且……	Không chỉ … mà còn …	这家饭馆不仅菜好吃，而且价格便宜。	Quán này không chỉ món ăn ngon mà giá còn rẻ.
+4	Câu phức	既……，又/也……	Vừa … vừa …	她既聪明又漂亮。	Cô ấy vừa thông minh vừa xinh đẹp.
+4	Câu phức	不是……，而是……	Không phải … mà là …	我不是不想去，而是没有时间。	Không phải tôi không muốn đi mà là không có thời gian.
+4	Câu phức	不是……，就是……	Không phải … thì là … (một trong hai)	他周末不是看书，就是睡觉。	Cuối tuần anh ấy không đọc sách thì ngủ.
+4	Câu phức	一方面……，另一方面……	Một mặt … mặt khác …	一方面工作很忙，另一方面还要照顾孩子。	Một mặt công việc rất bận, mặt khác còn phải chăm con.
+4	Câu phức	首先……，其次……	Đầu tiên …, tiếp theo …	首先要认真看说明书，其次要按步骤操作。	Đầu tiên phải đọc kỹ hướng dẫn, tiếp theo phải thao tác theo từng bước.
+4	Câu phức	……，于是……	… thế là …	他觉得很无聊，于是出去散步了。	Anh ấy thấy rất chán, thế là ra ngoài đi dạo.
+4	Câu phức	……，甚至……	…, thậm chí …	他工作太忙，甚至忘了吃饭。	Anh ấy bận việc quá, thậm chí quên cả ăn.
+4	Câu phức	连……也/都……	Ngay cả … cũng …	这个问题连老师都不会。	Câu này ngay cả thầy giáo cũng không biết làm.
+4	Câu phức	尽管……，但是/可是……	Mặc dù … nhưng …	尽管下着大雨，他还是按时到了。	Mặc dù mưa to, anh ấy vẫn đến đúng giờ.
+4	Câu phức	……，然而……	…, thế nhưng … (văn viết)	他很努力，然而成绩并不理想。	Cậu ấy rất cố gắng, thế nhưng thành tích không như mong muốn.
+4	Câu phức	……，不过……	…, có điều …	这件衣服很好看，不过有点儿贵。	Áo này rất đẹp, có điều hơi đắt.
+4	Câu phức	……，否则……	…, nếu không thì …	你得快点儿，否则就来不及了。	Bạn phải nhanh lên, nếu không sẽ không kịp.
+4	Câu phức	要是……，就……	Nếu … thì … (khẩu ngữ)	要是你有问题，就给我打电话。	Nếu bạn có vấn đề thì gọi cho tôi.
+4	Câu phức	不管/无论……，都/也……	Bất kể … đều …	不管刮风下雨，他都坚持跑步。	Bất kể mưa gió, anh ấy đều kiên trì chạy bộ.
+4	Câu phức	既然……，就……	Đã … thì …	既然你已经决定了，就去做吧。	Bạn đã quyết định rồi thì cứ làm đi.
+4	Câu phức	(由于)……，因此……	Do …, vì vậy …	由于天气不好，因此航班推迟了。	Do thời tiết xấu nên chuyến bay bị hoãn.
+4	Câu phức	即使……，也……	Cho dù … cũng …	即使明天下雨，比赛也会照常进行。	Cho dù mai mưa, trận đấu vẫn diễn ra như thường.
+4	Câu phức	就是……，也……	Dù cho … cũng … (khẩu ngữ)	就是再忙，你也要吃早饭。	Dù bận đến mấy, bạn cũng phải ăn sáng.
+4	Câu phức	……，好……	…, để (tiện) …	你把电话号码告诉我，我好联系你。	Bạn cho tôi số điện thoại để tôi tiện liên lạc.
+4	So sánh	A 不如 B (+ 形容词)	A không bằng B	坐公交车不如坐地铁快。	Đi xe buýt không nhanh bằng đi tàu điện ngầm.
+4	So sánh	跟……相比	So với …	跟去年相比，今年的产量提高了。	So với năm ngoái, sản lượng năm nay đã tăng.
+4	So sánh	一 + 量词 + 比 + 一 + 量词	Mỗi … một hơn	天气一天比一天热。	Trời mỗi ngày một nóng hơn.
+4	Câu chữ 把	主语 + 把 + 宾语 + 动词 + 了	Đã xử lý xong tân ngữ	我把那杯咖啡喝了。	Tôi đã uống cốc cà phê đó rồi.
+4	Câu chữ 把	主语 + 把 + 宾语 + 动词 + 一下/一遍	Làm (thử) cái gì một chút / một lượt	请把这份报告检查一遍。	Hãy kiểm tra bản báo cáo này một lượt.
+4	Câu bị động	主语 + 叫/让 + 人 + 动词 + 其他	Bị (ai đó) … (khẩu ngữ)	我的雨伞让人拿走了。	Ô của tôi bị người ta lấy mất rồi.
+4	Câu kiêm ngữ	使/让/叫 + 人 + 动词	Khiến/làm cho ai …	这件事使我很感动。	Việc này khiến tôi rất cảm động.
+4	Câu kiêm ngữ	选/叫 + 人 + 当/做 + 职务	Chọn ai làm …	大家选他当班长。	Mọi người chọn anh ấy làm lớp trưởng.
+4	Phủ định kép	不得不 / 不能不 / 没有……不……	Phủ định kép để nhấn mạnh: buộc phải; ai cũng …	下雨了，我们不得不取消活动。	Trời mưa, chúng tôi buộc phải hủy hoạt động.
+4	Cố định	在……方面	Về phương diện …	在管理方面，他很有经验。	Về mặt quản lý, anh ấy rất có kinh nghiệm.
+4	Cố định	拿……来说	Lấy … làm ví dụ	拿我来说，每天至少走一万步。	Lấy tôi làm ví dụ, mỗi ngày đi ít nhất một vạn bước.
+4	Cố định	为了……而……	Vì … mà …	我们不能为了速度而忽视安全。	Chúng ta không thể vì tốc độ mà xem nhẹ an toàn.
+4	Cố định	再也不/没……	Không bao giờ … nữa	他走了以后，再也没回来过。	Sau khi anh ấy đi, không bao giờ quay lại nữa.
+4	Cố định	来得及 / 来不及	Còn kịp / không kịp	别着急，还来得及。	Đừng vội, vẫn còn kịp.
+4	Cố định	说不定	Không chừng, biết đâu	说不定他已经到了。	Biết đâu anh ấy đã đến rồi.
+4	Cố định	有的是	Có rất nhiều	时间有的是，慢慢来。	Thời gian còn nhiều, cứ từ từ.
+4	Cố định	X 是 X，就是/不过……	… thì có …, chỉ là …	这个手机好是好，就是太贵了。	Điện thoại này tốt thì có tốt, chỉ là đắt quá.
+4	Bổ ngữ	动词 + 得了/不了	Có thể / không thể (làm nổi)	这么多菜，我一个人吃不了。	Nhiều món thế này, một mình tôi ăn không hết.
+4	Bổ ngữ	形容词 + 死了	… chết đi được (mức độ rất cao)	今天累死了。	Hôm nay mệt chết đi được.
+4	Phó từ	竟然 / 居然	Thế mà, vậy mà (bất ngờ)	这么简单的题，他竟然做错了。	Câu dễ thế mà cậu ấy lại làm sai.
+4	Phó từ	难道……吗？	Lẽ nào … sao? (câu hỏi tu từ)	难道你不知道明天考试吗？	Lẽ nào bạn không biết mai thi sao?
+4	Phó từ	并 + 不/没……	Hoàn toàn không … (phủ định điều người khác nghĩ)	这个问题并不难。	Vấn đề này hoàn toàn không khó.
+4	Phó từ	幸亏……，不然……	May mà …, nếu không …	幸亏你提醒我，不然我就忘了。	May mà bạn nhắc tôi, nếu không tôi quên mất rồi.
+5	Câu phức	一旦……，就……	Một khi … thì …	一旦发现问题，就要马上停机。	Một khi phát hiện vấn đề thì phải dừng máy ngay.
+5	Câu phức	万一……，(就)……	Lỡ như …	万一下雨，我们就改天再去。	Lỡ trời mưa thì chúng ta hôm khác đi.
+5	Câu phức	假如……，(就)……	Giả như …	假如我是你，我就不会这样做。	Giả như tôi là bạn, tôi sẽ không làm vậy.
+5	Câu phức	……，要不然/不然……	…, không thì …	快走吧，要不然要迟到了。	Đi nhanh thôi, không thì muộn mất.
+5	Câu phức	……，因而……	…, do đó … (văn viết)	他平时准备充分，因而考得很好。	Bình thường cậu ấy chuẩn bị kỹ, do đó thi rất tốt.
+5	Câu phức	……，可见……	…, có thể thấy …	他连周末都在加班，可见工作有多忙。	Anh ấy cuối tuần cũng tăng ca, có thể thấy công việc bận thế nào.
+5	Câu phức	哪怕……，也……	Dù cho … cũng …	哪怕只有一点儿希望，我们也不放弃。	Dù chỉ còn chút hy vọng, chúng ta cũng không từ bỏ.
+5	Câu phức	不但不/没……，反而……	Không những không … mà ngược lại …	吃了药，他的病不但没好，反而更严重了。	Uống thuốc rồi, bệnh anh ấy không những không khỏi mà còn nặng hơn.
+5	Câu phức	……，为的是……	…, là để …	他每天早起，为的是多学一个小时。	Ngày nào anh ấy cũng dậy sớm, là để học thêm một tiếng.
+5	Câu phức	……，便……	…, liền … (văn viết của 就)	他听完便离开了。	Anh ấy nghe xong liền rời đi.
+5	Câu phức	没有……就没有……	Không có … thì không có …	没有大家的帮助，就没有今天的成绩。	Không có sự giúp đỡ của mọi người thì không có thành tích hôm nay.
+5	Câu phức	再……也……	Dù … đến mấy cũng …	工作再忙也要注意身体。	Công việc bận đến mấy cũng phải giữ gìn sức khỏe.
+5	Câu phức	不……不……	Không … thì không … (điều kiện)	不见不散。	Không gặp không về.
+5	Cố định	(自)……以来	Từ … đến nay	自工厂成立以来，产量一直在增长。	Từ khi nhà máy thành lập đến nay, sản lượng không ngừng tăng.
+5	Cố định	从……来看	Xét từ …	从目前的情况来看，问题不大。	Xét tình hình hiện tại, vấn đề không lớn.
+5	Cố định	由……组成	Do … tạo thành	这条生产线由五个工位组成。	Dây chuyền này gồm năm vị trí làm việc.
+5	Cố định	A 来 A 去	(Làm) đi (làm) lại	他想来想去，还是决定留下。	Anh ấy nghĩ đi nghĩ lại, vẫn quyết định ở lại.
+5	Cố định	说 A 就 A	Nói … là … ngay	他说走就走，谁也拦不住。	Anh ấy nói đi là đi, ai cũng không cản được.
+5	Cố định	不得了	Ghê gớm; … vô cùng	听到这个消息，他高兴得不得了。	Nghe tin này, anh ấy vui vô cùng.
+5	Cố định	用不着	Không cần	这点小事，用不着麻烦你。	Chuyện nhỏ này, không cần làm phiền bạn.
+5	Bổ ngữ	动词/形容词 + 下来/下去/起来	Bổ ngữ xu hướng mở rộng: trạng thái bắt đầu/tiếp diễn/giảm dần	天渐渐黑下来了。	Trời dần dần tối xuống.
+5	Bổ ngữ	形容词 + 得 + 主谓短语/动词短语	Bổ ngữ trạng thái mô tả mức độ	他累得一句话也不想说。	Anh ấy mệt đến mức chẳng muốn nói câu nào.
+5	Câu chữ 把	主语 + 把 + 宾语1 + 动词 + 成/作 + 宾语2	Biến/coi cái gì thành cái gì	请把这段话翻译成越南语。	Hãy dịch đoạn này sang tiếng Việt.
+5	Câu bị động	主语 + 被/让 + 人 + 给 + 动词 + 其他	Bị (nhấn mạnh với 给)	杯子被孩子给打破了。	Cái cốc bị đứa bé làm vỡ mất rồi.
+5	So sánh	A + 形容词 + B + 数量	A hơn B bao nhiêu (không dùng 比)	他大我两岁。	Anh ấy lớn hơn tôi hai tuổi.
+5	Phó từ	毕竟	Rốt cuộc, dù sao thì	别怪他了，他毕竟还是个孩子。	Đừng trách nó nữa, dù sao nó vẫn là trẻ con.
+5	Phó từ	何况	Huống hồ, huống chi	这个问题专家都解决不了，何况我们呢？	Vấn đề này chuyên gia còn không giải quyết được, huống chi chúng ta?
+5	Phó từ	未必	Chưa chắc	贵的东西未必就好。	Đồ đắt chưa chắc đã tốt.
+5	Phó từ	总之	Tóm lại	总之，安全第一。	Tóm lại, an toàn là trên hết.
+5	Phó từ	与其……，不如……	Thà … còn hơn …; … chi bằng …	与其在家等，不如出去找找。	Ngồi nhà chờ chi bằng ra ngoài tìm thử.
+6	Câu phức	要么……，要么……	Hoặc là … hoặc là … (chọn một)	要么现在出发，要么明天再去。	Hoặc xuất phát ngay bây giờ, hoặc mai hãy đi.
+6	Câu phức	虽……，但/却……	Tuy … nhưng … (văn viết)	这个方法虽简单，却很有效。	Phương pháp này tuy đơn giản nhưng rất hiệu quả.
+6	Câu phức	凡是……，都……	Hễ là … đều …	凡是进入车间的人，都必须戴安全帽。	Hễ ai vào xưởng đều phải đội mũ bảo hộ.
+6	Câu phức	除非……，才……	Trừ phi … mới …	除非你亲自去，他才会同意。	Trừ phi bạn đích thân đi, anh ấy mới đồng ý.
+6	Câu phức	除非……，否则/不然……	Trừ phi …, nếu không thì …	除非设备检修完毕，否则不能开机。	Trừ phi thiết bị đã kiểm tra sửa chữa xong, nếu không thì không được bật máy.
+6	Câu phức	就算……，也……	Cho dù … cũng …	就算失败了，也是一次很好的经验。	Cho dù thất bại, đó cũng là một kinh nghiệm tốt.
+6	Câu phức	……，以便……	…, để tiện cho …	请提前到达，以便安排工作。	Hãy đến sớm để tiện sắp xếp công việc.
+6	Câu phức	一时……一时……	Lúc thì … lúc thì …	他一时说要去，一时又说不去。	Anh ấy lúc thì nói muốn đi, lúc lại nói không đi.
+6	Cố định	到……为止	Cho đến …	到目前为止，一切顺利。	Cho đến hiện tại, mọi việc đều thuận lợi.
+6	Cố định	好(不)容易才……	Vất vả lắm mới …	我好不容易才找到这个地方。	Tôi vất vả lắm mới tìm được chỗ này.
+6	Cố định	X 归 X，Y 归 Y	… là …, … là … (tách bạch hai việc)	朋友归朋友，工作归工作。	Bạn bè là bạn bè, công việc là công việc.
+6	Cố định	A 这 A 那	… này … nọ (liệt kê nhiều)	他总是怕这怕那。	Anh ấy lúc nào cũng sợ cái này sợ cái kia.
+6	Cố định	算了	Thôi, bỏ đi	算了，别说了。	Thôi, đừng nói nữa.
+6	Bổ ngữ	动词/形容词 + 透 + 了	… hoàn toàn, … thấu	衣服全湿透了。	Quần áo ướt sũng hết rồi.
+6	Câu chữ 把	非生物主语 + 把 + 人 + 动词 + 其他	Cái gì khiến ai … (把 chỉ nguyên nhân)	这几天的加班把他累坏了。	Mấy hôm tăng ca này làm anh ấy mệt rã rời.
+6	Phó từ	以至(于)	Đến nỗi, đến mức	他太专心了，以至于没听到电话响。	Anh ấy quá tập trung, đến nỗi không nghe thấy điện thoại reo.
+6	Phó từ	何必……呢？	Hà tất phải … ?	都是小事，何必生气呢？	Toàn chuyện nhỏ, hà tất phải giận?
+6	Phó từ	不免	Khó tránh khỏi	第一次上台，不免有点儿紧张。	Lần đầu lên sân khấu, khó tránh khỏi hơi căng thẳng.
+6	Phó từ	未免	Có phần (hơi quá)	你这样说未免太严格了。	Bạn nói vậy có phần quá nghiêm khắc rồi.
+1	Động từ năng nguyện	会 + động từ	biết (làm gì, do học mà có); sẽ (khả năng xảy ra)	我会说一点儿汉语。	Tôi biết nói một chút tiếng Trung.
+1	Động từ năng nguyện	能 + động từ	có thể (có năng lực / điều kiện cho phép)	明天你能来吗？	Ngày mai bạn đến được không?
+1	Động từ năng nguyện	想 + động từ	muốn, định (mong muốn)	我想去中国工作。	Tôi muốn sang Trung Quốc làm việc.
+1	Động từ năng nguyện	要 + động từ	muốn, cần, phải (ý chí mạnh hơn 想)	我要一杯茶。	Tôi muốn một cốc trà.
+1	Động từ năng nguyện	可以 + động từ	có thể, được phép	这里可以坐吗？	Chỗ này ngồi được không?
+1	Số và thời gian	Số + 点 (+ số + 分)	giờ: … giờ … phút; 半 = rưỡi	现在八点半。	Bây giờ là tám giờ rưỡi.
+1	Số và thời gian	年 + 月 + 号/日 + 星期	ngày tháng: lớn → nhỏ (năm – tháng – ngày – thứ)	今天是三月五号，星期二。	Hôm nay là ngày 5 tháng 3, thứ Ba.
+1	Số và thời gian	Số + 块/元 (+ 钱)	nói giá tiền (块 nói, 元 viết)	这本书三十五块钱。	Quyển sách này ba mươi lăm tệ.
+1	Số và thời gian	第 + số	số thứ tự: thứ …	这是我第一次来中国。	Đây là lần đầu tiên tôi đến Trung Quốc.
+1	Lượng từ	Số + lượng từ + danh từ	giữa số và danh từ phải có lượng từ: 个, 本, 件, 杯, 口…	我家有四口人。	Nhà tôi có bốn người.
+1	Giới từ	和 + người + động từ	cùng với ai làm gì	我和朋友一起吃饭。	Tôi ăn cơm cùng bạn.
+1	Giới từ	对 + người/việc + 形容词/动词	đối với…	运动对身体很好。	Thể thao rất tốt cho cơ thể.
+1	Phó từ	不 / 没(有) + động từ	不: phủ định hiện tại, tương lai, thói quen; 没: phủ định việc đã xảy ra	我昨天没去，明天也不去。	Hôm qua tôi không đi, ngày mai cũng không đi.
+1	Câu hỏi	……，好吗？/ ……，可以吗？	hỏi ý kiến, đề nghị	我们明天去，好吗？	Ngày mai chúng ta đi, được không?
+2	Giới từ	从 + nơi/giờ + 到 + nơi/giờ	từ … đến …	我从早上九点工作到下午五点。	Tôi làm việc từ chín giờ sáng đến năm giờ chiều.
+2	Giới từ	A 离 B + 远/近	A cách B xa/gần	我家离公司很近。	Nhà tôi cách công ty rất gần.
+2	Giới từ	往 + hướng + động từ	đi về hướng…	你往前走，然后往右走。	Bạn đi thẳng, rồi rẽ phải.
+2	Giới từ	给 + người + động từ	làm gì cho ai	晚上我给你打电话。	Tối tôi gọi điện cho bạn.
+2	Giới từ	跟 + người + động từ	cùng / với ai	我跟妈妈说了这件事。	Tôi đã nói chuyện này với mẹ.
+2	Động từ năng nguyện	可能 + động từ	có lẽ, có thể (phỏng đoán)	今天可能会下雨。	Hôm nay có lẽ sẽ mưa.
+2	Câu kiêm ngữ	请 / 叫 / 让 + người + động từ	mời / bảo / để ai làm gì	妈妈让我早点儿回家。	Mẹ bảo tôi về nhà sớm một chút.
+2	Câu hai tân ngữ	动词 + 给 + người + vật	đưa/gửi/tặng vật cho ai	我送给她一本书。	Tôi tặng cô ấy một quyển sách.
+2	Nhấn mạnh	是 + thời gian/nơi/cách + động từ + 的	nhấn mạnh khi nào, ở đâu, bằng gì của việc đã xảy ra	你是怎么来的？我是坐地铁来的。	Bạn đến bằng gì? Tôi đến bằng tàu điện ngầm.
+2	So sánh	A 没有 B + (这么/那么) + 形容词	A không bằng B	今天没有昨天那么冷。	Hôm nay không lạnh bằng hôm qua.
+2	So sánh	A + 动词 + 得 + 比 + B + 形容词	so sánh cách làm	他跑得比我快。	Anh ấy chạy nhanh hơn tôi.
+2	Lặp từ	动词 + 动词 / 动词 + 一下	làm thử, làm một chút (nhẹ nhàng)	你看看这本书吧。	Bạn xem thử quyển sách này đi.
+2	Lặp từ	形容词 AA / AABB	nhấn mạnh, miêu tả sinh động	她高高兴兴地回家了。	Cô ấy vui vẻ về nhà.
+2	Trợ từ	动词 + 着 (miêu tả trạng thái nơi chốn)	nơi + động từ + 着 + người/vật: ở đâu đang có gì	桌子上放着一杯茶。	Trên bàn có đặt một cốc trà.
+2	Số và thời gian	几 / số + 多 + lượng từ	số ước lượng: vài, hơn …	我来中国三年多了。	Tôi đến Trung Quốc được hơn ba năm rồi.
+2	Đại từ	每 + lượng từ + danh từ + 都……	mỗi …, … nào cũng	我每天都七点起床。	Ngày nào tôi cũng dậy lúc bảy giờ.
+2	Cố định	……什么的	… vân vân, … các thứ	我买了苹果、牛奶什么的。	Tôi mua táo, sữa các thứ.
+3	Động từ năng nguyện	应该 / 该 + động từ	nên, cần phải	你应该多休息。	Bạn nên nghỉ ngơi nhiều.
+3	Động từ năng nguyện	需要 + động từ/danh từ	cần	这件事需要你帮忙。	Việc này cần bạn giúp.
+3	Động từ năng nguyện	愿意 + động từ	sẵn lòng, bằng lòng	我愿意跟你一起去。	Tôi sẵn lòng đi cùng bạn.
+3	Động từ năng nguyện	得 (děi) + động từ	phải (khẩu ngữ)	太晚了，我得走了。	Muộn quá rồi, tôi phải đi đây.
+3	Phó từ	才 vs 就	才: muộn/khó hơn dự kiến; 就: sớm/dễ hơn dự kiến	他八点才起床，我六点就起床了。	Anh ấy tám giờ mới dậy, tôi sáu giờ đã dậy rồi.
+3	Phó từ	又 vs 再	又: lặp lại đã xảy ra; 再: sẽ lặp lại	他昨天又迟到了。请你明天再来。	Hôm qua anh ấy lại đến muộn. Mời anh ngày mai lại đến.
+3	Phó từ	刚 / 刚刚 + động từ	vừa mới	我刚到公司。	Tôi vừa mới đến công ty.
+3	Phó từ	一直 + động từ	luôn luôn, suốt	他一直在等你。	Anh ấy vẫn luôn đợi bạn.
+3	Phó từ	好像 / 大概 / 差不多	hình như / khoảng, có lẽ / gần như	他好像生病了。	Hình như anh ấy bị ốm rồi.
+3	Giới từ	为 / 为了 + mục đích/người	vì, để	为了学好汉语，他每天看中文电视。	Để học tốt tiếng Trung, ngày nào anh ấy cũng xem ti vi tiếng Trung.
+3	Giới từ	向 + người/hướng + động từ	về phía, với (ai)	我们应该向他学习。	Chúng ta nên học tập anh ấy.
+3	Giới từ	关于 + chủ đề	về (vấn đề)	这是一本关于中国历史的书。	Đây là một quyển sách về lịch sử Trung Quốc.
+3	Câu hỏi	不是……吗？	câu hỏi tu từ: chẳng phải… sao? (nhấn mạnh)	你不是说今天不来吗？	Chẳng phải bạn nói hôm nay không đến sao?
+3	Bổ ngữ	时间 + 了 (thời gian kể từ khi)	động từ + 了 + thời gian + 了: việc đã kéo dài đến nay	我学汉语学了一年了。	Tôi học tiếng Trung được một năm rồi.
+3	Bổ ngữ	形容词 + 得很	rất … (bổ ngữ mức độ)	今天热得很。	Hôm nay nóng lắm.
+3	Câu liên động	动词1 + 着 + 动词2	vừa ở trạng thái 1 vừa làm 2 (cách thức)	他笑着说：“没关系。”	Anh ấy cười nói: “Không sao.”
+3	Câu phức	一会儿……，一会儿……	lúc thì…, lúc thì…	天气一会儿冷，一会儿热。	Thời tiết lúc lạnh lúc nóng.
+3	Cố định	不 A 不 B	vừa phải, không… cũng không… (A, B trái nghĩa)	这件衣服不大不小，正好。	Bộ quần áo này không to không nhỏ, vừa vặn.
+3	Số và thời gian	一共 / 只 + số lượng	tổng cộng / chỉ	一共五十块，你只给了四十。	Tổng cộng năm mươi tệ, bạn chỉ đưa bốn mươi.
+3	Câu tồn hiện	Nơi + động từ + 了 + số + người/vật	ở đâu xuất hiện / mất đi ai, cái gì	前面走过来一个人。	Phía trước có một người đi tới.
